@@ -1,6 +1,7 @@
 name: MVP Tracker
 
 on:
+  push:
   schedule:
     - cron: "*/5 * * * *"
 
