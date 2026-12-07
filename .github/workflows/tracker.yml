@@ -7,6 +7,10 @@ on:
 
   workflow_dispatch:
 
+concurrency:
+  group: mvp-tracker
+  cancel-in-progress: false
+
 jobs:
   scrape:
 
