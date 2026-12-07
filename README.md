@@ -1,2 +1,2 @@
 # ronity-mvp-tracker
-Records MVP kills from Ronity..
+Records MVP kills from Ronity...
