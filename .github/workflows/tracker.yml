@@ -1,41 +1,33 @@
 name: MVP Tracker
 
 on:
-  push:
   schedule:
-    - cron: "3,13,23,33,43,53 * * * *"
+    - cron: "7,17,27,37,47,57 * * * *"
   workflow_dispatch:
-  
+  push:
 
 concurrency:
   group: mvp-tracker
   cancel-in-progress: false
 
-  
 jobs:
   scrape:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+
     permissions:
       contents: write
 
     steps:
+      - uses: actions/checkout@v4
 
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Install dependencies
-        run: |
-          pip install requests beautifulsoup4 pandas
+      - run: pip install requests beautifulsoup4 pandas
 
-      - name: Run tracker
-        run: |
-          python tracker.py
+      - run: python tracker.py
 
       - name: Commit updated CSV
         run: |
@@ -43,7 +35,7 @@ jobs:
           git config user.email "github-actions@github.com"
 
           git pull --rebase origin main
-          
+
           git add kills.csv
 
           git diff --staged --quiet || git commit -m "Update MVP records"
