@@ -44,6 +44,17 @@ combined = combined.drop_duplicates(
     subset=["timestamp", "mvp", "map"]
 )
 
+combined["timestamp"] = pd.to_datetime(combined["timestamp"])
+
+cutoff = pd.Timestamp.now() - pd.Timedelta(days=7)
+
+combined = combined[combined["timestamp"] >= cutoff]
+
+combined = combined.sort_values(
+    by="timestamp",
+    ascending=False
+)
+
 combined.to_csv("kills.csv", index=False)
 
 print(f"Total records: {len(combined)}")
