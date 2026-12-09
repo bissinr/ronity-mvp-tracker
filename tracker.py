@@ -25,11 +25,16 @@ for tr in table.find_all("tr")[1:]:
     if len(cols) != 5:
         continue
 
-    rows.append({
-        "timestamp": cols[0],
-        "mvp": cols[2],
-        "map": cols[4]
-    })
+    timestamp = cols[0]
+    mvp = cols[2]
+    map_name = cols[4]
+
+    if "#" not in map_name and "db_arena" not in map_name.lower():
+        rows.append({
+            "timestamp": timestamp,
+            "mvp": mvp,
+            "map": map_name
+        })
 
 new_df = pd.DataFrame(rows)
 
