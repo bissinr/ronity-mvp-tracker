@@ -1,4 +1,5 @@
 timestamp,mvp,map
+2026-12-09 17:01:25,Unknown,ra_pol01
 2026-12-09 16:39:54,Dark Guardian Kades,gld2_gef
 2026-12-09 16:38:58,Gioia,gld2_ald
 2026-12-09 16:37:56,Kiel D-01,kh_dun02
@@ -122,10 +123,10 @@ timestamp,mvp,map
 2026-12-08 21:43:01,Stormy Knight,db_arena
 2026-12-08 21:43:01,Orc Lord,db_arena
 2026-12-08 21:43:01,Hatii,db_arena
-2026-12-08 21:43:00,Scaraba Queen,db_arena
-2026-12-08 21:43:00,Maya,db_arena
-2026-12-08 21:43:00,Golden Thief Bug,db_arena
 2026-12-08 21:43:00,Nidhoggur&#039;s Shadow,db_arena
+2026-12-08 21:43:00,Maya,db_arena
+2026-12-08 21:43:00,Scaraba Queen,db_arena
+2026-12-08 21:43:00,Golden Thief Bug,db_arena
 2026-12-08 21:28:54,Pharaoh,0893#000255
 2026-12-08 21:28:30,Lady Tanee,0893#000255
 2026-12-08 21:27:22,Dracula of Rage,gef_d01_i
@@ -209,8 +210,8 @@ timestamp,mvp,map
 2026-12-08 18:15:52,Amon Ra (Nightmare),moc_prydn2
 2026-12-08 18:13:18,Dracula,gef_dun01
 2026-12-08 18:12:49,Moonlight Flower,pay_dun04
-2026-12-08 18:12:28,Turtle General,tur_dun04
 2026-12-08 18:12:28,Osiris,moc_pryd04
+2026-12-08 18:12:28,Turtle General,tur_dun04
 2026-12-08 18:11:32,Detardeurus,abyss_03
 2026-12-08 18:10:29,Unknown,abyss_04
 2026-12-08 18:10:10,Pharaoh,in_sphinx5
