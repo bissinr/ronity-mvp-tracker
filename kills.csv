@@ -1,4 +1,16 @@
 timestamp,mvp,map
+2026-12-09 05:23:51,Detardeurus,abyss_03
+2026-12-09 05:23:14,Unknown,abyss_04
+2026-12-09 05:18:20,Corrupted Spider Queen,gl_cas01_
+2026-12-09 05:15:50,Corrupted Dark Lord,gl_cas01_
+2026-12-09 05:13:37,Baphomet,gld_dun03
+2026-12-09 05:12:31,Moonlight Flower,gld_dun01
+2026-12-09 05:11:34,Falling Bishop,abbey02
+2026-12-09 05:11:13,Dracula,gef_dun01
+2026-12-09 05:10:03,Osiris,moc_pryd04
+2026-12-09 05:08:07,Moonlight Flower,pay_dun04
+2026-12-09 05:07:29,Deep Sea Kraken,iz_d04_i
+2026-12-09 05:06:14,Deep Sea Witch,iz_d05_i
 2026-12-09 02:24:41,Phreeoni,moc_fild17
 2026-12-09 02:22:45,Drake,treasure02
 2026-12-09 02:05:12,Dracula,gef_dun01
@@ -44,23 +56,23 @@ timestamp,mvp,map
 2026-12-08 21:57:35,Unknown,0891#000258
 2026-12-08 21:51:05,Unknown,1057#000257
 2026-12-08 21:48:00,Rigid Muspellskoll,mag_dun03
-2026-12-08 21:43:03,Boitata,db_arena
-2026-12-08 21:43:03,Baphomet,db_arena
 2026-12-08 21:43:03,Egnigem Cenia,db_arena
-2026-12-08 21:43:02,White Lady,db_arena
-2026-12-08 21:43:02,Kiel D-01,db_arena
-2026-12-08 21:43:02,Moonlight Flower,db_arena
-2026-12-08 21:43:02,Atroce,db_arena
+2026-12-08 21:43:03,Baphomet,db_arena
+2026-12-08 21:43:03,Boitata,db_arena
 2026-12-08 21:43:02,Doppelganger,db_arena
+2026-12-08 21:43:02,Moonlight Flower,db_arena
+2026-12-08 21:43:02,White Lady,db_arena
 2026-12-08 21:43:02,Phreeoni,db_arena
+2026-12-08 21:43:02,Atroce,db_arena
+2026-12-08 21:43:02,Kiel D-01,db_arena
 2026-12-08 21:43:01,Orc Lord,db_arena
 2026-12-08 21:43:01,Lady Tanee,db_arena
 2026-12-08 21:43:01,Stormy Knight,db_arena
 2026-12-08 21:43:01,Atroce,db_arena
 2026-12-08 21:43:01,Hatii,db_arena
+2026-12-08 21:43:00,Nidhoggur&#039;s Shadow,db_arena
 2026-12-08 21:43:00,Scaraba Queen,db_arena
 2026-12-08 21:43:00,Maya,db_arena
-2026-12-08 21:43:00,Nidhoggur&#039;s Shadow,db_arena
 2026-12-08 21:43:00,Golden Thief Bug,db_arena
 2026-12-08 21:28:54,Pharaoh,0893#000255
 2026-12-08 21:28:30,Lady Tanee,0893#000255
@@ -89,8 +101,8 @@ timestamp,mvp,map
 2026-12-08 20:30:38,Maya,anthell02
 2026-12-08 20:29:36,Pharaoh,in_sphinx5
 2026-12-08 20:27:32,Beelzebub,0893#000254
-2026-12-08 20:27:09,Lord of the Dead,0893#000254
 2026-12-08 20:27:09,Kiel D-01,kh_dun02
+2026-12-08 20:27:09,Lord of the Dead,0893#000254
 2026-12-08 20:26:47,Moonlight Flower,0893#000254
 2026-12-08 20:26:08,Dracula,gef_dun01
 2026-12-08 20:25:59,Buwaya,0778#000253
