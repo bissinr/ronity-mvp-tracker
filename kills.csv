@@ -1,4 +1,18 @@
 timestamp,mvp,map
+2026-12-10 13:00:23,Unknown,abyss_04
+2026-12-10 12:59:57,Detardeurus,abyss_03
+2026-12-10 12:58:34,Death Witch,nif_dun02
+2026-12-10 12:55:11,The One,amicitia2
+2026-12-10 12:54:27,Boitata,bra_dun02
+2026-12-10 12:53:53,Gopinich,mosk_dun03
+2026-12-10 12:52:35,Dracula,gef_dun01
+2026-12-10 12:49:23,Ancient Tao Gunka,com_d02_i
+2026-12-10 12:46:29,Unknown,prt_mz03_i
+2026-12-10 12:44:51,Kiel D-01,kh_dun02
+2026-12-10 12:42:49,Deep Sea Witch,iz_d05_i
+2026-12-10 12:40:20,Deep Sea Kraken,iz_d04_i
+2026-12-10 12:37:54,Valkyrie Randgris,odin_tem03
+2026-12-10 12:34:59,Pharaoh,in_sphinx5
 2026-12-10 11:52:12,Pharaoh,in_sphinx5
 2026-12-10 11:48:30,Valkyrie Randgris,odin_tem03
 2026-12-10 11:45:31,The One,amicitia2
@@ -250,17 +264,17 @@ timestamp,mvp,map
 2026-12-08 21:57:35,Unknown,0891#000258
 2026-12-08 21:51:05,Unknown,1057#000257
 2026-12-08 21:48:00,Rigid Muspellskoll,mag_dun03
-2026-12-08 21:43:03,Baphomet,db_arena
-2026-12-08 21:43:03,Boitata,db_arena
 2026-12-08 21:43:03,Egnigem Cenia,db_arena
-2026-12-08 21:43:02,Kiel D-01,db_arena
-2026-12-08 21:43:02,Doppelganger,db_arena
-2026-12-08 21:43:02,Moonlight Flower,db_arena
+2026-12-08 21:43:03,Boitata,db_arena
+2026-12-08 21:43:03,Baphomet,db_arena
 2026-12-08 21:43:02,White Lady,db_arena
 2026-12-08 21:43:02,Phreeoni,db_arena
+2026-12-08 21:43:02,Moonlight Flower,db_arena
+2026-12-08 21:43:02,Doppelganger,db_arena
+2026-12-08 21:43:02,Kiel D-01,db_arena
 2026-12-08 21:43:02,Atroce,db_arena
-2026-12-08 21:43:01,Stormy Knight,db_arena
 2026-12-08 21:43:01,Orc Lord,db_arena
+2026-12-08 21:43:01,Stormy Knight,db_arena
 2026-12-08 21:43:01,Hatii,db_arena
 2026-12-08 21:43:01,Lady Tanee,db_arena
 2026-12-08 21:43:01,Atroce,db_arena
@@ -351,8 +365,8 @@ timestamp,mvp,map
 2026-12-08 18:15:52,Amon Ra (Nightmare),moc_prydn2
 2026-12-08 18:13:18,Dracula,gef_dun01
 2026-12-08 18:12:49,Moonlight Flower,pay_dun04
-2026-12-08 18:12:28,Turtle General,tur_dun04
 2026-12-08 18:12:28,Osiris,moc_pryd04
+2026-12-08 18:12:28,Turtle General,tur_dun04
 2026-12-08 18:11:32,Detardeurus,abyss_03
 2026-12-08 18:10:29,Unknown,abyss_04
 2026-12-08 18:10:10,Pharaoh,in_sphinx5
