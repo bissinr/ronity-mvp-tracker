@@ -1,4 +1,12 @@
 timestamp,mvp,map
+2026-12-10 22:52:38,Phreeoni,moc_fild17
+2026-12-10 22:51:55,Eddga,payg_cas01
+2026-12-10 22:51:28,Drake,treasure02
+2026-12-10 22:50:51,Moonlight Flower,payg_cas01
+2026-12-10 22:50:36,Osiris,moc_pryd04
+2026-12-10 22:49:12,Eddga,payg_cas01
+2026-12-10 22:48:28,Moonlight Flower,payg_cas01
+2026-12-10 22:47:29,Maya,anthell02
 2026-12-10 22:39:06,Kiel D-01,kh_dun02
 2026-12-10 22:36:53,Angry Student Pyuriel,gld2_prt
 2026-12-10 22:34:44,General Daehyun,gld2_pay
@@ -382,24 +390,24 @@ timestamp,mvp,map
 2026-12-08 21:57:35,Unknown,0891#000258
 2026-12-08 21:51:05,Unknown,1057#000257
 2026-12-08 21:48:00,Rigid Muspellskoll,mag_dun03
-2026-12-08 21:43:03,Baphomet,db_arena
 2026-12-08 21:43:03,Egnigem Cenia,db_arena
 2026-12-08 21:43:03,Boitata,db_arena
+2026-12-08 21:43:03,Baphomet,db_arena
+2026-12-08 21:43:02,Moonlight Flower,db_arena
 2026-12-08 21:43:02,Doppelganger,db_arena
 2026-12-08 21:43:02,Atroce,db_arena
-2026-12-08 21:43:02,Moonlight Flower,db_arena
-2026-12-08 21:43:02,Phreeoni,db_arena
-2026-12-08 21:43:02,Kiel D-01,db_arena
 2026-12-08 21:43:02,White Lady,db_arena
-2026-12-08 21:43:01,Lady Tanee,db_arena
-2026-12-08 21:43:01,Stormy Knight,db_arena
-2026-12-08 21:43:01,Atroce,db_arena
-2026-12-08 21:43:01,Hatii,db_arena
+2026-12-08 21:43:02,Kiel D-01,db_arena
+2026-12-08 21:43:02,Phreeoni,db_arena
 2026-12-08 21:43:01,Orc Lord,db_arena
+2026-12-08 21:43:01,Hatii,db_arena
+2026-12-08 21:43:01,Atroce,db_arena
+2026-12-08 21:43:01,Stormy Knight,db_arena
+2026-12-08 21:43:01,Lady Tanee,db_arena
 2026-12-08 21:43:00,Maya,db_arena
 2026-12-08 21:43:00,Scaraba Queen,db_arena
-2026-12-08 21:43:00,Golden Thief Bug,db_arena
 2026-12-08 21:43:00,Nidhoggur&#039;s Shadow,db_arena
+2026-12-08 21:43:00,Golden Thief Bug,db_arena
 2026-12-08 21:28:54,Pharaoh,0893#000255
 2026-12-08 21:28:30,Lady Tanee,0893#000255
 2026-12-08 21:27:22,Dracula of Rage,gef_d01_i
@@ -483,8 +491,8 @@ timestamp,mvp,map
 2026-12-08 18:15:52,Amon Ra (Nightmare),moc_prydn2
 2026-12-08 18:13:18,Dracula,gef_dun01
 2026-12-08 18:12:49,Moonlight Flower,pay_dun04
-2026-12-08 18:12:28,Osiris,moc_pryd04
 2026-12-08 18:12:28,Turtle General,tur_dun04
+2026-12-08 18:12:28,Osiris,moc_pryd04
 2026-12-08 18:11:32,Detardeurus,abyss_03
 2026-12-08 18:10:29,Unknown,abyss_04
 2026-12-08 18:10:10,Pharaoh,in_sphinx5
