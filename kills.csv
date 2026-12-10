@@ -1,4 +1,14 @@
 timestamp,mvp,map
+2026-12-10 23:26:38,Angry Moonlight Flower,pay_d03_i
+2026-12-10 23:24:16,Moonlight Flower,pay_dun04
+2026-12-10 23:23:35,Doppelganger,gef_dun02
+2026-12-10 23:23:17,Dracula,gef_dun01
+2026-12-10 23:18:55,Amon Ra,moc_pryd06
+2026-12-10 23:17:49,Amon Ra (Nightmare),moc_prydn2
+2026-12-10 23:17:48,Dark Lord,aldeg_cas01
+2026-12-10 23:16:40,Eddga,gld_dun01_2
+2026-12-10 23:16:16,Moonlight Flower,gld_dun01
+2026-12-10 23:15:55,Spider Chariot,rockmi1
 2026-12-10 23:06:03,Moonlight Flower,payg_cas02
 2026-12-10 23:05:47,Eddga,payg_cas02
 2026-12-10 23:04:05,Moonlight Flower,payg_cas02
@@ -394,24 +404,24 @@ timestamp,mvp,map
 2026-12-08 21:57:35,Unknown,0891#000258
 2026-12-08 21:51:05,Unknown,1057#000257
 2026-12-08 21:48:00,Rigid Muspellskoll,mag_dun03
-2026-12-08 21:43:03,Boitata,db_arena
-2026-12-08 21:43:03,Egnigem Cenia,db_arena
 2026-12-08 21:43:03,Baphomet,db_arena
-2026-12-08 21:43:02,Atroce,db_arena
-2026-12-08 21:43:02,White Lady,db_arena
-2026-12-08 21:43:02,Moonlight Flower,db_arena
-2026-12-08 21:43:02,Doppelganger,db_arena
+2026-12-08 21:43:03,Egnigem Cenia,db_arena
+2026-12-08 21:43:03,Boitata,db_arena
 2026-12-08 21:43:02,Kiel D-01,db_arena
+2026-12-08 21:43:02,Moonlight Flower,db_arena
+2026-12-08 21:43:02,Atroce,db_arena
 2026-12-08 21:43:02,Phreeoni,db_arena
-2026-12-08 21:43:01,Atroce,db_arena
-2026-12-08 21:43:01,Stormy Knight,db_arena
-2026-12-08 21:43:01,Lady Tanee,db_arena
-2026-12-08 21:43:01,Hatii,db_arena
+2026-12-08 21:43:02,Doppelganger,db_arena
+2026-12-08 21:43:02,White Lady,db_arena
 2026-12-08 21:43:01,Orc Lord,db_arena
-2026-12-08 21:43:00,Nidhoggur&#039;s Shadow,db_arena
-2026-12-08 21:43:00,Golden Thief Bug,db_arena
-2026-12-08 21:43:00,Scaraba Queen,db_arena
+2026-12-08 21:43:01,Hatii,db_arena
+2026-12-08 21:43:01,Lady Tanee,db_arena
+2026-12-08 21:43:01,Stormy Knight,db_arena
+2026-12-08 21:43:01,Atroce,db_arena
 2026-12-08 21:43:00,Maya,db_arena
+2026-12-08 21:43:00,Scaraba Queen,db_arena
+2026-12-08 21:43:00,Golden Thief Bug,db_arena
+2026-12-08 21:43:00,Nidhoggur&#039;s Shadow,db_arena
 2026-12-08 21:28:54,Pharaoh,0893#000255
 2026-12-08 21:28:30,Lady Tanee,0893#000255
 2026-12-08 21:27:22,Dracula of Rage,gef_d01_i
@@ -495,8 +505,8 @@ timestamp,mvp,map
 2026-12-08 18:15:52,Amon Ra (Nightmare),moc_prydn2
 2026-12-08 18:13:18,Dracula,gef_dun01
 2026-12-08 18:12:49,Moonlight Flower,pay_dun04
-2026-12-08 18:12:28,Turtle General,tur_dun04
 2026-12-08 18:12:28,Osiris,moc_pryd04
+2026-12-08 18:12:28,Turtle General,tur_dun04
 2026-12-08 18:11:32,Detardeurus,abyss_03
 2026-12-08 18:10:29,Unknown,abyss_04
 2026-12-08 18:10:10,Pharaoh,in_sphinx5
