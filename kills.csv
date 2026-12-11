@@ -1,4 +1,13 @@
 timestamp,mvp,map
+2026-12-11 21:26:55,Deep Sea Kraken,iz_d04_i
+2026-12-11 21:25:46,Dracula,gef_dun01
+2026-12-11 21:23:50,Falling Bishop,abbey02
+2026-12-11 21:19:36,Deep Sea Witch,iz_d05_i
+2026-12-11 21:18:51,Atroce,gld_dun03_2
+2026-12-11 21:17:29,Maya,gld_dun02_2
+2026-12-11 21:16:41,Golden Thief Bug,prt_sewb4
+2026-12-11 21:16:30,Eddga,gld_dun01_2
+2026-12-11 21:15:59,Dark Lord,gld_dun04_2
 2026-12-11 21:09:42,Drake,treasure02
 2026-12-11 21:00:00,Corrupted Spider Queen,gl_cas01_
 2026-12-11 20:58:32,Pharaoh,in_sphinx5
@@ -627,23 +636,23 @@ timestamp,mvp,map
 2026-12-08 21:51:05,Unknown,1057#000257
 2026-12-08 21:48:00,Rigid Muspellskoll,mag_dun03
 2026-12-08 21:43:03,Egnigem Cenia,db_arena
-2026-12-08 21:43:03,Baphomet,db_arena
 2026-12-08 21:43:03,Boitata,db_arena
-2026-12-08 21:43:02,Atroce,db_arena
-2026-12-08 21:43:02,Moonlight Flower,db_arena
-2026-12-08 21:43:02,Kiel D-01,db_arena
+2026-12-08 21:43:03,Baphomet,db_arena
 2026-12-08 21:43:02,Doppelganger,db_arena
 2026-12-08 21:43:02,Phreeoni,db_arena
+2026-12-08 21:43:02,Kiel D-01,db_arena
+2026-12-08 21:43:02,Moonlight Flower,db_arena
+2026-12-08 21:43:02,Atroce,db_arena
 2026-12-08 21:43:02,White Lady,db_arena
-2026-12-08 21:43:01,Stormy Knight,db_arena
 2026-12-08 21:43:01,Orc Lord,db_arena
+2026-12-08 21:43:01,Stormy Knight,db_arena
 2026-12-08 21:43:01,Hatii,db_arena
 2026-12-08 21:43:01,Lady Tanee,db_arena
 2026-12-08 21:43:01,Atroce,db_arena
+2026-12-08 21:43:00,Scaraba Queen,db_arena
 2026-12-08 21:43:00,Maya,db_arena
 2026-12-08 21:43:00,Golden Thief Bug,db_arena
 2026-12-08 21:43:00,Nidhoggur&#039;s Shadow,db_arena
-2026-12-08 21:43:00,Scaraba Queen,db_arena
 2026-12-08 21:28:54,Pharaoh,0893#000255
 2026-12-08 21:28:30,Lady Tanee,0893#000255
 2026-12-08 21:27:22,Dracula of Rage,gef_d01_i
@@ -1097,8 +1106,8 @@ timestamp,mvp,map
 2026-12-07 14:30:16,Amon Ra,moc_pryd06
 2026-12-07 14:29:56,Infinite Phreeoni,0902#000120
 2026-12-07 14:29:55,Amon Ra (Nightmare),moc_prydn2
-2026-12-07 14:28:50,Infinite Osiris,0902#000120
 2026-12-07 14:28:50,Sweety,1009#000121
+2026-12-07 14:28:50,Infinite Osiris,0902#000120
 2026-12-07 14:27:50,Infinite Eddga,0902#000120
 2026-12-07 14:27:21,Infinite Tao Gunka,0902#000119
 2026-12-07 14:26:19,Infinite Orc Hero,0902#000119
