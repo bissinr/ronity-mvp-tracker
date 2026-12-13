@@ -12,7 +12,7 @@ jobs:
   scrape:
 
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 11
     permissions:
       contents: write
 
