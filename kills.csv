@@ -1,4 +1,24 @@
 timestamp,mvp,map
+2026-12-14 18:28:02,Falling Bishop,abbey02
+2026-12-14 18:27:18,Osiris,moc_pryd04
+2026-12-14 18:27:03,Hatii,prtg_cas02
+2026-12-14 18:27:01,Stormy Knight,prtg_cas02
+2026-12-14 18:26:40,Hatii,prtg_cas02
+2026-12-14 18:26:03,Stormy Knight,prtg_cas02
+2026-12-14 18:25:51,Amon Ra (Nightmare),moc_prydn2
+2026-12-14 18:25:43,Moonlight Flower,pay_dun04
+2026-12-14 18:25:17,Dracula,gef_dun01
+2026-12-14 18:24:54,Dark Lord,aldeg_cas01
+2026-12-14 18:24:35,Kiel D-01,kh_dun02
+2026-12-14 18:23:02,Dark Lord,aldeg_cas01
+2026-12-14 18:22:17,Eddga,payg_cas05
+2026-12-14 18:22:14,Moonlight Flower,payg_cas05
+2026-12-14 18:21:37,Eddga,payg_cas05
+2026-12-14 18:21:17,Moonlight Flower,payg_cas05
+2026-12-14 18:20:54,Moonlight Flower,payg_cas04
+2026-12-14 18:20:16,Eddga,payg_cas04
+2026-12-14 18:20:07,Moonlight Flower,payg_cas04
+2026-12-14 18:19:11,Eddga,payg_cas04
 2026-12-14 18:14:55,Eddga,payg_cas01
 2026-12-14 18:14:53,Moonlight Flower,payg_cas01
 2026-12-14 18:14:09,Eddga,payg_cas01
@@ -1297,17 +1317,17 @@ timestamp,mvp,map
 2026-12-08 21:43:03,Boitata,db_arena
 2026-12-08 21:43:03,Baphomet,db_arena
 2026-12-08 21:43:03,Egnigem Cenia,db_arena
+2026-12-08 21:43:02,Moonlight Flower,db_arena
 2026-12-08 21:43:02,White Lady,db_arena
 2026-12-08 21:43:02,Doppelganger,db_arena
 2026-12-08 21:43:02,Atroce,db_arena
 2026-12-08 21:43:02,Phreeoni,db_arena
 2026-12-08 21:43:02,Kiel D-01,db_arena
-2026-12-08 21:43:02,Moonlight Flower,db_arena
-2026-12-08 21:43:01,Lady Tanee,db_arena
-2026-12-08 21:43:01,Orc Lord,db_arena
 2026-12-08 21:43:01,Atroce,db_arena
-2026-12-08 21:43:01,Hatii,db_arena
 2026-12-08 21:43:01,Stormy Knight,db_arena
+2026-12-08 21:43:01,Hatii,db_arena
+2026-12-08 21:43:01,Orc Lord,db_arena
+2026-12-08 21:43:01,Lady Tanee,db_arena
 2026-12-08 21:43:00,Maya,db_arena
 2026-12-08 21:43:00,Scaraba Queen,db_arena
 2026-12-08 21:43:00,Golden Thief Bug,db_arena
@@ -1691,5 +1711,3 @@ timestamp,mvp,map
 2026-12-07 18:09:57,Osiris,moc_pryd04
 2026-12-07 18:09:02,Dracula,gef_dun01
 2026-12-07 18:08:53,Kiel D-01,kh_dun02
-2026-12-07 17:26:15,EL1-A17T,0995#000147
-2026-12-07 17:23:55,Miguel,0996#000146
