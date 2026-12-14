@@ -1,4 +1,5 @@
 timestamp,mvp,map
+2026-12-14 12:00:56,Amon Ra,moc_pryd06
 2026-12-14 11:00:35,Kiel D-01,kh_dun02
 2026-12-14 10:15:07,Phreeoni,moc_fild17
 2026-12-14 10:14:40,Drake,treasure02
@@ -1214,12 +1215,12 @@ timestamp,mvp,map
 2026-12-08 21:43:03,Boitata,db_arena
 2026-12-08 21:43:03,Baphomet,db_arena
 2026-12-08 21:43:03,Egnigem Cenia,db_arena
-2026-12-08 21:43:02,Phreeoni,db_arena
-2026-12-08 21:43:02,White Lady,db_arena
-2026-12-08 21:43:02,Moonlight Flower,db_arena
 2026-12-08 21:43:02,Atroce,db_arena
-2026-12-08 21:43:02,Kiel D-01,db_arena
 2026-12-08 21:43:02,Doppelganger,db_arena
+2026-12-08 21:43:02,Moonlight Flower,db_arena
+2026-12-08 21:43:02,White Lady,db_arena
+2026-12-08 21:43:02,Kiel D-01,db_arena
+2026-12-08 21:43:02,Phreeoni,db_arena
 2026-12-08 21:43:01,Lady Tanee,db_arena
 2026-12-08 21:43:01,Orc Lord,db_arena
 2026-12-08 21:43:01,Atroce,db_arena
@@ -1725,7 +1726,3 @@ timestamp,mvp,map
 2026-12-07 11:14:23,Silent Maya,ant_d02_i
 2026-12-07 11:08:29,Unknown,0892#000114
 2026-12-07 11:04:21,Unknown,0891#000114
-2026-12-07 10:57:18,Amdarais,0850#000112
-2026-12-07 10:51:52,Maya,anthell02
-2026-12-07 10:49:36,Corrupted Soul,0849#000112
-2026-12-07 10:34:25,Dark Lord,gl_chyard
