@@ -1,4 +1,10 @@
 timestamp,mvp,map
+2026-12-14 22:29:52,Pharaoh,in_sphinx5
+2026-12-14 22:20:14,White Lady,lou_dun03
+2026-12-14 22:19:38,Osiris,moc_pryd04
+2026-12-14 22:18:49,Moonlight Flower,pay_dun04
+2026-12-14 22:18:26,Dracula,gef_dun01
+2026-12-14 22:15:45,Clown Alphoccio,lhz_dun04
 2026-12-14 22:14:02,High Wizard Kathryne,lhz_dun03
 2026-12-14 22:12:19,Egnigem Cenia,lhz_dun02
 2026-12-14 22:02:33,Phreeoni,moc_fild17
@@ -112,8 +118,8 @@ timestamp,mvp,map
 2026-12-14 15:29:09,Unknown,jor_back3
 2026-12-14 15:26:34,Death Witch,nif_dun02
 2026-12-14 15:26:10,Phreeoni,moc_fild17
-2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
 2026-12-14 15:24:50,Drake,treasure02
+2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
 2026-12-14 15:24:23,Unknown,prt_mz03_i
 2026-12-14 15:23:38,Pharaoh,in_sphinx5
 2026-12-14 15:21:59,Amon Ra,moc_pryd06
@@ -451,8 +457,8 @@ timestamp,mvp,map
 2026-12-13 00:32:40,Deep Sea Kraken,iz_d04_i
 2026-12-13 00:32:37,Phreeoni,gefg_cas04
 2026-12-13 00:31:30,Hatii,prtg_cas04
-2026-12-13 00:31:29,Stormy Knight,prtg_cas04
 2026-12-13 00:31:29,Golden Thief Bug,prt_sewb4
+2026-12-13 00:31:29,Stormy Knight,prtg_cas04
 2026-12-13 00:31:06,Hatii,prtg_cas04
 2026-12-13 00:29:48,Stormy Knight,prtg_cas04
 2026-12-13 00:28:30,Phreeoni,moc_fild17
@@ -1370,23 +1376,23 @@ timestamp,mvp,map
 2026-12-08 21:57:35,Unknown,0891#000258
 2026-12-08 21:51:05,Unknown,1057#000257
 2026-12-08 21:48:00,Rigid Muspellskoll,mag_dun03
-2026-12-08 21:43:03,Boitata,db_arena
 2026-12-08 21:43:03,Baphomet,db_arena
+2026-12-08 21:43:03,Boitata,db_arena
 2026-12-08 21:43:03,Egnigem Cenia,db_arena
-2026-12-08 21:43:02,Doppelganger,db_arena
-2026-12-08 21:43:02,White Lady,db_arena
 2026-12-08 21:43:02,Moonlight Flower,db_arena
 2026-12-08 21:43:02,Atroce,db_arena
 2026-12-08 21:43:02,Kiel D-01,db_arena
 2026-12-08 21:43:02,Phreeoni,db_arena
+2026-12-08 21:43:02,White Lady,db_arena
+2026-12-08 21:43:02,Doppelganger,db_arena
 2026-12-08 21:43:01,Orc Lord,db_arena
 2026-12-08 21:43:01,Lady Tanee,db_arena
 2026-12-08 21:43:01,Stormy Knight,db_arena
 2026-12-08 21:43:01,Hatii,db_arena
 2026-12-08 21:43:01,Atroce,db_arena
+2026-12-08 21:43:00,Nidhoggur&#039;s Shadow,db_arena
 2026-12-08 21:43:00,Scaraba Queen,db_arena
 2026-12-08 21:43:00,Maya,db_arena
-2026-12-08 21:43:00,Nidhoggur&#039;s Shadow,db_arena
 2026-12-08 21:43:00,Golden Thief Bug,db_arena
 2026-12-08 21:28:54,Pharaoh,0893#000255
 2026-12-08 21:28:30,Lady Tanee,0893#000255
@@ -1471,8 +1477,8 @@ timestamp,mvp,map
 2026-12-08 18:15:52,Amon Ra (Nightmare),moc_prydn2
 2026-12-08 18:13:18,Dracula,gef_dun01
 2026-12-08 18:12:49,Moonlight Flower,pay_dun04
-2026-12-08 18:12:28,Osiris,moc_pryd04
 2026-12-08 18:12:28,Turtle General,tur_dun04
+2026-12-08 18:12:28,Osiris,moc_pryd04
 2026-12-08 18:11:32,Detardeurus,abyss_03
 2026-12-08 18:10:29,Unknown,abyss_04
 2026-12-08 18:10:10,Pharaoh,in_sphinx5
@@ -1683,16 +1689,3 @@ timestamp,mvp,map
 2026-12-07 21:36:31,Stormy Knight,xmas_dun02
 2026-12-07 21:34:17,Falling Bishop,abbey02
 2026-12-07 21:33:12,Dark Lord,gl_chyard
-2026-12-07 21:30:13,Dracula,gef_dun01
-2026-12-07 21:29:59,Fenrir,0863#000172
-2026-12-07 21:29:18,Detardeurus,0893#000171
-2026-12-07 21:28:57,Ktullanux,0893#000171
-2026-12-07 21:28:35,Baphomet,0893#000171
-2026-12-07 21:27:06,Valkyrie Randgris,0893#000169
-2026-12-07 21:26:43,Leak,0893#000169
-2026-12-07 21:26:42,Maya,0893#000170
-2026-12-07 21:26:20,Phreeoni,0893#000169
-2026-12-07 21:25:14,Ifrit,thor_v03
-2026-12-07 21:22:59,Maya,anthell02
-2026-12-07 21:19:51,Golden Thief Bug,prt_sewb4
-2026-12-07 21:17:08,Time Holder,c_tower3_
