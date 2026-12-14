@@ -1214,12 +1214,12 @@ timestamp,mvp,map
 2026-12-08 21:43:03,Boitata,db_arena
 2026-12-08 21:43:03,Baphomet,db_arena
 2026-12-08 21:43:03,Egnigem Cenia,db_arena
-2026-12-08 21:43:02,Doppelganger,db_arena
-2026-12-08 21:43:02,Kiel D-01,db_arena
-2026-12-08 21:43:02,Atroce,db_arena
 2026-12-08 21:43:02,Phreeoni,db_arena
-2026-12-08 21:43:02,Moonlight Flower,db_arena
 2026-12-08 21:43:02,White Lady,db_arena
+2026-12-08 21:43:02,Moonlight Flower,db_arena
+2026-12-08 21:43:02,Atroce,db_arena
+2026-12-08 21:43:02,Kiel D-01,db_arena
+2026-12-08 21:43:02,Doppelganger,db_arena
 2026-12-08 21:43:01,Lady Tanee,db_arena
 2026-12-08 21:43:01,Orc Lord,db_arena
 2026-12-08 21:43:01,Atroce,db_arena
@@ -1256,8 +1256,8 @@ timestamp,mvp,map
 2026-12-08 20:30:38,Maya,anthell02
 2026-12-08 20:29:36,Pharaoh,in_sphinx5
 2026-12-08 20:27:32,Beelzebub,0893#000254
-2026-12-08 20:27:09,Lord of the Dead,0893#000254
 2026-12-08 20:27:09,Kiel D-01,kh_dun02
+2026-12-08 20:27:09,Lord of the Dead,0893#000254
 2026-12-08 20:26:47,Moonlight Flower,0893#000254
 2026-12-08 20:26:08,Dracula,gef_dun01
 2026-12-08 20:25:59,Buwaya,0778#000253
@@ -1729,7 +1729,3 @@ timestamp,mvp,map
 2026-12-07 10:51:52,Maya,anthell02
 2026-12-07 10:49:36,Corrupted Soul,0849#000112
 2026-12-07 10:34:25,Dark Lord,gl_chyard
-2026-12-07 10:30:48,Moonlight Flower,pay_dun04
-2026-12-07 10:30:20,Dracula,gef_dun01
-2026-12-07 10:03:53,Corrupted Dark Lord,gl_cas01_
-2026-12-07 10:03:08,Fenrir,0863#000111
