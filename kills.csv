@@ -24,8 +24,8 @@ timestamp,mvp,map
 2026-12-14 15:29:09,Unknown,jor_back3
 2026-12-14 15:26:34,Death Witch,nif_dun02
 2026-12-14 15:26:10,Phreeoni,moc_fild17
-2026-12-14 15:24:50,Drake,treasure02
 2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
+2026-12-14 15:24:50,Drake,treasure02
 2026-12-14 15:24:23,Unknown,prt_mz03_i
 2026-12-14 15:23:38,Pharaoh,in_sphinx5
 2026-12-14 15:21:59,Amon Ra,moc_pryd06
@@ -1285,12 +1285,12 @@ timestamp,mvp,map
 2026-12-08 21:43:03,Baphomet,db_arena
 2026-12-08 21:43:03,Egnigem Cenia,db_arena
 2026-12-08 21:43:03,Boitata,db_arena
-2026-12-08 21:43:02,Moonlight Flower,db_arena
-2026-12-08 21:43:02,White Lady,db_arena
-2026-12-08 21:43:02,Kiel D-01,db_arena
+2026-12-08 21:43:02,Phreeoni,db_arena
 2026-12-08 21:43:02,Doppelganger,db_arena
 2026-12-08 21:43:02,Atroce,db_arena
-2026-12-08 21:43:02,Phreeoni,db_arena
+2026-12-08 21:43:02,White Lady,db_arena
+2026-12-08 21:43:02,Kiel D-01,db_arena
+2026-12-08 21:43:02,Moonlight Flower,db_arena
 2026-12-08 21:43:01,Hatii,db_arena
 2026-12-08 21:43:01,Stormy Knight,db_arena
 2026-12-08 21:43:01,Orc Lord,db_arena
@@ -1715,6 +1715,3 @@ timestamp,mvp,map
 2026-12-07 16:32:32,Angry Student Pyuriel,gld2_prt
 2026-12-07 16:31:21,Gioia,gld2_ald
 2026-12-07 16:31:09,Unknown,1107#000140
-2026-12-07 16:30:06,Unknown,1161#000139
-2026-12-07 16:25:54,Unknown,1057#000138
-2026-12-07 16:18:32,Celine Kimi,0874#000137
