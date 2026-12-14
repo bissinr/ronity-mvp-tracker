@@ -1,4 +1,5 @@
 timestamp,mvp,map
+2026-12-14 16:50:17,Unknown,moc_akhet
 2026-12-14 16:39:29,Amon Ra (Nightmare),moc_prydn2
 2026-12-14 16:37:48,Assassin Cross Eremes,lhz_dun03
 2026-12-14 16:30:18,Evil Snake Lord,gon_dun03
@@ -23,8 +24,8 @@ timestamp,mvp,map
 2026-12-14 15:29:09,Unknown,jor_back3
 2026-12-14 15:26:34,Death Witch,nif_dun02
 2026-12-14 15:26:10,Phreeoni,moc_fild17
-2026-12-14 15:24:50,Drake,treasure02
 2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
+2026-12-14 15:24:50,Drake,treasure02
 2026-12-14 15:24:23,Unknown,prt_mz03_i
 2026-12-14 15:23:38,Pharaoh,in_sphinx5
 2026-12-14 15:21:59,Amon Ra,moc_pryd06
@@ -1281,23 +1282,23 @@ timestamp,mvp,map
 2026-12-08 21:57:35,Unknown,0891#000258
 2026-12-08 21:51:05,Unknown,1057#000257
 2026-12-08 21:48:00,Rigid Muspellskoll,mag_dun03
-2026-12-08 21:43:03,Boitata,db_arena
 2026-12-08 21:43:03,Baphomet,db_arena
 2026-12-08 21:43:03,Egnigem Cenia,db_arena
+2026-12-08 21:43:03,Boitata,db_arena
 2026-12-08 21:43:02,Phreeoni,db_arena
 2026-12-08 21:43:02,Atroce,db_arena
 2026-12-08 21:43:02,Doppelganger,db_arena
 2026-12-08 21:43:02,Kiel D-01,db_arena
 2026-12-08 21:43:02,White Lady,db_arena
 2026-12-08 21:43:02,Moonlight Flower,db_arena
-2026-12-08 21:43:01,Atroce,db_arena
-2026-12-08 21:43:01,Orc Lord,db_arena
 2026-12-08 21:43:01,Hatii,db_arena
-2026-12-08 21:43:01,Lady Tanee,db_arena
 2026-12-08 21:43:01,Stormy Knight,db_arena
-2026-12-08 21:43:00,Maya,db_arena
+2026-12-08 21:43:01,Orc Lord,db_arena
+2026-12-08 21:43:01,Atroce,db_arena
+2026-12-08 21:43:01,Lady Tanee,db_arena
 2026-12-08 21:43:00,Golden Thief Bug,db_arena
 2026-12-08 21:43:00,Nidhoggur&#039;s Shadow,db_arena
+2026-12-08 21:43:00,Maya,db_arena
 2026-12-08 21:43:00,Scaraba Queen,db_arena
 2026-12-08 21:28:54,Pharaoh,0893#000255
 2026-12-08 21:28:30,Lady Tanee,0893#000255
@@ -1326,8 +1327,8 @@ timestamp,mvp,map
 2026-12-08 20:30:38,Maya,anthell02
 2026-12-08 20:29:36,Pharaoh,in_sphinx5
 2026-12-08 20:27:32,Beelzebub,0893#000254
-2026-12-08 20:27:09,Kiel D-01,kh_dun02
 2026-12-08 20:27:09,Lord of the Dead,0893#000254
+2026-12-08 20:27:09,Kiel D-01,kh_dun02
 2026-12-08 20:26:47,Moonlight Flower,0893#000254
 2026-12-08 20:26:08,Dracula,gef_dun01
 2026-12-08 20:25:59,Buwaya,0778#000253
@@ -1723,6 +1724,3 @@ timestamp,mvp,map
 2026-12-07 16:05:57,Golden Thief Bug,0893#000134
 2026-12-07 16:05:10,Unknown,1053#000133
 2026-12-07 16:01:33,Deep Sea Witch,iz_d05_i
-2026-12-07 15:54:39,Unknown,jor_back4
-2026-12-07 15:53:18,Unknown,1161#000132
-2026-12-07 15:52:42,Unknown,jor_root3
