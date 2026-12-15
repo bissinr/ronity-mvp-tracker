@@ -1,4 +1,10 @@
 timestamp,mvp,map
+2026-12-15 15:59:24,Pharaoh,in_sphinx5
+2026-12-15 15:58:26,Maya,anthell02
+2026-12-15 15:57:15,Turtle General,tur_dun04
+2026-12-15 15:54:04,Amon Ra,moc_pryd06
+2026-12-15 15:51:16,Golden Thief Bug,prt_sewb4
+2026-12-15 15:48:50,Tao Gunka,beach_dun
 2026-12-15 15:23:48,Unknown,moc_akhet
 2026-12-15 15:21:00,Unknown,prt_mz03_i
 2026-12-15 15:20:14,Baphomet,gld_dun03
@@ -1497,24 +1503,24 @@ timestamp,mvp,map
 2026-12-08 21:57:35,Unknown,0891#000258
 2026-12-08 21:51:05,Unknown,1057#000257
 2026-12-08 21:48:00,Rigid Muspellskoll,mag_dun03
-2026-12-08 21:43:03,Boitata,db_arena
-2026-12-08 21:43:03,Baphomet,db_arena
 2026-12-08 21:43:03,Egnigem Cenia,db_arena
+2026-12-08 21:43:03,Baphomet,db_arena
+2026-12-08 21:43:03,Boitata,db_arena
 2026-12-08 21:43:02,White Lady,db_arena
 2026-12-08 21:43:02,Doppelganger,db_arena
-2026-12-08 21:43:02,Atroce,db_arena
 2026-12-08 21:43:02,Kiel D-01,db_arena
 2026-12-08 21:43:02,Moonlight Flower,db_arena
 2026-12-08 21:43:02,Phreeoni,db_arena
+2026-12-08 21:43:02,Atroce,db_arena
+2026-12-08 21:43:01,Lady Tanee,db_arena
 2026-12-08 21:43:01,Hatii,db_arena
 2026-12-08 21:43:01,Orc Lord,db_arena
 2026-12-08 21:43:01,Stormy Knight,db_arena
-2026-12-08 21:43:01,Lady Tanee,db_arena
 2026-12-08 21:43:01,Atroce,db_arena
-2026-12-08 21:43:00,Golden Thief Bug,db_arena
 2026-12-08 21:43:00,Nidhoggur&#039;s Shadow,db_arena
-2026-12-08 21:43:00,Scaraba Queen,db_arena
 2026-12-08 21:43:00,Maya,db_arena
+2026-12-08 21:43:00,Golden Thief Bug,db_arena
+2026-12-08 21:43:00,Scaraba Queen,db_arena
 2026-12-08 21:28:54,Pharaoh,0893#000255
 2026-12-08 21:28:30,Lady Tanee,0893#000255
 2026-12-08 21:27:22,Dracula of Rage,gef_d01_i
@@ -1663,22 +1669,3 @@ timestamp,mvp,map
 2026-12-08 15:23:50,Unknown,ra_pol01
 2026-12-08 15:06:13,Deep Sea Witch,iz_d05_i
 2026-12-08 15:01:05,Unknown,clock_01
-2026-12-08 14:59:49,Death Witch,nif_dun02
-2026-12-08 14:58:24,The One,amicitia2
-2026-12-08 14:57:35,Burning Fang,oz_dun02
-2026-12-08 14:55:45,Unknown,jor_back3
-2026-12-08 14:55:09,Detardeurus,abyss_03
-2026-12-08 14:54:38,Unknown,abyss_04
-2026-12-08 14:53:15,Corrupted Spider Queen,gl_cas01_
-2026-12-08 14:51:22,Drake,treasure02
-2026-12-08 14:50:03,Silent Maya,ant_d02_i
-2026-12-08 14:48:55,Ancient Tao Gunka,com_d02_i
-2026-12-08 14:48:28,Unknown,prt_mz03_i
-2026-12-08 14:47:48,Baphomet,gld_dun03
-2026-12-08 14:46:55,Orc Lord,gef_fild10
-2026-12-08 14:46:45,Moonlight Flower,gld_dun01
-2026-12-08 14:45:37,Moonlight Flower,pay_dun04
-2026-12-08 14:45:12,Dracula,gef_dun01
-2026-12-08 14:44:45,Osiris,moc_pryd04
-2026-12-08 14:43:18,Falling Bishop,abbey02
-2026-12-08 14:39:06,Stormy Knight,xmas_dun02
