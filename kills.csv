@@ -1,4 +1,5 @@
 timestamp,mvp,map
+2026-12-15 17:40:32,Stormy Knight,xmas_dun02
 2026-12-15 17:05:21,Pharaoh,in_sphinx5
 2026-12-15 16:57:25,Orc Lord,gef_fild10
 2026-12-15 16:20:56,Deep Sea Witch,iz_d05_i
@@ -600,8 +601,8 @@ timestamp,mvp,map
 2026-12-13 00:32:40,Deep Sea Kraken,iz_d04_i
 2026-12-13 00:32:37,Phreeoni,gefg_cas04
 2026-12-13 00:31:30,Hatii,prtg_cas04
-2026-12-13 00:31:29,Golden Thief Bug,prt_sewb4
 2026-12-13 00:31:29,Stormy Knight,prtg_cas04
+2026-12-13 00:31:29,Golden Thief Bug,prt_sewb4
 2026-12-13 00:31:06,Hatii,prtg_cas04
 2026-12-13 00:29:48,Stormy Knight,prtg_cas04
 2026-12-13 00:28:30,Phreeoni,moc_fild17
@@ -1522,12 +1523,12 @@ timestamp,mvp,map
 2026-12-08 21:43:03,Baphomet,db_arena
 2026-12-08 21:43:03,Egnigem Cenia,db_arena
 2026-12-08 21:43:03,Boitata,db_arena
-2026-12-08 21:43:02,White Lady,db_arena
-2026-12-08 21:43:02,Kiel D-01,db_arena
-2026-12-08 21:43:02,Moonlight Flower,db_arena
 2026-12-08 21:43:02,Atroce,db_arena
-2026-12-08 21:43:02,Phreeoni,db_arena
 2026-12-08 21:43:02,Doppelganger,db_arena
+2026-12-08 21:43:02,Moonlight Flower,db_arena
+2026-12-08 21:43:02,Kiel D-01,db_arena
+2026-12-08 21:43:02,White Lady,db_arena
+2026-12-08 21:43:02,Phreeoni,db_arena
 2026-12-08 21:43:01,Hatii,db_arena
 2026-12-08 21:43:01,Atroce,db_arena
 2026-12-08 21:43:01,Stormy Knight,db_arena
@@ -1564,8 +1565,8 @@ timestamp,mvp,map
 2026-12-08 20:30:38,Maya,anthell02
 2026-12-08 20:29:36,Pharaoh,in_sphinx5
 2026-12-08 20:27:32,Beelzebub,0893#000254
-2026-12-08 20:27:09,Lord of the Dead,0893#000254
 2026-12-08 20:27:09,Kiel D-01,kh_dun02
+2026-12-08 20:27:09,Lord of the Dead,0893#000254
 2026-12-08 20:26:47,Moonlight Flower,0893#000254
 2026-12-08 20:26:08,Dracula,gef_dun01
 2026-12-08 20:25:59,Buwaya,0778#000253
@@ -1663,8 +1664,3 @@ timestamp,mvp,map
 2026-12-08 16:54:20,Fenrir,0863#000221
 2026-12-08 16:49:32,Unknown,1160#000220
 2026-12-08 16:47:02,Unknown,1107#000219
-2026-12-08 16:45:04,Unknown,1161#000218
-2026-12-08 16:41:54,Unknown,1057#000217
-2026-12-08 16:33:25,Valkyrie Randgris,0893#000216
-2026-12-08 16:32:41,Orc Lord,0893#000216
-2026-12-08 16:31:03,Celine Kimi,0874#000215
