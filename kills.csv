@@ -1480,11 +1480,11 @@ timestamp,mvp,map
 2026-12-08 21:43:02,Kiel D-01,db_arena
 2026-12-08 21:43:02,White Lady,db_arena
 2026-12-08 21:43:02,Phreeoni,db_arena
-2026-12-08 21:43:01,Orc Lord,db_arena
-2026-12-08 21:43:01,Hatii,db_arena
-2026-12-08 21:43:01,Stormy Knight,db_arena
 2026-12-08 21:43:01,Atroce,db_arena
 2026-12-08 21:43:01,Lady Tanee,db_arena
+2026-12-08 21:43:01,Orc Lord,db_arena
+2026-12-08 21:43:01,Stormy Knight,db_arena
+2026-12-08 21:43:01,Hatii,db_arena
 2026-12-08 21:43:00,Maya,db_arena
 2026-12-08 21:43:00,Golden Thief Bug,db_arena
 2026-12-08 21:43:00,Nidhoggur&#039;s Shadow,db_arena
@@ -1662,5 +1662,3 @@ timestamp,mvp,map
 2026-12-08 11:56:31,Bijou,0903#000205
 2026-12-08 11:56:09,Bijou,0903#000205
 2026-12-08 11:04:51,Deep Sea Witch,iz_d05_i
-2026-12-08 10:58:10,Amdarais,0850#000204
-2026-12-08 10:51:11,Corrupted Soul,0849#000204
