@@ -1,4 +1,8 @@
 timestamp,mvp,map
+2026-12-15 13:49:55,Phreeoni,moc_fild17
+2026-12-15 13:48:53,Drake,treasure02
+2026-12-15 13:36:10,Pharaoh,in_sphinx5
+2026-12-15 13:35:35,Amon Ra,moc_pryd06
 2026-12-15 12:37:59,Kiel D-01,kh_dun02
 2026-12-15 12:35:47,Unknown,moc_akhet
 2026-12-15 12:35:07,Amon Ra (Nightmare),moc_prydn2
@@ -225,8 +229,8 @@ timestamp,mvp,map
 2026-12-14 15:29:09,Unknown,jor_back3
 2026-12-14 15:26:34,Death Witch,nif_dun02
 2026-12-14 15:26:10,Phreeoni,moc_fild17
-2026-12-14 15:24:50,Drake,treasure02
 2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
+2026-12-14 15:24:50,Drake,treasure02
 2026-12-14 15:24:23,Unknown,prt_mz03_i
 2026-12-14 15:23:38,Pharaoh,in_sphinx5
 2026-12-14 15:21:59,Amon Ra,moc_pryd06
@@ -1484,23 +1488,23 @@ timestamp,mvp,map
 2026-12-08 21:51:05,Unknown,1057#000257
 2026-12-08 21:48:00,Rigid Muspellskoll,mag_dun03
 2026-12-08 21:43:03,Boitata,db_arena
-2026-12-08 21:43:03,Baphomet,db_arena
 2026-12-08 21:43:03,Egnigem Cenia,db_arena
+2026-12-08 21:43:03,Baphomet,db_arena
+2026-12-08 21:43:02,Doppelganger,db_arena
 2026-12-08 21:43:02,Kiel D-01,db_arena
 2026-12-08 21:43:02,White Lady,db_arena
-2026-12-08 21:43:02,Doppelganger,db_arena
 2026-12-08 21:43:02,Moonlight Flower,db_arena
-2026-12-08 21:43:02,Atroce,db_arena
 2026-12-08 21:43:02,Phreeoni,db_arena
-2026-12-08 21:43:01,Atroce,db_arena
-2026-12-08 21:43:01,Lady Tanee,db_arena
+2026-12-08 21:43:02,Atroce,db_arena
 2026-12-08 21:43:01,Orc Lord,db_arena
 2026-12-08 21:43:01,Hatii,db_arena
 2026-12-08 21:43:01,Stormy Knight,db_arena
+2026-12-08 21:43:01,Lady Tanee,db_arena
+2026-12-08 21:43:01,Atroce,db_arena
 2026-12-08 21:43:00,Nidhoggur&#039;s Shadow,db_arena
-2026-12-08 21:43:00,Maya,db_arena
 2026-12-08 21:43:00,Golden Thief Bug,db_arena
 2026-12-08 21:43:00,Scaraba Queen,db_arena
+2026-12-08 21:43:00,Maya,db_arena
 2026-12-08 21:28:54,Pharaoh,0893#000255
 2026-12-08 21:28:30,Lady Tanee,0893#000255
 2026-12-08 21:27:22,Dracula of Rage,gef_d01_i
@@ -1668,5 +1672,3 @@ timestamp,mvp,map
 2026-12-08 14:44:45,Osiris,moc_pryd04
 2026-12-08 14:43:18,Falling Bishop,abbey02
 2026-12-08 14:39:06,Stormy Knight,xmas_dun02
-2026-12-08 12:37:55,Phreeoni,moc_fild17
-2026-12-08 12:36:34,Drake,treasure02
