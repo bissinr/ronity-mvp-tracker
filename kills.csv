@@ -1,4 +1,5 @@
 timestamp,mvp,map
+2026-12-15 18:09:55,Pharaoh,in_sphinx5
 2026-12-15 17:40:32,Stormy Knight,xmas_dun02
 2026-12-15 17:05:21,Pharaoh,in_sphinx5
 2026-12-15 16:57:25,Orc Lord,gef_fild10
@@ -262,8 +263,8 @@ timestamp,mvp,map
 2026-12-14 15:29:09,Unknown,jor_back3
 2026-12-14 15:26:34,Death Witch,nif_dun02
 2026-12-14 15:26:10,Phreeoni,moc_fild17
-2026-12-14 15:24:50,Drake,treasure02
 2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
+2026-12-14 15:24:50,Drake,treasure02
 2026-12-14 15:24:23,Unknown,prt_mz03_i
 2026-12-14 15:23:38,Pharaoh,in_sphinx5
 2026-12-14 15:21:59,Amon Ra,moc_pryd06
@@ -1520,20 +1521,20 @@ timestamp,mvp,map
 2026-12-08 21:57:35,Unknown,0891#000258
 2026-12-08 21:51:05,Unknown,1057#000257
 2026-12-08 21:48:00,Rigid Muspellskoll,mag_dun03
-2026-12-08 21:43:03,Baphomet,db_arena
 2026-12-08 21:43:03,Egnigem Cenia,db_arena
 2026-12-08 21:43:03,Boitata,db_arena
-2026-12-08 21:43:02,Kiel D-01,db_arena
+2026-12-08 21:43:03,Baphomet,db_arena
 2026-12-08 21:43:02,White Lady,db_arena
-2026-12-08 21:43:02,Phreeoni,db_arena
 2026-12-08 21:43:02,Moonlight Flower,db_arena
 2026-12-08 21:43:02,Doppelganger,db_arena
 2026-12-08 21:43:02,Atroce,db_arena
-2026-12-08 21:43:01,Hatii,db_arena
-2026-12-08 21:43:01,Atroce,db_arena
+2026-12-08 21:43:02,Phreeoni,db_arena
+2026-12-08 21:43:02,Kiel D-01,db_arena
 2026-12-08 21:43:01,Stormy Knight,db_arena
-2026-12-08 21:43:01,Orc Lord,db_arena
 2026-12-08 21:43:01,Lady Tanee,db_arena
+2026-12-08 21:43:01,Atroce,db_arena
+2026-12-08 21:43:01,Hatii,db_arena
+2026-12-08 21:43:01,Orc Lord,db_arena
 2026-12-08 21:43:00,Maya,db_arena
 2026-12-08 21:43:00,Nidhoggur&#039;s Shadow,db_arena
 2026-12-08 21:43:00,Scaraba Queen,db_arena
@@ -1621,8 +1622,8 @@ timestamp,mvp,map
 2026-12-08 18:15:52,Amon Ra (Nightmare),moc_prydn2
 2026-12-08 18:13:18,Dracula,gef_dun01
 2026-12-08 18:12:49,Moonlight Flower,pay_dun04
-2026-12-08 18:12:28,Turtle General,tur_dun04
 2026-12-08 18:12:28,Osiris,moc_pryd04
+2026-12-08 18:12:28,Turtle General,tur_dun04
 2026-12-08 18:11:32,Detardeurus,abyss_03
 2026-12-08 18:10:29,Unknown,abyss_04
 2026-12-08 18:10:10,Pharaoh,in_sphinx5
@@ -1642,18 +1643,3 @@ timestamp,mvp,map
 2026-12-08 17:28:57,Unknown,1161#000232
 2026-12-08 17:22:15,Fenrir,0863#000231
 2026-12-08 17:19:14,Celine Kimi,0874#000230
-2026-12-08 17:15:10,Unknown,1160#000229
-2026-12-08 17:12:55,Unknown,1107#000228
-2026-12-08 17:11:05,Unknown,1161#000227
-2026-12-08 17:08:41,Fenrir,0863#000226
-2026-12-08 17:07:12,Atroce,0893#000225
-2026-12-08 17:06:51,Leak,0893#000225
-2026-12-08 17:06:29,Moonlight Flower,0893#000225
-2026-12-08 17:04:32,Unknown,jor_root3
-2026-12-08 17:03:24,Corrupted Spider Queen,gl_cas01_
-2026-12-08 17:02:52,Dracula,gef_dun01
-2026-12-08 17:02:43,Stormy Knight,xmas_dun02
-2026-12-08 17:02:22,Moonlight Flower,pay_dun04
-2026-12-08 17:01:51,Unknown,1160#000224
-2026-12-08 17:01:50,Osiris,moc_pryd04
-2026-12-08 17:00:34,Unknown,jor_back4
