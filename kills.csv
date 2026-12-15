@@ -1,4 +1,6 @@
 timestamp,mvp,map
+2026-12-15 20:52:00,Dracula of Rage,gef_d01_i
+2026-12-15 20:46:58,Deep Sea Witch,iz_d05_i
 2026-12-15 20:37:21,Phreeoni,gefg_cas03
 2026-12-15 20:36:01,Corrupted Dark Lord,gl_cas01_
 2026-12-15 20:31:52,Phreeoni,moc_fild17
@@ -634,8 +636,8 @@ timestamp,mvp,map
 2026-12-13 00:32:40,Deep Sea Kraken,iz_d04_i
 2026-12-13 00:32:37,Phreeoni,gefg_cas04
 2026-12-13 00:31:30,Hatii,prtg_cas04
-2026-12-13 00:31:29,Golden Thief Bug,prt_sewb4
 2026-12-13 00:31:29,Stormy Knight,prtg_cas04
+2026-12-13 00:31:29,Golden Thief Bug,prt_sewb4
 2026-12-13 00:31:06,Hatii,prtg_cas04
 2026-12-13 00:29:48,Stormy Knight,prtg_cas04
 2026-12-13 00:28:30,Phreeoni,moc_fild17
@@ -1553,24 +1555,24 @@ timestamp,mvp,map
 2026-12-08 21:57:35,Unknown,0891#000258
 2026-12-08 21:51:05,Unknown,1057#000257
 2026-12-08 21:48:00,Rigid Muspellskoll,mag_dun03
-2026-12-08 21:43:03,Boitata,db_arena
 2026-12-08 21:43:03,Egnigem Cenia,db_arena
 2026-12-08 21:43:03,Baphomet,db_arena
-2026-12-08 21:43:02,White Lady,db_arena
-2026-12-08 21:43:02,Phreeoni,db_arena
-2026-12-08 21:43:02,Kiel D-01,db_arena
-2026-12-08 21:43:02,Doppelganger,db_arena
+2026-12-08 21:43:03,Boitata,db_arena
 2026-12-08 21:43:02,Moonlight Flower,db_arena
 2026-12-08 21:43:02,Atroce,db_arena
+2026-12-08 21:43:02,Kiel D-01,db_arena
+2026-12-08 21:43:02,Phreeoni,db_arena
+2026-12-08 21:43:02,White Lady,db_arena
+2026-12-08 21:43:02,Doppelganger,db_arena
 2026-12-08 21:43:01,Orc Lord,db_arena
 2026-12-08 21:43:01,Stormy Knight,db_arena
 2026-12-08 21:43:01,Hatii,db_arena
 2026-12-08 21:43:01,Atroce,db_arena
 2026-12-08 21:43:01,Lady Tanee,db_arena
-2026-12-08 21:43:00,Golden Thief Bug,db_arena
-2026-12-08 21:43:00,Scaraba Queen,db_arena
-2026-12-08 21:43:00,Maya,db_arena
 2026-12-08 21:43:00,Nidhoggur&#039;s Shadow,db_arena
+2026-12-08 21:43:00,Scaraba Queen,db_arena
+2026-12-08 21:43:00,Golden Thief Bug,db_arena
+2026-12-08 21:43:00,Maya,db_arena
 2026-12-08 21:28:54,Pharaoh,0893#000255
 2026-12-08 21:28:30,Lady Tanee,0893#000255
 2026-12-08 21:27:22,Dracula of Rage,gef_d01_i
@@ -1598,8 +1600,8 @@ timestamp,mvp,map
 2026-12-08 20:30:38,Maya,anthell02
 2026-12-08 20:29:36,Pharaoh,in_sphinx5
 2026-12-08 20:27:32,Beelzebub,0893#000254
-2026-12-08 20:27:09,Lord of the Dead,0893#000254
 2026-12-08 20:27:09,Kiel D-01,kh_dun02
+2026-12-08 20:27:09,Lord of the Dead,0893#000254
 2026-12-08 20:26:47,Moonlight Flower,0893#000254
 2026-12-08 20:26:08,Dracula,gef_dun01
 2026-12-08 20:25:59,Buwaya,0778#000253
@@ -1613,9 +1615,3 @@ timestamp,mvp,map
 2026-12-08 20:13:52,Unknown,0892#000248
 2026-12-08 20:10:33,Unknown,0891#000248
 2026-12-08 20:05:03,Unknown,1057#000247
-2026-12-08 19:57:23,Unknown,1057#000246
-2026-12-08 19:51:05,Infinite Tao Gunka,0902#000245
-2026-12-08 19:50:02,Infinite Orc Hero,0902#000245
-2026-12-08 19:49:19,Infinite Phreeoni,0902#000245
-2026-12-08 19:48:32,Infinite Osiris,0902#000245
-2026-12-08 19:47:41,Infinite Eddga,0902#000245
