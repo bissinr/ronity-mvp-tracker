@@ -1,4 +1,8 @@
 timestamp,mvp,map
+2026-12-16 12:49:01,Unknown,moc_akhet
+2026-12-16 12:47:36,Kiel D-01,kh_dun02
+2026-12-16 12:46:39,Amon Ra,moc_pryd06
+2026-12-16 12:46:07,Amon Ra (Nightmare),moc_prydn2
 2026-12-16 12:15:15,Corrupted Dark Lord,gl_cas01_
 2026-12-16 12:14:01,Corrupted Spider Queen,gl_cas01_
 2026-12-16 12:04:54,Phreeoni,moc_fild17
@@ -379,8 +383,8 @@ timestamp,mvp,map
 2026-12-14 15:29:09,Unknown,jor_back3
 2026-12-14 15:26:34,Death Witch,nif_dun02
 2026-12-14 15:26:10,Phreeoni,moc_fild17
-2026-12-14 15:24:50,Drake,treasure02
 2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
+2026-12-14 15:24:50,Drake,treasure02
 2026-12-14 15:24:23,Unknown,prt_mz03_i
 2026-12-14 15:23:38,Pharaoh,in_sphinx5
 2026-12-14 15:21:59,Amon Ra,moc_pryd06
@@ -718,8 +722,8 @@ timestamp,mvp,map
 2026-12-13 00:32:40,Deep Sea Kraken,iz_d04_i
 2026-12-13 00:32:37,Phreeoni,gefg_cas04
 2026-12-13 00:31:30,Hatii,prtg_cas04
-2026-12-13 00:31:29,Stormy Knight,prtg_cas04
 2026-12-13 00:31:29,Golden Thief Bug,prt_sewb4
+2026-12-13 00:31:29,Stormy Knight,prtg_cas04
 2026-12-13 00:31:06,Hatii,prtg_cas04
 2026-12-13 00:29:48,Stormy Knight,prtg_cas04
 2026-12-13 00:28:30,Phreeoni,moc_fild17
@@ -1554,6 +1558,3 @@ timestamp,mvp,map
 2026-12-09 14:49:16,Dracula,gef_dun01
 2026-12-09 14:47:56,Deep Sea Witch,iz_d05_i
 2026-12-09 12:18:25,Deep Sea Kraken,iz_d04_i
-2026-12-09 12:00:31,Phreeoni,moc_fild17
-2026-12-09 11:55:44,Drake,treasure02
-2026-12-09 11:37:42,Captain Ferlock,0887#000273
