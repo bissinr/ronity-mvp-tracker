@@ -1,4 +1,16 @@
 timestamp,mvp,map
+2026-12-16 19:59:45,Unknown,moc_akhet
+2026-12-16 19:59:04,Osiris,moc_pryd04
+2026-12-16 19:58:32,Amon Ra,moc_pryd06
+2026-12-16 19:58:06,Amon Ra (Nightmare),moc_prydn2
+2026-12-16 19:53:58,Silent Maya,ant_d02_i
+2026-12-16 19:52:41,Professor Celia,lhz_dun04
+2026-12-16 19:51:50,Moonlight Flower,pay_dun04
+2026-12-16 19:51:29,Dracula,gef_dun01
+2026-12-16 19:50:53,Whitesmith Howard,lhz_dun03
+2026-12-16 19:50:49,Falling Bishop,abbey02
+2026-12-16 19:50:10,Egnigem Cenia,lhz_dun02
+2026-12-16 19:49:11,Ominous Turtle General,tur_d04_i
 2026-12-16 19:20:49,Stormy Knight,xmas_dun02
 2026-12-16 19:18:18,Boss Meow,ba_lost
 2026-12-16 19:16:27,General Daehyun,gld2_pay
@@ -442,8 +454,8 @@ timestamp,mvp,map
 2026-12-14 15:29:09,Unknown,jor_back3
 2026-12-14 15:26:34,Death Witch,nif_dun02
 2026-12-14 15:26:10,Phreeoni,moc_fild17
-2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
 2026-12-14 15:24:50,Drake,treasure02
+2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
 2026-12-14 15:24:23,Unknown,prt_mz03_i
 2026-12-14 15:23:38,Pharaoh,in_sphinx5
 2026-12-14 15:21:59,Amon Ra,moc_pryd06
@@ -781,8 +793,8 @@ timestamp,mvp,map
 2026-12-13 00:32:40,Deep Sea Kraken,iz_d04_i
 2026-12-13 00:32:37,Phreeoni,gefg_cas04
 2026-12-13 00:31:30,Hatii,prtg_cas04
-2026-12-13 00:31:29,Stormy Knight,prtg_cas04
 2026-12-13 00:31:29,Golden Thief Bug,prt_sewb4
+2026-12-13 00:31:29,Stormy Knight,prtg_cas04
 2026-12-13 00:31:06,Hatii,prtg_cas04
 2026-12-13 00:29:48,Stormy Knight,prtg_cas04
 2026-12-13 00:28:30,Phreeoni,moc_fild17
@@ -1569,6 +1581,3 @@ timestamp,mvp,map
 2026-12-09 19:12:44,Detardeurus,abyss_03
 2026-12-09 19:12:19,Unknown,abyss_04
 2026-12-09 19:08:29,Stormy Knight,xmas_dun02
-2026-12-09 18:56:15,Dracula,gef_dun01
-2026-12-09 18:50:03,Moonlight Flower,pay_dun04
-2026-12-09 18:48:28,Deep Sea Witch,iz_d05_i
