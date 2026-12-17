@@ -1,4 +1,10 @@
 timestamp,mvp,map
+2026-12-17 21:30:16,Unknown,clock_01
+2026-12-17 21:28:03,Death Witch,nif_dun02
+2026-12-17 21:25:42,Unknown,prt_mz03_i
+2026-12-17 21:24:53,Unknown,jor_root3
+2026-12-17 21:22:58,Falling Bishop,abbey02
+2026-12-17 21:16:07,Unknown,jor_back3
 2026-12-17 21:07:51,Doppelganger,gef_dun02
 2026-12-17 21:07:40,Stormy Knight,xmas_dun02
 2026-12-17 21:00:46,Ominous Turtle General,tur_d04_i
@@ -1562,4 +1568,3 @@ timestamp,mvp,map
 2026-12-10 20:37:55,Pharaoh,in_sphinx5
 2026-12-10 20:34:45,Phreeoni,moc_fild17
 2026-12-10 20:33:59,Drake,treasure02
-2026-12-10 20:23:21,Unknown,mjo_wst01
