@@ -1,4 +1,16 @@
 timestamp,mvp,map
+2026-12-17 20:44:47,Moonlight Flower,payg_cas03
+2026-12-17 20:44:01,Moonlight Flower,payg_cas02
+2026-12-17 20:43:59,Eddga,payg_cas02
+2026-12-17 20:42:40,Moonlight Flower,payg_cas02
+2026-12-17 20:40:54,Eddga,payg_cas02
+2026-12-17 20:40:37,Moonlight Flower,payg_cas01
+2026-12-17 20:40:33,Eddga,payg_cas01
+2026-12-17 20:40:06,Eddga,payg_cas01
+2026-12-17 20:39:32,Moonlight Flower,payg_cas01
+2026-12-17 20:38:42,Kiel D-01,kh_dun02
+2026-12-17 20:38:35,Jewel Ungoliant,ein_dun03
+2026-12-17 20:33:52,Silent Maya,ant_d02_i
 2026-12-17 20:19:10,Pharaoh,in_sphinx5
 2026-12-17 20:14:56,Corrupted Spider Queen,gl_cas01_
 2026-12-17 20:07:58,Corrupted Dark Lord,gl_cas01_
@@ -621,8 +633,8 @@ timestamp,mvp,map
 2026-12-14 15:29:09,Unknown,jor_back3
 2026-12-14 15:26:34,Death Witch,nif_dun02
 2026-12-14 15:26:10,Phreeoni,moc_fild17
-2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
 2026-12-14 15:24:50,Drake,treasure02
+2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
 2026-12-14 15:24:23,Unknown,prt_mz03_i
 2026-12-14 15:23:38,Pharaoh,in_sphinx5
 2026-12-14 15:21:59,Amon Ra,moc_pryd06
@@ -1535,11 +1547,3 @@ timestamp,mvp,map
 2026-12-10 20:06:28,Kiel D-01,kh_dun02
 2026-12-10 19:51:43,Orc Lord,gef_fild10
 2026-12-10 19:50:01,Deep Sea Kraken,iz_d04_i
-2026-12-10 19:45:00,Lord of the Dead,niflheim
-2026-12-10 19:43:18,Dracula,gef_dun01
-2026-12-10 19:43:04,Gopinich,mosk_dun03
-2026-12-10 19:42:11,Amon Ra,moc_pryd06
-2026-12-10 19:41:04,Amon Ra (Nightmare),moc_prydn2
-2026-12-10 19:40:47,Moonlight Flower,pay_dun04
-2026-12-10 19:40:16,Osiris,moc_pryd04
-2026-12-10 19:31:06,Venomous Chimera,slabw01
