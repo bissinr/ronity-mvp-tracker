@@ -1,4 +1,14 @@
 timestamp,mvp,map
+2026-12-17 14:29:37,The One,amicitia2
+2026-12-17 14:28:13,Unknown,clock_01
+2026-12-17 14:24:28,Unknown,prt_mz03_i
+2026-12-17 14:24:01,Death Witch,nif_dun02
+2026-12-17 14:20:48,Kiel D-01,kh_dun02
+2026-12-17 14:17:57,Unknown,jor_root3
+2026-12-17 14:13:52,Unknown,jor_back3
+2026-12-17 14:09:14,Hatii,xmas_fild01
+2026-12-17 14:08:39,Pharaoh,in_sphinx5
+2026-12-17 14:02:00,Ancient Tao Gunka,com_d02_i
 2026-12-17 13:49:56,General Daehyun,gld2_pay
 2026-12-17 13:47:29,Gioia,gld2_ald
 2026-12-17 13:45:56,Dark Guardian Kades,gld2_gef
@@ -552,8 +562,8 @@ timestamp,mvp,map
 2026-12-14 15:29:09,Unknown,jor_back3
 2026-12-14 15:26:34,Death Witch,nif_dun02
 2026-12-14 15:26:10,Phreeoni,moc_fild17
-2026-12-14 15:24:50,Drake,treasure02
 2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
+2026-12-14 15:24:50,Drake,treasure02
 2026-12-14 15:24:23,Unknown,prt_mz03_i
 2026-12-14 15:23:38,Pharaoh,in_sphinx5
 2026-12-14 15:21:59,Amon Ra,moc_pryd06
@@ -891,8 +901,8 @@ timestamp,mvp,map
 2026-12-13 00:32:40,Deep Sea Kraken,iz_d04_i
 2026-12-13 00:32:37,Phreeoni,gefg_cas04
 2026-12-13 00:31:30,Hatii,prtg_cas04
-2026-12-13 00:31:29,Golden Thief Bug,prt_sewb4
 2026-12-13 00:31:29,Stormy Knight,prtg_cas04
+2026-12-13 00:31:29,Golden Thief Bug,prt_sewb4
 2026-12-13 00:31:06,Hatii,prtg_cas04
 2026-12-13 00:29:48,Stormy Knight,prtg_cas04
 2026-12-13 00:28:30,Phreeoni,moc_fild17
@@ -1539,9 +1549,3 @@ timestamp,mvp,map
 2026-12-10 13:49:15,Silent Maya,ant_d02_i
 2026-12-10 13:35:41,Phreeoni,moc_fild17
 2026-12-10 13:34:37,Drake,treasure02
-2026-12-10 13:29:46,Stormy Knight,xmas_dun02
-2026-12-10 13:27:29,Ifrit,thor_v03
-2026-12-10 13:19:04,Unknown,jor_root3
-2026-12-10 13:14:17,Unknown,jor_back4
-2026-12-10 13:11:02,Unknown,jor_back3
-2026-12-10 13:03:22,Burning Fang,oz_dun02
