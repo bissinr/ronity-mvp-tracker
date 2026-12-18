@@ -1,4 +1,7 @@
 timestamp,mvp,map
+2026-12-18 15:22:13,Deep Sea Kraken,iz_d04_i
+2026-12-18 15:15:05,Pharaoh,in_sphinx5
+2026-12-18 15:02:34,Drake,treasure02
 2026-12-18 14:59:16,Dark Lord,gld_dun04_2
 2026-12-18 14:57:58,Atroce,gld_dun03_2
 2026-12-18 14:57:05,Maya,gld_dun02_2
@@ -49,8 +52,8 @@ timestamp,mvp,map
 2026-12-18 10:28:49,Unknown,jor_back4
 2026-12-18 10:24:16,Kiel D-01,kh_dun02
 2026-12-18 10:22:03,Pharaoh,in_sphinx5
-2026-12-18 08:43:25,Dracula,gef_dun01
 2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
+2026-12-18 08:43:25,Dracula,gef_dun01
 2026-12-18 08:33:34,Osiris,moc_pryd04
 2026-12-18 08:25:50,Moonlight Flower,pay_dun04
 2026-12-18 07:44:31,Falling Bishop,abbey02
@@ -1542,8 +1545,3 @@ timestamp,mvp,map
 2026-12-11 14:35:58,Phreeoni,moc_fild17
 2026-12-11 14:31:49,Drake,treasure02
 2026-12-11 14:31:47,Golden Thief Bug,prt_sewb4
-2026-12-11 14:11:03,Tao Gunka,beach_dun
-2026-12-11 14:10:07,Corrupted Spider Queen,gl_cas01_
-2026-12-11 14:09:44,Unknown,ra_pol01
-2026-12-11 14:08:55,Corrupted Dark Lord,gl_cas01_
-2026-12-11 14:02:41,Unknown,mjo_wst01
