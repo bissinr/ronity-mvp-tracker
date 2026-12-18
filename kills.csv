@@ -1,4 +1,8 @@
 timestamp,mvp,map
+2026-12-18 01:17:25,Dracula of Rage,gef_d01_i
+2026-12-18 01:15:32,Doppelganger,gef_dun02
+2026-12-18 01:14:33,Dracula,gef_dun01
+2026-12-18 01:08:46,Pharaoh,in_sphinx5
 2026-12-18 00:32:53,RSX-0806,ein_dun02
 2026-12-18 00:25:50,Ominous Turtle General,tur_d04_i
 2026-12-18 00:22:31,Turtle General,tur_dun04
@@ -694,8 +698,8 @@ timestamp,mvp,map
 2026-12-14 15:29:09,Unknown,jor_back3
 2026-12-14 15:26:34,Death Witch,nif_dun02
 2026-12-14 15:26:10,Phreeoni,moc_fild17
-2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
 2026-12-14 15:24:50,Drake,treasure02
+2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
 2026-12-14 15:24:23,Unknown,prt_mz03_i
 2026-12-14 15:23:38,Pharaoh,in_sphinx5
 2026-12-14 15:21:59,Amon Ra,moc_pryd06
@@ -1033,8 +1037,8 @@ timestamp,mvp,map
 2026-12-13 00:32:40,Deep Sea Kraken,iz_d04_i
 2026-12-13 00:32:37,Phreeoni,gefg_cas04
 2026-12-13 00:31:30,Hatii,prtg_cas04
-2026-12-13 00:31:29,Stormy Knight,prtg_cas04
 2026-12-13 00:31:29,Golden Thief Bug,prt_sewb4
+2026-12-13 00:31:29,Stormy Knight,prtg_cas04
 2026-12-13 00:31:06,Hatii,prtg_cas04
 2026-12-13 00:29:48,Stormy Knight,prtg_cas04
 2026-12-13 00:28:30,Phreeoni,moc_fild17
@@ -1539,11 +1543,3 @@ timestamp,mvp,map
 2026-12-11 01:18:59,Drake,treasure02
 2026-12-11 01:10:41,Golden Thief Bug,prt_sewb4
 2026-12-11 00:33:35,Dracula,gef_dun01
-2026-12-11 00:21:36,Unknown,jor_back3
-2026-12-11 00:19:33,Hatii,xmas_fild01
-2026-12-11 00:17:58,Corrupted Spider Queen,gl_cas01_
-2026-12-11 00:17:24,Corrupted Dark Lord,gl_cas01_
-2026-12-11 00:15:39,Pharaoh,in_sphinx5
-2026-12-11 00:11:10,Tao Gunka,beach_dun
-2026-12-11 00:10:17,Death Witch,nif_dun02
-2026-12-11 00:07:12,Golden Thief Bug,prt_sewb4
