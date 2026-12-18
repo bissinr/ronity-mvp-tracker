@@ -1,4 +1,20 @@
 timestamp,mvp,map
+2026-12-18 14:59:16,Dark Lord,gld_dun04_2
+2026-12-18 14:57:58,Atroce,gld_dun03_2
+2026-12-18 14:57:05,Maya,gld_dun02_2
+2026-12-18 14:56:23,Eddga,gld_dun01_2
+2026-12-18 14:55:23,Dark Lord,gl_chyard
+2026-12-18 14:50:59,Osiris,moc_pryd04
+2026-12-18 14:48:10,Amon Ra,moc_pryd06
+2026-12-18 14:46:46,White Lady,lou_dun03
+2026-12-18 14:46:14,Corrupted Dark Lord,gl_cas01_
+2026-12-18 14:45:45,Evil Snake Lord,gon_dun03
+2026-12-18 14:41:20,Corrupted Spider Queen,gl_cas01_
+2026-12-18 14:41:02,Unknown,prt_mz03_i
+2026-12-18 14:37:17,Ancient Tao Gunka,com_d02_i
+2026-12-18 14:36:16,Ominous Turtle General,tur_d04_i
+2026-12-18 14:34:53,Turtle General,tur_dun04
+2026-12-18 14:34:18,Phreeoni,moc_fild17
 2026-12-18 14:30:45,Doppelganger,gef_dun02
 2026-12-18 14:29:20,Dracula,gef_dun01
 2026-12-18 14:05:35,Pharaoh,in_sphinx5
@@ -33,8 +49,8 @@ timestamp,mvp,map
 2026-12-18 10:28:49,Unknown,jor_back4
 2026-12-18 10:24:16,Kiel D-01,kh_dun02
 2026-12-18 10:22:03,Pharaoh,in_sphinx5
-2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
 2026-12-18 08:43:25,Dracula,gef_dun01
+2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
 2026-12-18 08:33:34,Osiris,moc_pryd04
 2026-12-18 08:25:50,Moonlight Flower,pay_dun04
 2026-12-18 07:44:31,Falling Bishop,abbey02
@@ -1128,8 +1144,8 @@ timestamp,mvp,map
 2026-12-13 00:32:40,Deep Sea Kraken,iz_d04_i
 2026-12-13 00:32:37,Phreeoni,gefg_cas04
 2026-12-13 00:31:30,Hatii,prtg_cas04
-2026-12-13 00:31:29,Golden Thief Bug,prt_sewb4
 2026-12-13 00:31:29,Stormy Knight,prtg_cas04
+2026-12-13 00:31:29,Golden Thief Bug,prt_sewb4
 2026-12-13 00:31:06,Hatii,prtg_cas04
 2026-12-13 00:29:48,Stormy Knight,prtg_cas04
 2026-12-13 00:28:30,Phreeoni,moc_fild17
@@ -1531,9 +1547,3 @@ timestamp,mvp,map
 2026-12-11 14:09:44,Unknown,ra_pol01
 2026-12-11 14:08:55,Corrupted Dark Lord,gl_cas01_
 2026-12-11 14:02:41,Unknown,mjo_wst01
-2026-12-11 13:40:47,Baphomet,gld_dun03
-2026-12-11 13:38:08,Pharaoh,in_sphinx5
-2026-12-11 13:35:33,Stormy Knight,xmas_dun02
-2026-12-11 13:35:29,Dracula,gef_dun01
-2026-12-11 13:34:23,Ancient Wootan Defender,com_d02_i
-2026-12-11 13:32:41,Baphomet,prt_maze03
