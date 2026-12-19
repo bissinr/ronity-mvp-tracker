@@ -1,4 +1,6 @@
 timestamp,mvp,map
+2026-12-19 00:48:32,Osiris,moc_pryd04
+2026-12-19 00:46:29,Pharaoh,in_sphinx5
 2026-12-19 00:45:02,Kiel D-01,kh_dun02
 2026-12-18 23:39:30,Phreeoni,moc_fild17
 2026-12-18 23:37:41,Drake,treasure02
@@ -1230,8 +1232,8 @@ timestamp,mvp,map
 2026-12-13 00:32:40,Deep Sea Kraken,iz_d04_i
 2026-12-13 00:32:37,Phreeoni,gefg_cas04
 2026-12-13 00:31:30,Hatii,prtg_cas04
-2026-12-13 00:31:29,Stormy Knight,prtg_cas04
 2026-12-13 00:31:29,Golden Thief Bug,prt_sewb4
+2026-12-13 00:31:29,Stormy Knight,prtg_cas04
 2026-12-13 00:31:06,Hatii,prtg_cas04
 2026-12-13 00:29:48,Stormy Knight,prtg_cas04
 2026-12-13 00:28:30,Phreeoni,moc_fild17
@@ -1470,8 +1472,3 @@ timestamp,mvp,map
 2026-12-12 00:12:46,Rigid Muspellskoll,mag_dun03
 2026-12-12 00:12:25,Kiel D-01,kh_dun02
 2026-12-12 00:09:04,Venomous Chimera,slabw01
-2026-12-12 00:00:23,Orc Hero,gefg_cas02
-2026-12-11 23:59:11,Phreeoni,gefg_cas02
-2026-12-11 23:58:10,Doppelganger,gef_dun02
-2026-12-11 23:56:07,Dracula,gef_dun01
-2026-12-11 23:50:52,Unknown,mjo_wst01
