@@ -1,4 +1,13 @@
 timestamp,mvp,map
+2026-12-19 14:20:20,Falling Bishop,abbey02
+2026-12-19 14:19:44,Dracula,gef_dun01
+2026-12-19 14:15:24,Ancient Wootan Defender,com_d02_i
+2026-12-19 14:14:41,Unknown,prt_mz03_i
+2026-12-19 14:12:16,Boitata,bra_dun02
+2026-12-19 14:09:58,Gopinich,mosk_dun03
+2026-12-19 14:08:48,RSX-0806,ein_dun02
+2026-12-19 14:07:12,Kiel D-01,kh_dun02
+2026-12-19 14:04:26,Hatii,xmas_fild01
 2026-12-19 13:19:46,Drake,treasure02
 2026-12-19 13:18:51,Detardeurus,prt_fild05
 2026-12-19 13:18:24,Ifrit,prt_fild05
@@ -242,8 +251,8 @@ timestamp,mvp,map
 2026-12-18 10:28:49,Unknown,jor_back4
 2026-12-18 10:24:16,Kiel D-01,kh_dun02
 2026-12-18 10:22:03,Pharaoh,in_sphinx5
-2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
 2026-12-18 08:43:25,Dracula,gef_dun01
+2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
 2026-12-18 08:33:34,Osiris,moc_pryd04
 2026-12-18 08:25:50,Moonlight Flower,pay_dun04
 2026-12-18 07:44:31,Falling Bishop,abbey02
@@ -1337,8 +1346,8 @@ timestamp,mvp,map
 2026-12-13 00:32:40,Deep Sea Kraken,iz_d04_i
 2026-12-13 00:32:37,Phreeoni,gefg_cas04
 2026-12-13 00:31:30,Hatii,prtg_cas04
-2026-12-13 00:31:29,Golden Thief Bug,prt_sewb4
 2026-12-13 00:31:29,Stormy Knight,prtg_cas04
+2026-12-13 00:31:29,Golden Thief Bug,prt_sewb4
 2026-12-13 00:31:06,Hatii,prtg_cas04
 2026-12-13 00:29:48,Stormy Knight,prtg_cas04
 2026-12-13 00:28:30,Phreeoni,moc_fild17
@@ -1497,5 +1506,3 @@ timestamp,mvp,map
 2026-12-12 13:24:16,Death Witch,nif_dun02
 2026-12-12 13:21:42,Moonlight Flower,pay_dun04
 2026-12-12 13:21:20,Osiris,moc_pryd04
-2026-12-12 13:15:38,The One,amicitia2
-2026-12-12 13:11:01,Dracula,gef_dun01
