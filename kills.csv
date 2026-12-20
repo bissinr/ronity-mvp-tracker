@@ -1,4 +1,9 @@
 timestamp,mvp,map
+2026-12-20 19:09:37,Unknown,abyss_04
+2026-12-20 19:08:37,Detardeurus,abyss_03
+2026-12-20 19:07:51,Corrupted Spider Queen,gl_cas01_
+2026-12-20 19:01:48,Spider Chariot,rockmi1
+2026-12-20 19:00:37,Deep Sea Witch,iz_d05_i
 2026-12-20 18:52:44,Baphomet,gld_dun03
 2026-12-20 18:52:15,Moonlight Flower,gld_dun01
 2026-12-20 18:51:24,Falling Bishop,abbey02
@@ -236,8 +241,8 @@ timestamp,mvp,map
 2026-12-19 20:30:57,Moonlight Flower,gefg_cas02
 2026-12-19 20:30:25,Orc Hero,gefg_cas01
 2026-12-19 20:30:09,Amon Ra (Nightmare),moc_prydn2
-2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
+2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:24,Phreeoni,gefg_cas01
 2026-12-19 20:27:52,Lord of the Dead,niflheim
 2026-12-19 20:25:12,Gopinich,mosk_dun03
@@ -556,8 +561,8 @@ timestamp,mvp,map
 2026-12-18 10:28:49,Unknown,jor_back4
 2026-12-18 10:24:16,Kiel D-01,kh_dun02
 2026-12-18 10:22:03,Pharaoh,in_sphinx5
-2026-12-18 08:43:25,Dracula,gef_dun01
 2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
+2026-12-18 08:43:25,Dracula,gef_dun01
 2026-12-18 08:33:34,Osiris,moc_pryd04
 2026-12-18 08:25:50,Moonlight Flower,pay_dun04
 2026-12-18 07:44:31,Falling Bishop,abbey02
@@ -1312,8 +1317,8 @@ timestamp,mvp,map
 2026-12-14 15:29:09,Unknown,jor_back3
 2026-12-14 15:26:34,Death Witch,nif_dun02
 2026-12-14 15:26:10,Phreeoni,moc_fild17
-2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
 2026-12-14 15:24:50,Drake,treasure02
+2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
 2026-12-14 15:24:23,Unknown,prt_mz03_i
 2026-12-14 15:23:38,Pharaoh,in_sphinx5
 2026-12-14 15:21:59,Amon Ra,moc_pryd06
@@ -1482,7 +1487,3 @@ timestamp,mvp,map
 2026-12-13 18:29:09,Drake,treasure02
 2026-12-13 18:27:08,Kiel D-01,kh_dun02
 2026-12-13 18:23:17,Mistress,gld_dun02
-2026-12-13 18:10:22,Pharaoh,in_sphinx5
-2026-12-13 18:09:03,Golden Thief Bug,prt_sewb4
-2026-12-13 18:08:02,Amon Ra (Nightmare),moc_prydn2
-2026-12-13 18:06:54,Falling Bishop,abbey02
