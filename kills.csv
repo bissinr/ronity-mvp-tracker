@@ -1,4 +1,5 @@
 timestamp,mvp,map
+2026-12-20 17:35:49,Ancient Wootan Defender,com_d02_i
 2026-12-20 17:25:36,Unknown,prt_mz03_i
 2026-12-20 17:12:55,Amon Ra,moc_pryd06
 2026-12-20 17:12:37,Deep Sea Kraken,iz_d04_i
@@ -216,8 +217,8 @@ timestamp,mvp,map
 2026-12-19 20:30:57,Moonlight Flower,gefg_cas02
 2026-12-19 20:30:25,Orc Hero,gefg_cas01
 2026-12-19 20:30:09,Amon Ra (Nightmare),moc_prydn2
-2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
 2026-12-19 20:29:59,Drake,treasure02
+2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
 2026-12-19 20:29:24,Phreeoni,gefg_cas01
 2026-12-19 20:27:52,Lord of the Dead,niflheim
 2026-12-19 20:25:12,Gopinich,mosk_dun03
@@ -536,8 +537,8 @@ timestamp,mvp,map
 2026-12-18 10:28:49,Unknown,jor_back4
 2026-12-18 10:24:16,Kiel D-01,kh_dun02
 2026-12-18 10:22:03,Pharaoh,in_sphinx5
-2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
 2026-12-18 08:43:25,Dracula,gef_dun01
+2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
 2026-12-18 08:33:34,Osiris,moc_pryd04
 2026-12-18 08:25:50,Moonlight Flower,pay_dun04
 2026-12-18 07:44:31,Falling Bishop,abbey02
@@ -1478,7 +1479,3 @@ timestamp,mvp,map
 2026-12-13 16:49:00,Stalker Gertie,lhz_dun04
 2026-12-13 16:48:51,Corrupted Spider Queen,gl_cas01_
 2026-12-13 16:47:14,Corrupted Dark Lord,gl_cas01_
-2026-12-13 16:44:52,Lord Knight Seyren,lhz_dun03
-2026-12-13 16:43:27,Hatii,xmas_fild01
-2026-12-13 16:41:51,Pharaoh,in_sphinx5
-2026-12-13 16:41:25,Golden Thief Bug,prt_sewb4
