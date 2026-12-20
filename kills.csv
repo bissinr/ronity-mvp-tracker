@@ -1,4 +1,15 @@
 timestamp,mvp,map
+2026-12-20 14:59:30,Orc Hero,gef_fild03
+2026-12-20 14:57:39,Orc Lord,gef_fild10
+2026-12-20 14:56:38,Amon Ra,moc_pryd06
+2026-12-20 14:54:23,Unknown,moc_akhet
+2026-12-20 14:50:32,Amon Ra (Nightmare),moc_prydn2
+2026-12-20 14:49:57,Kiel D-01,kh_dun02
+2026-12-20 14:48:14,Time Holder,c_tower3_
+2026-12-20 14:46:50,The One,amicitia2
+2026-12-20 14:42:04,Moonlight Flower,pay_dun04
+2026-12-20 14:41:43,Gioia,gld2_ald
+2026-12-20 14:41:16,Pharaoh,in_sphinx5
 2026-12-20 14:35:50,Rigid Muspellskoll,mag_dun03
 2026-12-20 14:30:59,Corrupted Dark Lord,gl_cas01_
 2026-12-20 14:27:16,Lord of the Dead,niflheim
@@ -1255,8 +1266,8 @@ timestamp,mvp,map
 2026-12-14 15:29:09,Unknown,jor_back3
 2026-12-14 15:26:34,Death Witch,nif_dun02
 2026-12-14 15:26:10,Phreeoni,moc_fild17
-2026-12-14 15:24:50,Drake,treasure02
 2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
+2026-12-14 15:24:50,Drake,treasure02
 2026-12-14 15:24:23,Unknown,prt_mz03_i
 2026-12-14 15:23:38,Pharaoh,in_sphinx5
 2026-12-14 15:21:59,Amon Ra,moc_pryd06
@@ -1481,5 +1492,3 @@ timestamp,mvp,map
 2026-12-13 14:08:09,Kiel D-01,kh_dun02
 2026-12-13 14:07:44,Phreeoni,moc_fild17
 2026-12-13 14:04:19,Drake,treasure02
-2026-12-13 13:52:34,Pharaoh,in_sphinx5
-2026-12-13 13:47:07,Osiris,moc_pryd04
