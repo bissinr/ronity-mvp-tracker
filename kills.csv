@@ -1,4 +1,6 @@
 timestamp,mvp,map
+2026-12-20 15:35:10,Phreeoni,moc_fild17
+2026-12-20 15:33:05,Drake,treasure02
 2026-12-20 14:59:30,Orc Hero,gef_fild03
 2026-12-20 14:57:39,Orc Lord,gef_fild10
 2026-12-20 14:56:38,Amon Ra,moc_pryd06
@@ -190,8 +192,8 @@ timestamp,mvp,map
 2026-12-19 20:30:57,Moonlight Flower,gefg_cas02
 2026-12-19 20:30:25,Orc Hero,gefg_cas01
 2026-12-19 20:30:09,Amon Ra (Nightmare),moc_prydn2
-2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
+2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:24,Phreeoni,gefg_cas01
 2026-12-19 20:27:52,Lord of the Dead,niflheim
 2026-12-19 20:25:12,Gopinich,mosk_dun03
@@ -1479,10 +1481,3 @@ timestamp,mvp,map
 2026-12-13 14:47:31,Dracula,gef_dun01
 2026-12-13 14:44:57,Unknown,jor_root3
 2026-12-13 14:42:43,Unknown,jor_back4
-2026-12-13 14:39:30,Amon Ra,moc_pryd06
-2026-12-13 14:38:59,Amon Ra (Nightmare),moc_prydn2
-2026-12-13 14:36:58,Corrupted Spider Queen,gl_cas01_
-2026-12-13 14:36:29,Corrupted Dark Lord,gl_cas01_
-2026-12-13 14:25:00,Dracula of Rage,gef_d01_i
-2026-12-13 14:23:53,Hatii,xmas_fild01
-2026-12-13 14:21:24,Death Witch,nif_dun02
