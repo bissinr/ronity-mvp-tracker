@@ -1,4 +1,10 @@
 timestamp,mvp,map
+2026-12-20 18:52:44,Baphomet,gld_dun03
+2026-12-20 18:52:15,Moonlight Flower,gld_dun01
+2026-12-20 18:51:24,Falling Bishop,abbey02
+2026-12-20 18:51:00,Osiris,moc_pryd04
+2026-12-20 18:50:59,Golden Thief Bug,prt_sewb4
+2026-12-20 18:50:12,Dracula,gef_dun01
 2026-12-20 18:41:11,Professor Celia,lhz_dun04
 2026-12-20 18:39:48,High Wizard Kathryne,lhz_dun03
 2026-12-20 18:39:12,Amon Ra,moc_pryd06
@@ -230,8 +236,8 @@ timestamp,mvp,map
 2026-12-19 20:30:57,Moonlight Flower,gefg_cas02
 2026-12-19 20:30:25,Orc Hero,gefg_cas01
 2026-12-19 20:30:09,Amon Ra (Nightmare),moc_prydn2
-2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
 2026-12-19 20:29:59,Drake,treasure02
+2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
 2026-12-19 20:29:24,Phreeoni,gefg_cas01
 2026-12-19 20:27:52,Lord of the Dead,niflheim
 2026-12-19 20:25:12,Gopinich,mosk_dun03
@@ -1480,5 +1486,3 @@ timestamp,mvp,map
 2026-12-13 18:09:03,Golden Thief Bug,prt_sewb4
 2026-12-13 18:08:02,Amon Ra (Nightmare),moc_prydn2
 2026-12-13 18:06:54,Falling Bishop,abbey02
-2026-12-13 18:00:11,Amon Ra,moc_pryd06
-2026-12-13 17:50:25,Unknown,mjo_wst01
