@@ -1,4 +1,6 @@
 timestamp,mvp,map
+2026-12-21 19:13:45,Lord of the Dead,niflheim
+2026-12-21 19:08:58,Pharaoh,in_sphinx5
 2026-12-21 18:50:56,Moonlight Flower,pay_dun04
 2026-12-21 18:50:37,Osiris,moc_pryd04
 2026-12-21 18:48:48,Stalker Gertie,lhz_dun04
@@ -40,8 +42,8 @@ timestamp,mvp,map
 2026-12-21 15:02:49,Doppelganger,gef_dun02
 2026-12-21 15:02:20,Dracula,gef_dun01
 2026-12-21 15:00:52,Orc Hero,gefg_cas04
-2026-12-21 14:59:58,Phreeoni,gefg_cas04
 2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
+2026-12-21 14:59:58,Phreeoni,gefg_cas04
 2026-12-21 14:59:09,Orc Hero,gefg_cas03
 2026-12-21 14:58:34,Moonlight Flower,gefg_cas03
 2026-12-21 14:56:49,Orc Hero,gefg_cas02
@@ -421,8 +423,8 @@ timestamp,mvp,map
 2026-12-19 20:30:57,Moonlight Flower,gefg_cas02
 2026-12-19 20:30:25,Orc Hero,gefg_cas01
 2026-12-19 20:30:09,Amon Ra (Nightmare),moc_prydn2
-2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
 2026-12-19 20:29:59,Drake,treasure02
+2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
 2026-12-19 20:29:24,Phreeoni,gefg_cas01
 2026-12-19 20:27:52,Lord of the Dead,niflheim
 2026-12-19 20:25:12,Gopinich,mosk_dun03
@@ -741,8 +743,8 @@ timestamp,mvp,map
 2026-12-18 10:28:49,Unknown,jor_back4
 2026-12-18 10:24:16,Kiel D-01,kh_dun02
 2026-12-18 10:22:03,Pharaoh,in_sphinx5
-2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
 2026-12-18 08:43:25,Dracula,gef_dun01
+2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
 2026-12-18 08:33:34,Osiris,moc_pryd04
 2026-12-18 08:25:50,Moonlight Flower,pay_dun04
 2026-12-18 07:44:31,Falling Bishop,abbey02
@@ -1460,11 +1462,3 @@ timestamp,mvp,map
 2026-12-14 18:20:16,Eddga,payg_cas04
 2026-12-14 18:20:07,Moonlight Flower,payg_cas04
 2026-12-14 18:19:11,Eddga,payg_cas04
-2026-12-14 18:14:55,Eddga,payg_cas01
-2026-12-14 18:14:53,Moonlight Flower,payg_cas01
-2026-12-14 18:14:09,Eddga,payg_cas01
-2026-12-14 18:13:55,Moonlight Flower,payg_cas01
-2026-12-14 18:11:09,Boitata,bra_dun02
-2026-12-14 18:10:27,Creator Flamel,lhz_dun04
-2026-12-14 18:08:31,Gopinich,mosk_dun03
-2026-12-14 18:06:24,Egnigem Cenia,lhz_dun02
