@@ -1,4 +1,10 @@
 timestamp,mvp,map
+2026-12-21 23:14:55,Unknown,moc_akhet
+2026-12-21 23:13:48,Dark Lord,gl_chyard
+2026-12-21 23:10:00,Unknown,jor_root3
+2026-12-21 23:06:38,Golden Thief Bug,prt_sewb4
+2026-12-21 23:05:02,Kiel D-01,kh_dun02
+2026-12-21 23:01:49,Unknown,jor_back3
 2026-12-21 22:59:27,Burning Fang,oz_dun02
 2026-12-21 22:56:59,Unknown,clock_01
 2026-12-21 22:55:01,The One,amicitia2
@@ -207,8 +213,8 @@ timestamp,mvp,map
 2026-12-20 21:00:04,Amon Ra,moc_pryd06
 2026-12-20 20:59:22,Unknown,moc_akhet
 2026-12-20 20:57:28,Falling Bishop,abbey02
-2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
 2026-12-20 20:40:54,Moonlight Flower,pay_dun04
+2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
 2026-12-20 20:37:27,Unknown,jor_root3
 2026-12-20 20:14:17,Phreeoni,moc_fild17
 2026-12-20 20:10:36,Drake,treasure02
@@ -464,8 +470,8 @@ timestamp,mvp,map
 2026-12-19 20:30:57,Moonlight Flower,gefg_cas02
 2026-12-19 20:30:25,Orc Hero,gefg_cas01
 2026-12-19 20:30:09,Amon Ra (Nightmare),moc_prydn2
-2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
+2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:24,Phreeoni,gefg_cas01
 2026-12-19 20:27:52,Lord of the Dead,niflheim
 2026-12-19 20:25:12,Gopinich,mosk_dun03
@@ -1427,8 +1433,3 @@ timestamp,mvp,map
 2026-12-14 22:18:49,Moonlight Flower,pay_dun04
 2026-12-14 22:18:26,Dracula,gef_dun01
 2026-12-14 22:15:45,Clown Alphoccio,lhz_dun04
-2026-12-14 22:14:02,High Wizard Kathryne,lhz_dun03
-2026-12-14 22:12:19,Egnigem Cenia,lhz_dun02
-2026-12-14 22:02:33,Phreeoni,moc_fild17
-2026-12-14 22:01:50,Drake,treasure02
-2026-12-14 22:01:05,Mistress,gld_dun02
