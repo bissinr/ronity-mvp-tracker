@@ -1,4 +1,12 @@
 timestamp,mvp,map
+2026-12-21 01:30:27,Detardeurus,abyss_03
+2026-12-21 01:23:40,Deep Sea Kraken,iz_d04_i
+2026-12-21 01:22:33,Ancient Wootan Defender,com_d02_i
+2026-12-21 01:21:47,Turtle General,tur_dun04
+2026-12-21 01:19:50,RSX-0806,ein_dun02
+2026-12-21 01:15:49,Ominous Turtle General,tur_d04_i
+2026-12-21 01:15:01,Unknown,prt_mz03_i
+2026-12-21 01:06:09,Dracula of Rage,gef_d01_i
 2026-12-21 00:36:47,Phreeoni,moc_fild17
 2026-12-21 00:36:11,Drake,treasure02
 2026-12-21 00:10:25,Pharaoh,in_sphinx5
@@ -38,8 +46,8 @@ timestamp,mvp,map
 2026-12-20 21:00:04,Amon Ra,moc_pryd06
 2026-12-20 20:59:22,Unknown,moc_akhet
 2026-12-20 20:57:28,Falling Bishop,abbey02
-2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
+2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:37:27,Unknown,jor_root3
 2026-12-20 20:14:17,Phreeoni,moc_fild17
 2026-12-20 20:10:36,Drake,treasure02
@@ -295,8 +303,8 @@ timestamp,mvp,map
 2026-12-19 20:30:57,Moonlight Flower,gefg_cas02
 2026-12-19 20:30:25,Orc Hero,gefg_cas01
 2026-12-19 20:30:09,Amon Ra (Nightmare),moc_prydn2
-2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
+2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:24,Phreeoni,gefg_cas01
 2026-12-19 20:27:52,Lord of the Dead,niflheim
 2026-12-19 20:25:12,Gopinich,mosk_dun03
@@ -1371,8 +1379,8 @@ timestamp,mvp,map
 2026-12-14 15:29:09,Unknown,jor_back3
 2026-12-14 15:26:34,Death Witch,nif_dun02
 2026-12-14 15:26:10,Phreeoni,moc_fild17
-2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
 2026-12-14 15:24:50,Drake,treasure02
+2026-12-14 15:24:50,Valkyrie Randgris,odin_tem03
 2026-12-14 15:24:23,Unknown,prt_mz03_i
 2026-12-14 15:23:38,Pharaoh,in_sphinx5
 2026-12-14 15:21:59,Amon Ra,moc_pryd06
@@ -1465,10 +1473,3 @@ timestamp,mvp,map
 2026-12-14 01:23:03,Amon Ra,moc_pryd06
 2026-12-14 01:22:32,Amon Ra (Nightmare),moc_prydn2
 2026-12-14 00:37:42,Deep Sea Witch,iz_d05_i
-2026-12-14 00:24:31,Dracula,gef_dun01
-2026-12-14 00:23:52,Gioia,gld2_ald
-2026-12-14 00:09:47,Hatii,xmas_fild01
-2026-12-14 00:09:16,Corrupted Spider Queen,gl_cas01_
-2026-12-14 00:07:26,Corrupted Dark Lord,gl_cas01_
-2026-12-14 00:06:37,Pharaoh,in_sphinx5
-2026-12-14 00:06:07,Golden Thief Bug,prt_sewb4
