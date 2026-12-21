@@ -1,4 +1,18 @@
 timestamp,mvp,map
+2026-12-21 14:01:05,Eddga,payg_cas03
+2026-12-21 14:01:00,Moonlight Flower,payg_cas03
+2026-12-21 14:00:15,Moonlight Flower,payg_cas03
+2026-12-21 14:00:01,Eddga,payg_cas03
+2026-12-21 13:59:39,Moonlight Flower,payg_cas02
+2026-12-21 13:59:37,Eddga,payg_cas02
+2026-12-21 13:58:37,Moonlight Flower,payg_cas02
+2026-12-21 13:58:30,Eddga,payg_cas02
+2026-12-21 13:58:07,Eddga,payg_cas01
+2026-12-21 13:58:05,Moonlight Flower,payg_cas01
+2026-12-21 13:57:35,Eddga,payg_cas01
+2026-12-21 13:57:31,Moonlight Flower,payg_cas01
+2026-12-21 13:51:48,Phreeoni,moc_fild17
+2026-12-21 13:50:23,Drake,treasure02
 2026-12-21 12:53:19,Deep Sea Witch,iz_d05_i
 2026-12-21 12:51:22,Stormy Knight,xmas_dun02
 2026-12-21 12:48:13,Deep Sea Kraken,iz_d04_i
@@ -86,8 +100,8 @@ timestamp,mvp,map
 2026-12-20 21:00:04,Amon Ra,moc_pryd06
 2026-12-20 20:59:22,Unknown,moc_akhet
 2026-12-20 20:57:28,Falling Bishop,abbey02
-2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
+2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:37:27,Unknown,jor_root3
 2026-12-20 20:14:17,Phreeoni,moc_fild17
 2026-12-20 20:10:36,Drake,treasure02
@@ -343,8 +357,8 @@ timestamp,mvp,map
 2026-12-19 20:30:57,Moonlight Flower,gefg_cas02
 2026-12-19 20:30:25,Orc Hero,gefg_cas01
 2026-12-19 20:30:09,Amon Ra (Nightmare),moc_prydn2
-2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
+2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:24,Phreeoni,gefg_cas01
 2026-12-19 20:27:52,Lord of the Dead,niflheim
 2026-12-19 20:25:12,Gopinich,mosk_dun03
@@ -663,8 +677,8 @@ timestamp,mvp,map
 2026-12-18 10:28:49,Unknown,jor_back4
 2026-12-18 10:24:16,Kiel D-01,kh_dun02
 2026-12-18 10:22:03,Pharaoh,in_sphinx5
-2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
 2026-12-18 08:43:25,Dracula,gef_dun01
+2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
 2026-12-18 08:33:34,Osiris,moc_pryd04
 2026-12-18 08:25:50,Moonlight Flower,pay_dun04
 2026-12-18 07:44:31,Falling Bishop,abbey02
@@ -1453,14 +1467,3 @@ timestamp,mvp,map
 2026-12-14 13:06:29,Pharaoh,in_sphinx5
 2026-12-14 13:04:28,Amon Ra,moc_pryd06
 2026-12-14 13:03:38,Unknown,jor_back3
-2026-12-14 12:57:49,Burning Fang,oz_dun02
-2026-12-14 12:51:01,Unknown,moc_akhet
-2026-12-14 12:48:34,Death Witch,nif_dun02
-2026-12-14 12:47:15,Deep Sea Witch,iz_d05_i
-2026-12-14 12:45:14,Deep Sea Kraken,iz_d04_i
-2026-12-14 12:44:37,Unknown,prt_mz03_i
-2026-12-14 12:43:50,Kiel D-01,kh_dun02
-2026-12-14 12:43:04,Gioia,gld2_ald
-2026-12-14 12:41:20,Awakened Ktullanux,ice_d03_i
-2026-12-14 12:40:10,Moonlight Flower,pay_dun04
-2026-12-14 12:38:55,Amon Ra (Nightmare),moc_prydn2
