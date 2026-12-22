@@ -1,4 +1,15 @@
 timestamp,mvp,map
+2026-12-23 00:42:41,Angry Student Pyuriel,gld2_prt
+2026-12-23 00:41:45,General Daehyun,gld2_pay
+2026-12-23 00:40:25,Osiris,moc_pryd04
+2026-12-23 00:39:42,Dark Lord,gld_dun04_2
+2026-12-23 00:39:27,Doppelganger,gld_dun04
+2026-12-23 00:38:44,Atroce,gld_dun03_2
+2026-12-23 00:36:34,Baphomet,gld_dun03
+2026-12-23 00:35:25,Maya,gld_dun02_2
+2026-12-23 00:34:36,Eddga,gld_dun01_2
+2026-12-23 00:33:28,Moonlight Flower,gld_dun01
+2026-12-23 00:32:32,Golden Thief Bug,prt_sewb4
 2026-12-23 00:25:32,Moonlight Flower,pay_dun04
 2026-12-23 00:24:07,Silent Maya,ant_d02_i
 2026-12-23 00:19:09,Ancient Wootan Defender,com_d02_i
@@ -276,8 +287,8 @@ timestamp,mvp,map
 2026-12-21 15:02:49,Doppelganger,gef_dun02
 2026-12-21 15:02:20,Dracula,gef_dun01
 2026-12-21 15:00:52,Orc Hero,gefg_cas04
-2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
 2026-12-21 14:59:58,Phreeoni,gefg_cas04
+2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
 2026-12-21 14:59:09,Orc Hero,gefg_cas03
 2026-12-21 14:58:34,Moonlight Flower,gefg_cas03
 2026-12-21 14:56:49,Orc Hero,gefg_cas02
@@ -400,8 +411,8 @@ timestamp,mvp,map
 2026-12-20 21:00:04,Amon Ra,moc_pryd06
 2026-12-20 20:59:22,Unknown,moc_akhet
 2026-12-20 20:57:28,Falling Bishop,abbey02
-2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
 2026-12-20 20:40:54,Moonlight Flower,pay_dun04
+2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
 2026-12-20 20:37:27,Unknown,jor_root3
 2026-12-20 20:14:17,Phreeoni,moc_fild17
 2026-12-20 20:10:36,Drake,treasure02
@@ -657,8 +668,8 @@ timestamp,mvp,map
 2026-12-19 20:30:57,Moonlight Flower,gefg_cas02
 2026-12-19 20:30:25,Orc Hero,gefg_cas01
 2026-12-19 20:30:09,Amon Ra (Nightmare),moc_prydn2
-2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
+2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:24,Phreeoni,gefg_cas01
 2026-12-19 20:27:52,Lord of the Dead,niflheim
 2026-12-19 20:25:12,Gopinich,mosk_dun03
@@ -1419,4 +1430,3 @@ timestamp,mvp,map
 2026-12-15 23:53:29,Dracula,gef_dun01
 2026-12-15 23:52:37,Osiris,moc_pryd04
 2026-12-15 23:50:35,Falling Bishop,abbey02
-2026-12-15 23:31:46,Baphomet,gld_dun03
