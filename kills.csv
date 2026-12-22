@@ -1,4 +1,14 @@
 timestamp,mvp,map
+2026-12-22 18:14:58,R48-85-Bestia,sp_rudus2
+2026-12-22 18:13:03,Falling Bishop,abbey02
+2026-12-22 18:10:03,Awakened Ktullanux,ice_d03_i
+2026-12-22 18:09:21,Kiel D-01,kh_dun02
+2026-12-22 18:08:13,Unknown,moc_akhet
+2026-12-22 18:05:55,Dracula of Rage,gef_d01_i
+2026-12-22 18:03:33,Golden Thief Bug,prt_sewb4
+2026-12-22 18:03:02,Ancient Wootan Defender,com_d02_i
+2026-12-22 18:01:28,Silent Maya,ant_d02_i
+2026-12-22 18:00:53,Maya,anthell02
 2026-12-22 18:00:24,Unknown,prt_mz03_i
 2026-12-22 17:59:27,Mistress,gld_dun02
 2026-12-22 17:56:53,Gioia,gld2_ald
@@ -208,8 +218,8 @@ timestamp,mvp,map
 2026-12-21 15:02:49,Doppelganger,gef_dun02
 2026-12-21 15:02:20,Dracula,gef_dun01
 2026-12-21 15:00:52,Orc Hero,gefg_cas04
-2026-12-21 14:59:58,Phreeoni,gefg_cas04
 2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
+2026-12-21 14:59:58,Phreeoni,gefg_cas04
 2026-12-21 14:59:09,Orc Hero,gefg_cas03
 2026-12-21 14:58:34,Moonlight Flower,gefg_cas03
 2026-12-21 14:56:49,Orc Hero,gefg_cas02
@@ -332,8 +342,8 @@ timestamp,mvp,map
 2026-12-20 21:00:04,Amon Ra,moc_pryd06
 2026-12-20 20:59:22,Unknown,moc_akhet
 2026-12-20 20:57:28,Falling Bishop,abbey02
-2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
 2026-12-20 20:40:54,Moonlight Flower,pay_dun04
+2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
 2026-12-20 20:37:27,Unknown,jor_root3
 2026-12-20 20:14:17,Phreeoni,moc_fild17
 2026-12-20 20:10:36,Drake,treasure02
@@ -589,8 +599,8 @@ timestamp,mvp,map
 2026-12-19 20:30:57,Moonlight Flower,gefg_cas02
 2026-12-19 20:30:25,Orc Hero,gefg_cas01
 2026-12-19 20:30:09,Amon Ra (Nightmare),moc_prydn2
-2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
 2026-12-19 20:29:59,Drake,treasure02
+2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
 2026-12-19 20:29:24,Phreeoni,gefg_cas01
 2026-12-19 20:27:52,Lord of the Dead,niflheim
 2026-12-19 20:25:12,Gopinich,mosk_dun03
@@ -1403,4 +1413,3 @@ timestamp,mvp,map
 2026-12-15 18:20:16,Drake,treasure02
 2026-12-15 18:09:55,Pharaoh,in_sphinx5
 2026-12-15 17:40:32,Stormy Knight,xmas_dun02
-2026-12-15 17:05:21,Pharaoh,in_sphinx5
