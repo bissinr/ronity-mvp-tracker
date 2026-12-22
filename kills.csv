@@ -1,4 +1,8 @@
 timestamp,mvp,map
+2026-12-22 14:42:32,Phreeoni,moc_fild17
+2026-12-22 14:40:57,Drake,treasure02
+2026-12-22 14:39:29,Corrupted Spider Queen,gl_cas01_
+2026-12-22 14:34:50,Corrupted Dark Lord,gl_cas01_
 2026-12-22 14:13:40,Unknown,clock_01
 2026-12-22 14:07:16,Evil Snake Lord,gon_dun03
 2026-12-22 13:58:36,Pharaoh,in_sphinx5
@@ -172,8 +176,8 @@ timestamp,mvp,map
 2026-12-21 15:02:49,Doppelganger,gef_dun02
 2026-12-21 15:02:20,Dracula,gef_dun01
 2026-12-21 15:00:52,Orc Hero,gefg_cas04
-2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
 2026-12-21 14:59:58,Phreeoni,gefg_cas04
+2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
 2026-12-21 14:59:09,Orc Hero,gefg_cas03
 2026-12-21 14:58:34,Moonlight Flower,gefg_cas03
 2026-12-21 14:56:49,Orc Hero,gefg_cas02
@@ -873,8 +877,8 @@ timestamp,mvp,map
 2026-12-18 10:28:49,Unknown,jor_back4
 2026-12-18 10:24:16,Kiel D-01,kh_dun02
 2026-12-18 10:22:03,Pharaoh,in_sphinx5
-2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
 2026-12-18 08:43:25,Dracula,gef_dun01
+2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
 2026-12-18 08:33:34,Osiris,moc_pryd04
 2026-12-18 08:25:50,Moonlight Flower,pay_dun04
 2026-12-18 07:44:31,Falling Bishop,abbey02
@@ -1399,7 +1403,3 @@ timestamp,mvp,map
 2026-12-15 15:10:38,Dracula,gef_dun01
 2026-12-15 14:45:59,Amon Ra,moc_pryd06
 2026-12-15 14:43:52,Pharaoh,in_sphinx5
-2026-12-15 13:49:55,Phreeoni,moc_fild17
-2026-12-15 13:48:53,Drake,treasure02
-2026-12-15 13:36:10,Pharaoh,in_sphinx5
-2026-12-15 13:35:35,Amon Ra,moc_pryd06
