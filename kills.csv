@@ -1,4 +1,11 @@
 timestamp,mvp,map
+2026-12-22 18:43:14,Unknown,ra_pol01
+2026-12-22 18:39:36,Corrupted Spider Queen,gl_cas01_
+2026-12-22 18:34:28,Corrupted Dark Lord,gl_cas01_
+2026-12-22 18:34:23,Moonlight Flower,pay_dun04
+2026-12-22 18:34:02,Osiris,moc_pryd04
+2026-12-22 18:33:14,Dracula,gef_dun01
+2026-12-22 18:32:26,Angry Moonlight Flower,pay_d03_i
 2026-12-22 18:25:19,R001-Bestia,sp_rudus4
 2026-12-22 18:23:01,Amon Ra (Nightmare),moc_prydn2
 2026-12-22 18:14:58,R48-85-Bestia,sp_rudus2
@@ -220,8 +227,8 @@ timestamp,mvp,map
 2026-12-21 15:02:49,Doppelganger,gef_dun02
 2026-12-21 15:02:20,Dracula,gef_dun01
 2026-12-21 15:00:52,Orc Hero,gefg_cas04
-2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
 2026-12-21 14:59:58,Phreeoni,gefg_cas04
+2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
 2026-12-21 14:59:09,Orc Hero,gefg_cas03
 2026-12-21 14:58:34,Moonlight Flower,gefg_cas03
 2026-12-21 14:56:49,Orc Hero,gefg_cas02
@@ -344,8 +351,8 @@ timestamp,mvp,map
 2026-12-20 21:00:04,Amon Ra,moc_pryd06
 2026-12-20 20:59:22,Unknown,moc_akhet
 2026-12-20 20:57:28,Falling Bishop,abbey02
-2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
 2026-12-20 20:40:54,Moonlight Flower,pay_dun04
+2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
 2026-12-20 20:37:27,Unknown,jor_root3
 2026-12-20 20:14:17,Phreeoni,moc_fild17
 2026-12-20 20:10:36,Drake,treasure02
@@ -921,8 +928,8 @@ timestamp,mvp,map
 2026-12-18 10:28:49,Unknown,jor_back4
 2026-12-18 10:24:16,Kiel D-01,kh_dun02
 2026-12-18 10:22:03,Pharaoh,in_sphinx5
-2026-12-18 08:43:25,Dracula,gef_dun01
 2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
+2026-12-18 08:43:25,Dracula,gef_dun01
 2026-12-18 08:33:34,Osiris,moc_pryd04
 2026-12-18 08:25:50,Moonlight Flower,pay_dun04
 2026-12-18 07:44:31,Falling Bishop,abbey02
@@ -1414,4 +1421,3 @@ timestamp,mvp,map
 2026-12-15 18:20:25,Dracula,gef_dun01
 2026-12-15 18:20:16,Drake,treasure02
 2026-12-15 18:09:55,Pharaoh,in_sphinx5
-2026-12-15 17:40:32,Stormy Knight,xmas_dun02
