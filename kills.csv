@@ -1,9 +1,10 @@
 timestamp,mvp,map
+2026-12-23 20:00:40,Pharaoh,in_sphinx5
 2026-12-23 19:49:21,Moonlight Flower,pay_dun04
 2026-12-23 19:49:07,Osiris,moc_pryd04
 2026-12-23 19:47:29,Dracula,gef_dun01
-2026-12-23 19:43:52,Phreeoni,moc_fild17
 2026-12-23 19:43:52,Lord of the Dead,niflheim
+2026-12-23 19:43:52,Phreeoni,moc_fild17
 2026-12-23 19:42:21,Drake,treasure02
 2026-12-23 19:40:09,Corrupted Spider Queen,gl_cas01_
 2026-12-23 19:21:15,Amon Ra,moc_pryd06
@@ -544,8 +545,8 @@ timestamp,mvp,map
 2026-12-20 21:00:04,Amon Ra,moc_pryd06
 2026-12-20 20:59:22,Unknown,moc_akhet
 2026-12-20 20:57:28,Falling Bishop,abbey02
-2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
+2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:37:27,Unknown,jor_root3
 2026-12-20 20:14:17,Phreeoni,moc_fild17
 2026-12-20 20:10:36,Drake,treasure02
@@ -1437,7 +1438,3 @@ timestamp,mvp,map
 2026-12-16 19:20:49,Stormy Knight,xmas_dun02
 2026-12-16 19:18:18,Boss Meow,ba_lost
 2026-12-16 19:16:27,General Daehyun,gld2_pay
-2026-12-16 19:15:22,Angry Student Pyuriel,gld2_prt
-2026-12-16 19:14:22,Deep Sea Witch,iz_d05_i
-2026-12-16 19:11:16,Dark Guardian Kades,gld2_gef
-2026-12-16 19:03:00,Phreeoni,moc_fild17
