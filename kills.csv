@@ -1,4 +1,9 @@
 timestamp,mvp,map
+2026-12-23 19:04:07,Time Holder,c_tower3_
+2026-12-23 19:02:56,RSX-0806,ein_dun02
+2026-12-23 19:02:41,Deep Sea Witch,iz_d05_i
+2026-12-23 19:02:15,Kiel D-01,kh_dun02
+2026-12-23 19:02:02,Creator Flamel,lhz_dun04
 2026-12-23 18:58:46,Whitesmith Howard,lhz_dun03
 2026-12-23 18:48:00,Pharaoh,in_sphinx5
 2026-12-23 18:36:52,Moonlight Flower,pay_dun04
@@ -784,8 +789,8 @@ timestamp,mvp,map
 2026-12-19 20:30:57,Moonlight Flower,gefg_cas02
 2026-12-19 20:30:25,Orc Hero,gefg_cas01
 2026-12-19 20:30:09,Amon Ra (Nightmare),moc_prydn2
-2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
+2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:24,Phreeoni,gefg_cas01
 2026-12-19 20:27:52,Lord of the Dead,niflheim
 2026-12-19 20:25:12,Gopinich,mosk_dun03
@@ -1433,4 +1438,3 @@ timestamp,mvp,map
 2026-12-16 18:47:07,Amon Ra (Nightmare),moc_prydn2
 2026-12-16 18:43:58,Moonlight Flower,pay_dun04
 2026-12-16 18:43:37,Dracula,gef_dun01
-2026-12-16 18:11:53,Corrupted Dark Lord,gl_cas01_
