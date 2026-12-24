@@ -1,4 +1,12 @@
 timestamp,mvp,map
+2026-12-24 21:38:35,Deep Sea Witch,iz_d05_i
+2026-12-24 21:36:50,Phreeoni,moc_fild17
+2026-12-24 21:36:22,Moonlight Flower,pay_dun04
+2026-12-24 21:36:06,Turtle General,tur_dun04
+2026-12-24 21:35:48,Corrupted Dark Lord,gl_cas01_
+2026-12-24 21:35:41,Dracula,gef_dun01
+2026-12-24 21:34:28,Corrupted Spider Queen,gl_cas01_
+2026-12-24 21:31:09,Drake,treasure02
 2026-12-24 21:19:13,Unknown,jor_root3
 2026-12-24 21:17:19,R001-Bestia,sp_rudus4
 2026-12-24 21:07:52,Pharaoh,in_sphinx5
@@ -64,8 +72,8 @@ timestamp,mvp,map
 2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:33,Eddga,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
-2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:41,Moonlight Flower,payg_cas01
+2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:34,Eddga,payg_cas01
 2026-12-24 14:51:41,Moonlight Flower,payg_cas01
 2026-12-24 14:44:37,Kiel D-01,kh_dun02
@@ -748,8 +756,8 @@ timestamp,mvp,map
 2026-12-20 21:00:04,Amon Ra,moc_pryd06
 2026-12-20 20:59:22,Unknown,moc_akhet
 2026-12-20 20:57:28,Falling Bishop,abbey02
-2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
 2026-12-20 20:40:54,Moonlight Flower,pay_dun04
+2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
 2026-12-20 20:37:27,Unknown,jor_root3
 2026-12-20 20:14:17,Phreeoni,moc_fild17
 2026-12-20 20:10:36,Drake,treasure02
@@ -1325,8 +1333,8 @@ timestamp,mvp,map
 2026-12-18 10:28:49,Unknown,jor_back4
 2026-12-18 10:24:16,Kiel D-01,kh_dun02
 2026-12-18 10:22:03,Pharaoh,in_sphinx5
-2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
 2026-12-18 08:43:25,Dracula,gef_dun01
+2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
 2026-12-18 08:33:34,Osiris,moc_pryd04
 2026-12-18 08:25:50,Moonlight Flower,pay_dun04
 2026-12-18 07:44:31,Falling Bishop,abbey02
@@ -1447,15 +1455,3 @@ timestamp,mvp,map
 2026-12-17 20:45:49,Eddga,payg_cas03
 2026-12-17 20:45:48,Moonlight Flower,payg_cas03
 2026-12-17 20:45:30,Dracula,gef_dun01
-2026-12-17 20:44:47,Moonlight Flower,payg_cas03
-2026-12-17 20:44:01,Moonlight Flower,payg_cas02
-2026-12-17 20:43:59,Eddga,payg_cas02
-2026-12-17 20:42:40,Moonlight Flower,payg_cas02
-2026-12-17 20:40:54,Eddga,payg_cas02
-2026-12-17 20:40:37,Moonlight Flower,payg_cas01
-2026-12-17 20:40:33,Eddga,payg_cas01
-2026-12-17 20:40:06,Eddga,payg_cas01
-2026-12-17 20:39:32,Moonlight Flower,payg_cas01
-2026-12-17 20:38:42,Kiel D-01,kh_dun02
-2026-12-17 20:38:35,Jewel Ungoliant,ein_dun03
-2026-12-17 20:33:52,Silent Maya,ant_d02_i
