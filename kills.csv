@@ -1,4 +1,6 @@
 timestamp,mvp,map
+2026-12-24 17:53:05,Ancient Wootan Defender,com_d02_i
+2026-12-24 17:46:16,Silent Maya,ant_d02_i
 2026-12-24 17:38:05,Deep Sea Witch,iz_d05_i
 2026-12-24 17:36:50,Unknown,clock_01
 2026-12-24 17:34:53,Corrupted Spider Queen,gl_cas01_
@@ -34,8 +36,8 @@ timestamp,mvp,map
 2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:33,Eddga,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
-2026-12-24 14:52:41,Moonlight Flower,payg_cas01
 2026-12-24 14:52:41,Eddga,payg_cas01
+2026-12-24 14:52:41,Moonlight Flower,payg_cas01
 2026-12-24 14:52:34,Eddga,payg_cas01
 2026-12-24 14:51:41,Moonlight Flower,payg_cas01
 2026-12-24 14:44:37,Kiel D-01,kh_dun02
@@ -975,8 +977,8 @@ timestamp,mvp,map
 2026-12-19 20:30:57,Moonlight Flower,gefg_cas02
 2026-12-19 20:30:25,Orc Hero,gefg_cas01
 2026-12-19 20:30:09,Amon Ra (Nightmare),moc_prydn2
-2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
+2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:24,Phreeoni,gefg_cas01
 2026-12-19 20:27:52,Lord of the Dead,niflheim
 2026-12-19 20:25:12,Gopinich,mosk_dun03
@@ -1466,5 +1468,3 @@ timestamp,mvp,map
 2026-12-17 17:09:42,Osiris,moc_pryd04
 2026-12-17 17:08:29,Dracula,gef_dun01
 2026-12-17 17:05:23,Ancient Wootan Defender,com_d02_i
-2026-12-17 16:58:04,Falling Bishop,abbey02
-2026-12-17 16:51:17,Golden Thief Bug,prt_sewb4
