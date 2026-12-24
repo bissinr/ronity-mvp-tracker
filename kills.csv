@@ -1,4 +1,7 @@
 timestamp,mvp,map
+2026-12-24 19:25:55,Phreeoni,moc_fild17
+2026-12-24 19:24:28,Drake,treasure02
+2026-12-24 19:18:48,Unknown,ra_pol01
 2026-12-24 19:06:01,Doppelganger,gef_dun02
 2026-12-24 19:04:12,Dracula,gef_dun01
 2026-12-24 19:02:23,Orc Hero,gefg_cas01
@@ -48,8 +51,8 @@ timestamp,mvp,map
 2026-12-24 14:54:33,Eddga,payg_cas02
 2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
-2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:41,Moonlight Flower,payg_cas01
+2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:34,Eddga,payg_cas01
 2026-12-24 14:51:41,Moonlight Flower,payg_cas01
 2026-12-24 14:44:37,Kiel D-01,kh_dun02
@@ -190,8 +193,8 @@ timestamp,mvp,map
 2026-12-23 19:49:21,Moonlight Flower,pay_dun04
 2026-12-23 19:49:07,Osiris,moc_pryd04
 2026-12-23 19:47:29,Dracula,gef_dun01
-2026-12-23 19:43:52,Phreeoni,moc_fild17
 2026-12-23 19:43:52,Lord of the Dead,niflheim
+2026-12-23 19:43:52,Phreeoni,moc_fild17
 2026-12-23 19:42:21,Drake,treasure02
 2026-12-23 19:40:09,Corrupted Spider Queen,gl_cas01_
 2026-12-23 19:21:15,Amon Ra,moc_pryd06
@@ -608,8 +611,8 @@ timestamp,mvp,map
 2026-12-21 15:02:49,Doppelganger,gef_dun02
 2026-12-21 15:02:20,Dracula,gef_dun01
 2026-12-21 15:00:52,Orc Hero,gefg_cas04
-2026-12-21 14:59:58,Phreeoni,gefg_cas04
 2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
+2026-12-21 14:59:58,Phreeoni,gefg_cas04
 2026-12-21 14:59:09,Orc Hero,gefg_cas03
 2026-12-21 14:58:34,Moonlight Flower,gefg_cas03
 2026-12-21 14:56:49,Orc Hero,gefg_cas02
@@ -732,8 +735,8 @@ timestamp,mvp,map
 2026-12-20 21:00:04,Amon Ra,moc_pryd06
 2026-12-20 20:59:22,Unknown,moc_akhet
 2026-12-20 20:57:28,Falling Bishop,abbey02
-2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
+2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:37:27,Unknown,jor_root3
 2026-12-20 20:14:17,Phreeoni,moc_fild17
 2026-12-20 20:10:36,Drake,treasure02
@@ -1464,11 +1467,3 @@ timestamp,mvp,map
 2026-12-17 18:43:46,Detardeurus,abyss_03
 2026-12-17 18:42:52,Boitata,bra_dun02
 2026-12-17 18:42:01,Gopinich,mosk_dun03
-2026-12-17 18:28:02,Moonlight Flower,pay_dun04
-2026-12-17 18:27:22,Osiris,moc_pryd04
-2026-12-17 18:26:13,Awakened Ktullanux,ice_d03_i
-2026-12-17 18:25:27,Dracula,gef_dun01
-2026-12-17 18:21:24,Kiel D-01,kh_dun02
-2026-12-17 18:20:05,Unknown,moc_akhet
-2026-12-17 18:17:40,Amon Ra,moc_pryd06
-2026-12-17 18:17:17,Amon Ra (Nightmare),moc_prydn2
