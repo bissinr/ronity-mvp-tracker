@@ -1,4 +1,10 @@
 timestamp,mvp,map
+2026-12-25 00:30:24,Osiris,moc_pryd04
+2026-12-25 00:27:07,Moonlight Flower,pay_dun04
+2026-12-25 00:26:37,Turtle General,tur_dun04
+2026-12-25 00:26:20,Pharaoh,in_sphinx5
+2026-12-25 00:18:51,Corrupted Spider Queen,gl_cas01_
+2026-12-25 00:17:29,Corrupted Dark Lord,gl_cas01_
 2026-12-25 00:14:47,Dracula,gef_dun01
 2026-12-25 00:14:37,Silent Maya,ant_d02_i
 2026-12-25 00:07:04,Time Holder,c_tower3_
@@ -97,11 +103,11 @@ timestamp,mvp,map
 2026-12-24 14:55:57,Moonlight Flower,payg_cas03
 2026-12-24 14:55:40,Moonlight Flower,payg_cas03
 2026-12-24 14:55:07,Eddga,payg_cas03
-2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:33,Eddga,payg_cas02
+2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
-2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:41,Moonlight Flower,payg_cas01
+2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:34,Eddga,payg_cas01
 2026-12-24 14:51:41,Moonlight Flower,payg_cas01
 2026-12-24 14:44:37,Kiel D-01,kh_dun02
@@ -660,8 +666,8 @@ timestamp,mvp,map
 2026-12-21 15:02:49,Doppelganger,gef_dun02
 2026-12-21 15:02:20,Dracula,gef_dun01
 2026-12-21 15:00:52,Orc Hero,gefg_cas04
-2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
 2026-12-21 14:59:58,Phreeoni,gefg_cas04
+2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
 2026-12-21 14:59:09,Orc Hero,gefg_cas03
 2026-12-21 14:58:34,Moonlight Flower,gefg_cas03
 2026-12-21 14:56:49,Orc Hero,gefg_cas02
@@ -784,8 +790,8 @@ timestamp,mvp,map
 2026-12-20 21:00:04,Amon Ra,moc_pryd06
 2026-12-20 20:59:22,Unknown,moc_akhet
 2026-12-20 20:57:28,Falling Bishop,abbey02
-2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
+2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:37:27,Unknown,jor_root3
 2026-12-20 20:14:17,Phreeoni,moc_fild17
 2026-12-20 20:10:36,Drake,treasure02
@@ -1041,8 +1047,8 @@ timestamp,mvp,map
 2026-12-19 20:30:57,Moonlight Flower,gefg_cas02
 2026-12-19 20:30:25,Orc Hero,gefg_cas01
 2026-12-19 20:30:09,Amon Ra (Nightmare),moc_prydn2
-2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
+2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:24,Phreeoni,gefg_cas01
 2026-12-19 20:27:52,Lord of the Dead,niflheim
 2026-12-19 20:25:12,Gopinich,mosk_dun03
@@ -1440,4 +1446,3 @@ timestamp,mvp,map
 2026-12-17 23:57:09,Pharaoh,in_sphinx5
 2026-12-17 23:51:17,Phreeoni,moc_fild17
 2026-12-17 23:48:34,Drake,treasure02
-2026-12-17 23:23:40,Kiel D-01,kh_dun02
