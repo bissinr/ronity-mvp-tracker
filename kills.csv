@@ -1,4 +1,8 @@
 timestamp,mvp,map
+2026-12-24 10:49:58,Deep Sea Kraken,iz_d04_i
+2026-12-24 10:49:07,Moonlight Flower,pay_dun04
+2026-12-24 10:48:50,Turtle General,tur_dun04
+2026-12-24 10:48:37,Dracula,gef_dun01
 2026-12-24 10:24:19,Unknown,moc_akhet
 2026-12-24 09:59:04,Corrupted Spider Queen,gl_cas01_
 2026-12-24 09:51:13,Amon Ra,moc_pryd06
@@ -525,8 +529,8 @@ timestamp,mvp,map
 2026-12-21 15:02:49,Doppelganger,gef_dun02
 2026-12-21 15:02:20,Dracula,gef_dun01
 2026-12-21 15:00:52,Orc Hero,gefg_cas04
-2026-12-21 14:59:58,Phreeoni,gefg_cas04
 2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
+2026-12-21 14:59:58,Phreeoni,gefg_cas04
 2026-12-21 14:59:09,Orc Hero,gefg_cas03
 2026-12-21 14:58:34,Moonlight Flower,gefg_cas03
 2026-12-21 14:56:49,Orc Hero,gefg_cas02
@@ -649,8 +653,8 @@ timestamp,mvp,map
 2026-12-20 21:00:04,Amon Ra,moc_pryd06
 2026-12-20 20:59:22,Unknown,moc_akhet
 2026-12-20 20:57:28,Falling Bishop,abbey02
-2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
 2026-12-20 20:40:54,Moonlight Flower,pay_dun04
+2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
 2026-12-20 20:37:27,Unknown,jor_root3
 2026-12-20 20:14:17,Phreeoni,moc_fild17
 2026-12-20 20:10:36,Drake,treasure02
@@ -1447,6 +1451,3 @@ timestamp,mvp,map
 2026-12-17 11:47:19,Pharaoh,in_sphinx5
 2026-12-17 10:49:28,Moonlight Flower,pay_dun04
 2026-12-17 10:14:46,Pharaoh,in_sphinx5
-2026-12-17 09:36:32,Valkyrie Randgris,odin_tem03
-2026-12-17 09:33:21,Ifrit,thor_v03
-2026-12-17 09:32:06,Boitata,bra_dun02
