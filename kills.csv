@@ -1,4 +1,24 @@
 timestamp,mvp,map
+2026-12-24 14:59:06,Moonlight Flower,payg_cas05
+2026-12-24 14:59:05,Eddga,payg_cas05
+2026-12-24 14:58:45,Moonlight Flower,payg_cas05
+2026-12-24 14:58:20,Eddga,payg_cas05
+2026-12-24 14:57:31,Moonlight Flower,payg_cas04
+2026-12-24 14:57:19,Eddga,payg_cas04
+2026-12-24 14:56:35,Moonlight Flower,payg_cas04
+2026-12-24 14:56:32,Eddga,payg_cas04
+2026-12-24 14:56:00,Eddga,payg_cas03
+2026-12-24 14:55:57,Moonlight Flower,payg_cas03
+2026-12-24 14:55:40,Moonlight Flower,payg_cas03
+2026-12-24 14:55:07,Eddga,payg_cas03
+2026-12-24 14:54:33,Moonlight Flower,payg_cas02
+2026-12-24 14:54:33,Eddga,payg_cas02
+2026-12-24 14:54:08,Moonlight Flower,payg_cas02
+2026-12-24 14:52:41,Eddga,payg_cas01
+2026-12-24 14:52:41,Moonlight Flower,payg_cas01
+2026-12-24 14:52:34,Eddga,payg_cas01
+2026-12-24 14:51:41,Moonlight Flower,payg_cas01
+2026-12-24 14:44:37,Kiel D-01,kh_dun02
 2026-12-24 13:26:58,Valkyrie Randgris,odin_tem03
 2026-12-24 13:26:27,Rigid Muspellskoll,mag_dun03
 2026-12-24 13:24:26,Dracula,gef_dun01
@@ -678,8 +698,8 @@ timestamp,mvp,map
 2026-12-20 21:00:04,Amon Ra,moc_pryd06
 2026-12-20 20:59:22,Unknown,moc_akhet
 2026-12-20 20:57:28,Falling Bishop,abbey02
-2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
+2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:37:27,Unknown,jor_root3
 2026-12-20 20:14:17,Phreeoni,moc_fild17
 2026-12-20 20:10:36,Drake,treasure02
@@ -1458,15 +1478,3 @@ timestamp,mvp,map
 2026-12-17 14:09:14,Hatii,xmas_fild01
 2026-12-17 14:08:39,Pharaoh,in_sphinx5
 2026-12-17 14:02:00,Ancient Tao Gunka,com_d02_i
-2026-12-17 13:49:56,General Daehyun,gld2_pay
-2026-12-17 13:47:29,Gioia,gld2_ald
-2026-12-17 13:45:56,Dark Guardian Kades,gld2_gef
-2026-12-17 13:43:54,Angry Student Pyuriel,gld2_prt
-2026-12-17 13:43:32,Moonlight Flower,gld_dun01
-2026-12-17 13:42:43,Venomous Chimera,slabw01
-2026-12-17 13:40:53,Deep Sea Witch,iz_d05_i
-2026-12-17 13:37:42,Deep Sea Kraken,iz_d04_i
-2026-12-17 13:35:19,Dracula,gef_dun01
-2026-12-17 13:34:18,Moonlight Flower,pay_dun04
-2026-12-17 12:50:55,Ranger Cecil,lhz_dun_n
-2026-12-17 12:48:00,Pharaoh,in_sphinx5
