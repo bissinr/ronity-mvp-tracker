@@ -1,4 +1,11 @@
 timestamp,mvp,map
+2026-12-25 01:27:46,Unknown,jor_raise2
+2026-12-25 01:26:09,Dracula,gef_dun01
+2026-12-25 01:13:31,Unknown,jor_back3
+2026-12-25 01:10:30,Golden Thief Bug,prt_sewb4
+2026-12-25 01:07:33,Unknown,abyss_04
+2026-12-25 01:06:40,Detardeurus,abyss_03
+2026-12-25 01:05:30,White Lady,lou_dun03
 2026-12-25 00:48:36,Orc Hero,gefg_cas04
 2026-12-25 00:47:00,Phreeoni,gefg_cas04
 2026-12-25 00:46:54,Moonlight Flower,gefg_cas04
@@ -107,8 +114,8 @@ timestamp,mvp,map
 2026-12-24 14:55:57,Moonlight Flower,payg_cas03
 2026-12-24 14:55:40,Moonlight Flower,payg_cas03
 2026-12-24 14:55:07,Eddga,payg_cas03
-2026-12-24 14:54:33,Eddga,payg_cas02
 2026-12-24 14:54:33,Moonlight Flower,payg_cas02
+2026-12-24 14:54:33,Eddga,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
 2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:41,Moonlight Flower,payg_cas01
@@ -670,8 +677,8 @@ timestamp,mvp,map
 2026-12-21 15:02:49,Doppelganger,gef_dun02
 2026-12-21 15:02:20,Dracula,gef_dun01
 2026-12-21 15:00:52,Orc Hero,gefg_cas04
-2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
 2026-12-21 14:59:58,Phreeoni,gefg_cas04
+2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
 2026-12-21 14:59:09,Orc Hero,gefg_cas03
 2026-12-21 14:58:34,Moonlight Flower,gefg_cas03
 2026-12-21 14:56:49,Orc Hero,gefg_cas02
@@ -1433,16 +1440,3 @@ timestamp,mvp,map
 2026-12-18 01:14:33,Dracula,gef_dun01
 2026-12-18 01:08:46,Pharaoh,in_sphinx5
 2026-12-18 00:32:53,RSX-0806,ein_dun02
-2026-12-18 00:25:50,Ominous Turtle General,tur_d04_i
-2026-12-18 00:22:31,Turtle General,tur_dun04
-2026-12-18 00:20:20,Moonlight Flower,pay_dun04
-2026-12-18 00:17:33,Amon Ra (Nightmare),moc_prydn2
-2026-12-18 00:15:20,Amon Ra,moc_pryd06
-2026-12-18 00:14:17,Osiris,moc_pryd04
-2026-12-18 00:13:21,Dark Lord,gl_chyard
-2026-12-18 00:10:36,Time Holder,c_tower3_
-2026-12-18 00:08:58,Detardeurus,abyss_03
-2026-12-18 00:06:50,White Lady,lou_dun03
-2026-12-18 00:05:49,Evil Snake Lord,gon_dun03
-2026-12-18 00:04:24,Silent Maya,ant_d02_i
-2026-12-18 00:02:14,Maya,anthell02
