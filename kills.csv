@@ -20,8 +20,8 @@ timestamp,mvp,map
 2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
-2026-12-25 03:48:27,Hatii,prtg_cas03
 2026-12-25 03:48:27,Stormy Knight,prtg_cas03
+2026-12-25 03:48:27,Hatii,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
 2026-12-25 03:46:22,Hatii,prtg_cas02
@@ -166,8 +166,8 @@ timestamp,mvp,map
 2026-12-24 14:54:33,Eddga,payg_cas02
 2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
-2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:41,Moonlight Flower,payg_cas01
+2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:34,Eddga,payg_cas01
 2026-12-24 14:51:41,Moonlight Flower,payg_cas01
 2026-12-24 14:44:37,Kiel D-01,kh_dun02
@@ -1427,6 +1427,3 @@ timestamp,mvp,map
 2026-12-18 10:28:49,Unknown,jor_back4
 2026-12-18 10:24:16,Kiel D-01,kh_dun02
 2026-12-18 10:22:03,Pharaoh,in_sphinx5
-2026-12-18 08:43:25,Deep Sea Kraken,iz_d04_i
-2026-12-18 08:43:25,Dracula,gef_dun01
-2026-12-18 08:33:34,Osiris,moc_pryd04
