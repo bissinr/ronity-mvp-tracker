@@ -1,4 +1,9 @@
 timestamp,mvp,map
+2026-12-25 07:24:12,Assassin Cross Eremes,lhz_dun03
+2026-12-25 07:21:23,Egnigem Cenia,lhz_dun02
+2026-12-25 07:17:22,Osiris,moc_pryd04
+2026-12-25 07:15:29,Amon Ra,moc_pryd06
+2026-12-25 07:14:15,Amon Ra (Nightmare),moc_prydn2
 2026-12-25 06:05:07,R001-Bestia,sp_rudus4
 2026-12-25 05:43:34,Falling Bishop,abbey02
 2026-12-25 05:26:57,Pharaoh,in_sphinx5
@@ -11,16 +16,16 @@ timestamp,mvp,map
 2026-12-25 03:58:34,Egnigem Cenia,lhz_dun02
 2026-12-25 03:51:55,Unknown,jor_root3
 2026-12-25 03:51:04,Unknown,moc_akhet
-2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:46,Stormy Knight,prtg_cas04
+2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
 2026-12-25 03:48:27,Hatii,prtg_cas03
 2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
-2026-12-25 03:46:22,Stormy Knight,prtg_cas02
 2026-12-25 03:46:22,Hatii,prtg_cas02
+2026-12-25 03:46:22,Stormy Knight,prtg_cas02
 2026-12-25 03:46:00,Stormy Knight,prtg_cas02
 2026-12-25 03:45:30,Hatii,prtg_cas02
 2026-12-25 03:44:38,Moonlight Flower,pay_dun04
@@ -158,11 +163,11 @@ timestamp,mvp,map
 2026-12-24 14:55:57,Moonlight Flower,payg_cas03
 2026-12-24 14:55:40,Moonlight Flower,payg_cas03
 2026-12-24 14:55:07,Eddga,payg_cas03
-2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:33,Eddga,payg_cas02
+2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
-2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:41,Moonlight Flower,payg_cas01
+2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:34,Eddga,payg_cas01
 2026-12-24 14:51:41,Moonlight Flower,payg_cas01
 2026-12-24 14:44:37,Kiel D-01,kh_dun02
@@ -303,8 +308,8 @@ timestamp,mvp,map
 2026-12-23 19:49:21,Moonlight Flower,pay_dun04
 2026-12-23 19:49:07,Osiris,moc_pryd04
 2026-12-23 19:47:29,Dracula,gef_dun01
-2026-12-23 19:43:52,Phreeoni,moc_fild17
 2026-12-23 19:43:52,Lord of the Dead,niflheim
+2026-12-23 19:43:52,Phreeoni,moc_fild17
 2026-12-23 19:42:21,Drake,treasure02
 2026-12-23 19:40:09,Corrupted Spider Queen,gl_cas01_
 2026-12-23 19:21:15,Amon Ra,moc_pryd06
@@ -1102,8 +1107,8 @@ timestamp,mvp,map
 2026-12-19 20:30:57,Moonlight Flower,gefg_cas02
 2026-12-19 20:30:25,Orc Hero,gefg_cas01
 2026-12-19 20:30:09,Amon Ra (Nightmare),moc_prydn2
-2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
 2026-12-19 20:29:59,Drake,treasure02
+2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
 2026-12-19 20:29:24,Phreeoni,gefg_cas01
 2026-12-19 20:27:52,Lord of the Dead,niflheim
 2026-12-19 20:25:12,Gopinich,mosk_dun03
@@ -1443,9 +1448,3 @@ timestamp,mvp,map
 2026-12-18 06:39:52,Corrupted Dark Lord,gl_cas01_
 2026-12-18 06:39:01,Corrupted Spider Queen,gl_cas01_
 2026-12-18 06:37:10,Dracula,gef_dun01
-2026-12-18 06:30:41,Moonlight Flower,gld_dun01
-2026-12-18 06:29:12,Amon Ra,moc_pryd06
-2026-12-18 06:28:52,Amon Ra (Nightmare),moc_prydn2
-2026-12-18 06:13:56,Osiris,moc_pryd04
-2026-12-18 06:08:45,Moonlight Flower,pay_dun04
-2026-12-18 06:01:30,Time Holder,c_tower3_
