@@ -1,4 +1,6 @@
 timestamp,mvp,map
+2026-12-25 17:37:44,Beelzebub,abbey03
+2026-12-25 17:32:40,Falling Bishop,abbey02
 2026-12-25 17:17:25,Amon Ra (Nightmare),moc_prydn2
 2026-12-25 17:13:11,Corrupted Dark Lord,gl_cas01_
 2026-12-25 17:11:57,Moonlight Flower,pay_dun04
@@ -236,8 +238,8 @@ timestamp,mvp,map
 2026-12-24 14:55:57,Moonlight Flower,payg_cas03
 2026-12-24 14:55:40,Moonlight Flower,payg_cas03
 2026-12-24 14:55:07,Eddga,payg_cas03
-2026-12-24 14:54:33,Eddga,payg_cas02
 2026-12-24 14:54:33,Moonlight Flower,payg_cas02
+2026-12-24 14:54:33,Eddga,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
 2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:41,Moonlight Flower,payg_cas01
@@ -799,8 +801,8 @@ timestamp,mvp,map
 2026-12-21 15:02:49,Doppelganger,gef_dun02
 2026-12-21 15:02:20,Dracula,gef_dun01
 2026-12-21 15:00:52,Orc Hero,gefg_cas04
-2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
 2026-12-21 14:59:58,Phreeoni,gefg_cas04
+2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
 2026-12-21 14:59:09,Orc Hero,gefg_cas03
 2026-12-21 14:58:34,Moonlight Flower,gefg_cas03
 2026-12-21 14:56:49,Orc Hero,gefg_cas02
@@ -1180,8 +1182,8 @@ timestamp,mvp,map
 2026-12-19 20:30:57,Moonlight Flower,gefg_cas02
 2026-12-19 20:30:25,Orc Hero,gefg_cas01
 2026-12-19 20:30:09,Amon Ra (Nightmare),moc_prydn2
-2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
+2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:24,Phreeoni,gefg_cas01
 2026-12-19 20:27:52,Lord of the Dead,niflheim
 2026-12-19 20:25:12,Gopinich,mosk_dun03
@@ -1435,12 +1437,3 @@ timestamp,mvp,map
 2026-12-18 17:12:37,Drake,treasure02
 2026-12-18 17:03:19,Phreeoni,moc_fild17
 2026-12-18 16:45:45,Ominous Turtle General,tur_d04_i
-2026-12-18 16:43:06,Unknown,abyss_04
-2026-12-18 16:42:06,Ancient Wootan Defender,com_d02_i
-2026-12-18 16:41:40,Detardeurus,abyss_03
-2026-12-18 16:41:14,Moonlight Flower,pay_dun04
-2026-12-18 16:39:53,Angry Moonlight Flower,pay_d03_i
-2026-12-18 16:39:51,Boitata,bra_dun02
-2026-12-18 16:38:24,Gopinich,mosk_dun03
-2026-12-18 16:37:03,RSX-0806,ein_dun02
-2026-12-18 16:34:11,Kiel D-01,kh_dun02
