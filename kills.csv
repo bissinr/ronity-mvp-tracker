@@ -1,4 +1,6 @@
 timestamp,mvp,map
+2026-12-25 02:56:27,Atroce,ra_fild03
+2026-12-25 02:55:06,Atroce,ve_fild01
 2026-12-25 01:59:20,Phreeoni,moc_fild17
 2026-12-25 01:53:07,Drake,treasure02
 2026-12-25 01:47:50,Osiris,moc_pryd04
@@ -808,8 +810,8 @@ timestamp,mvp,map
 2026-12-20 21:00:04,Amon Ra,moc_pryd06
 2026-12-20 20:59:22,Unknown,moc_akhet
 2026-12-20 20:57:28,Falling Bishop,abbey02
-2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
+2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:37:27,Unknown,jor_root3
 2026-12-20 20:14:17,Phreeoni,moc_fild17
 2026-12-20 20:10:36,Drake,treasure02
@@ -1436,9 +1438,3 @@ timestamp,mvp,map
 2026-12-18 05:03:03,Moonlight Flower,pay_dun04
 2026-12-18 05:01:32,RSX-0806,ein_dun02
 2026-12-18 04:58:50,Kiel D-01,kh_dun02
-2026-12-18 02:00:37,Phreeoni,moc_fild17
-2026-12-18 01:55:44,Drake,treasure02
-2026-12-18 01:35:34,Osiris,moc_pryd04
-2026-12-18 01:34:17,Amon Ra,moc_pryd06
-2026-12-18 01:33:13,Amon Ra (Nightmare),moc_prydn2
-2026-12-18 01:31:28,Kiel D-01,kh_dun02
