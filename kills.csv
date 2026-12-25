@@ -859,8 +859,8 @@ timestamp,mvp,map
 2026-12-21 15:02:49,Doppelganger,gef_dun02
 2026-12-21 15:02:20,Dracula,gef_dun01
 2026-12-21 15:00:52,Orc Hero,gefg_cas04
-2026-12-21 14:59:58,Phreeoni,gefg_cas04
 2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
+2026-12-21 14:59:58,Phreeoni,gefg_cas04
 2026-12-21 14:59:09,Orc Hero,gefg_cas03
 2026-12-21 14:58:34,Moonlight Flower,gefg_cas03
 2026-12-21 14:56:49,Orc Hero,gefg_cas02
@@ -1427,4 +1427,3 @@ timestamp,mvp,map
 2026-12-19 00:45:02,Kiel D-01,kh_dun02
 2026-12-18 23:39:30,Phreeoni,moc_fild17
 2026-12-18 23:37:41,Drake,treasure02
-2026-12-18 23:18:56,Silent Maya,ant_d02_i
