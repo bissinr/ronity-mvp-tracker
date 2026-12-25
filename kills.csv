@@ -132,8 +132,8 @@ timestamp,mvp,map
 2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
-2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:27,Hatii,prtg_cas03
+2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
 2026-12-25 03:46:22,Stormy Knight,prtg_cas02
@@ -278,8 +278,8 @@ timestamp,mvp,map
 2026-12-24 14:54:33,Eddga,payg_cas02
 2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
-2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:41,Moonlight Flower,payg_cas01
+2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:34,Eddga,payg_cas01
 2026-12-24 14:51:41,Moonlight Flower,payg_cas01
 2026-12-24 14:44:37,Kiel D-01,kh_dun02
@@ -1427,8 +1427,3 @@ timestamp,mvp,map
 2026-12-18 21:15:57,Angry Moonlight Flower,pay_d03_i
 2026-12-18 21:14:54,Unknown,prt_mz03_i
 2026-12-18 21:03:12,Awakened Ktullanux,ice_d03_i
-2026-12-18 20:54:42,Dracula,gef_dun01
-2026-12-18 20:52:03,Kiel D-01,kh_dun02
-2026-12-18 20:51:29,Unknown,moc_akhet
-2026-12-18 20:50:33,Amon Ra,moc_pryd06
-2026-12-18 20:50:14,Amon Ra (Nightmare),moc_prydn2
