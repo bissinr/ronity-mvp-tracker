@@ -1,4 +1,7 @@
 timestamp,mvp,map
+2026-12-26 16:19:44,R001-Bestia,sp_rudus4
+2026-12-26 16:19:09,Corrupted Spider Queen,gl_cas01_
+2026-12-26 16:18:19,Corrupted Dark Lord,gl_cas01_
 2026-12-26 16:14:53,R48-85-Bestia,sp_rudus2
 2026-12-26 16:06:30,Pharaoh,in_sphinx5
 2026-12-26 15:50:14,Osiris,moc_pryd04
@@ -10,8 +13,8 @@ timestamp,mvp,map
 2026-12-26 15:31:45,Stormy Knight,xmas_dun02
 2026-12-26 15:04:16,Time Holder,c_tower3_
 2026-12-26 15:01:26,Dark Lord,arug_cas02
-2026-12-26 14:58:28,Hatii,prtg_cas05
 2026-12-26 14:58:28,Stormy Knight,prtg_cas05
+2026-12-26 14:58:28,Hatii,prtg_cas05
 2026-12-26 14:58:07,Stormy Knight,prtg_cas05
 2026-12-26 14:57:45,Hatii,prtg_cas05
 2026-12-26 14:56:11,White Lady,lou_dun03
@@ -284,8 +287,8 @@ timestamp,mvp,map
 2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
-2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:27,Hatii,prtg_cas03
+2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
 2026-12-25 03:46:22,Hatii,prtg_cas02
@@ -427,8 +430,8 @@ timestamp,mvp,map
 2026-12-24 14:55:57,Moonlight Flower,payg_cas03
 2026-12-24 14:55:40,Moonlight Flower,payg_cas03
 2026-12-24 14:55:07,Eddga,payg_cas03
-2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:33,Eddga,payg_cas02
+2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
 2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:41,Moonlight Flower,payg_cas01
@@ -1114,8 +1117,8 @@ timestamp,mvp,map
 2026-12-20 21:00:04,Amon Ra,moc_pryd06
 2026-12-20 20:59:22,Unknown,moc_akhet
 2026-12-20 20:57:28,Falling Bishop,abbey02
-2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
+2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:37:27,Unknown,jor_root3
 2026-12-20 20:14:17,Phreeoni,moc_fild17
 2026-12-20 20:10:36,Drake,treasure02
@@ -1430,6 +1433,3 @@ timestamp,mvp,map
 2026-12-19 15:33:18,Phreeoni,moc_fild17
 2026-12-19 15:33:06,Osiris,moc_pryd04
 2026-12-19 15:32:59,Pharaoh,in_sphinx5
-2026-12-19 15:28:55,Drake,treasure02
-2026-12-19 15:28:38,Moonlight Flower,pay_dun04
-2026-12-19 15:27:50,Dracula,gef_dun01
