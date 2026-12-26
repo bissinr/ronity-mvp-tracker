@@ -1,4 +1,9 @@
 timestamp,mvp,map
+2026-12-26 12:58:31,Corrupted Dark Lord,gl_cas01_
+2026-12-26 12:47:53,Pharaoh,in_sphinx5
+2026-12-26 12:46:06,Osiris,moc_pryd04
+2026-12-26 12:45:35,Phreeoni,moc_fild17
+2026-12-26 12:42:37,Drake,treasure02
 2026-12-26 12:37:36,Atroce,ra_fild04
 2026-12-26 12:36:17,Atroce,ra_fild03
 2026-12-26 12:34:39,Atroce,ve_fild02
@@ -384,8 +389,8 @@ timestamp,mvp,map
 2026-12-24 14:54:33,Eddga,payg_cas02
 2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
-2026-12-24 14:52:41,Moonlight Flower,payg_cas01
 2026-12-24 14:52:41,Eddga,payg_cas01
+2026-12-24 14:52:41,Moonlight Flower,payg_cas01
 2026-12-24 14:52:34,Eddga,payg_cas01
 2026-12-24 14:51:41,Moonlight Flower,payg_cas01
 2026-12-24 14:44:37,Kiel D-01,kh_dun02
@@ -526,8 +531,8 @@ timestamp,mvp,map
 2026-12-23 19:49:21,Moonlight Flower,pay_dun04
 2026-12-23 19:49:07,Osiris,moc_pryd04
 2026-12-23 19:47:29,Dracula,gef_dun01
-2026-12-23 19:43:52,Phreeoni,moc_fild17
 2026-12-23 19:43:52,Lord of the Dead,niflheim
+2026-12-23 19:43:52,Phreeoni,moc_fild17
 2026-12-23 19:42:21,Drake,treasure02
 2026-12-23 19:40:09,Corrupted Spider Queen,gl_cas01_
 2026-12-23 19:21:15,Amon Ra,moc_pryd06
@@ -1068,8 +1073,8 @@ timestamp,mvp,map
 2026-12-20 21:00:04,Amon Ra,moc_pryd06
 2026-12-20 20:59:22,Unknown,moc_akhet
 2026-12-20 20:57:28,Falling Bishop,abbey02
-2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
 2026-12-20 20:40:54,Moonlight Flower,pay_dun04
+2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
 2026-12-20 20:37:27,Unknown,jor_root3
 2026-12-20 20:14:17,Phreeoni,moc_fild17
 2026-12-20 20:10:36,Drake,treasure02
@@ -1411,10 +1416,3 @@ timestamp,mvp,map
 2026-12-19 12:12:50,Burning Fang,oz_dun02
 2026-12-19 12:10:28,Unknown,abyss_04
 2026-12-19 12:03:12,Unknown,jor_root3
-2026-12-19 12:00:09,Moonlight Flower,pay_dun04
-2026-12-19 11:59:47,Osiris,moc_pryd04
-2026-12-19 11:59:14,Falling Bishop,abbey02
-2026-12-19 11:58:35,Dracula,gef_dun01
-2026-12-19 11:54:19,Stormy Knight,xmas_dun02
-2026-12-19 11:49:20,Deep Sea Witch,iz_d05_i
-2026-12-19 11:47:28,Pharaoh,in_sphinx5
