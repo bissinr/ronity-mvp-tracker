@@ -1,4 +1,7 @@
 timestamp,mvp,map
+2026-12-26 23:28:15,Drake,treasure02
+2026-12-26 23:26:51,Creator Flamel,lhz_dun04
+2026-12-26 23:23:54,High Priest Margaretha,lhz_dun03
 2026-12-26 23:09:30,R48-85-Bestia,sp_rudus2
 2026-12-26 23:08:41,White Lady,lou_dun03
 2026-12-26 23:04:23,Egnigem Cenia,lhz_dun02
@@ -369,8 +372,8 @@ timestamp,mvp,map
 2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
-2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:27,Hatii,prtg_cas03
+2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
 2026-12-25 03:46:22,Stormy Knight,prtg_cas02
@@ -515,8 +518,8 @@ timestamp,mvp,map
 2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:33,Eddga,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
-2026-12-24 14:52:41,Moonlight Flower,payg_cas01
 2026-12-24 14:52:41,Eddga,payg_cas01
+2026-12-24 14:52:41,Moonlight Flower,payg_cas01
 2026-12-24 14:52:34,Eddga,payg_cas01
 2026-12-24 14:51:41,Moonlight Flower,payg_cas01
 2026-12-24 14:44:37,Kiel D-01,kh_dun02
@@ -1435,7 +1438,3 @@ timestamp,mvp,map
 2026-12-19 22:34:51,Osiris,moc_pryd04
 2026-12-19 22:33:21,Moonlight Flower,pay_dun04
 2026-12-19 22:31:21,Falling Bishop,abbey02
-2026-12-19 22:22:01,Rigid Muspellskoll,mag_dun03
-2026-12-19 22:18:17,Hatii,xmas_fild01
-2026-12-19 22:17:30,Tao Gunka,beach_dun
-2026-12-19 22:16:54,Valkyrie Randgris,odin_tem03
