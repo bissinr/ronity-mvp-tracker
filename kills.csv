@@ -1,4 +1,12 @@
 timestamp,mvp,map
+2026-12-26 21:12:43,Ominous Turtle General,tur_d04_i
+2026-12-26 21:09:05,White Lady,lou_dun03
+2026-12-26 21:07:45,Moonlight Flower,pay_dun04
+2026-12-26 21:07:25,Turtle General,tur_dun04
+2026-12-26 21:07:01,Dracula,gef_dun01
+2026-12-26 21:05:35,Amon Ra,moc_pryd06
+2026-12-26 21:05:04,Amon Ra (Nightmare),moc_prydn2
+2026-12-26 21:01:59,Big Eggring,lasa_dun01
 2026-12-26 20:23:10,Osiris,moc_pryd04
 2026-12-26 19:39:36,Hatii,xmas_fild01
 2026-12-26 19:36:41,Pharaoh,in_sphinx5
@@ -304,8 +312,8 @@ timestamp,mvp,map
 2026-12-25 03:58:34,Egnigem Cenia,lhz_dun02
 2026-12-25 03:51:55,Unknown,jor_root3
 2026-12-25 03:51:04,Unknown,moc_akhet
-2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:46,Stormy Knight,prtg_cas04
+2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
 2026-12-25 03:48:27,Stormy Knight,prtg_cas03
@@ -1138,8 +1146,8 @@ timestamp,mvp,map
 2026-12-20 21:00:04,Amon Ra,moc_pryd06
 2026-12-20 20:59:22,Unknown,moc_akhet
 2026-12-20 20:57:28,Falling Bishop,abbey02
-2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:40:54,Amon Ra (Nightmare),moc_prydn2
+2026-12-20 20:40:54,Moonlight Flower,pay_dun04
 2026-12-20 20:37:27,Unknown,jor_root3
 2026-12-20 20:14:17,Phreeoni,moc_fild17
 2026-12-20 20:10:36,Drake,treasure02
@@ -1395,8 +1403,8 @@ timestamp,mvp,map
 2026-12-19 20:30:57,Moonlight Flower,gefg_cas02
 2026-12-19 20:30:25,Orc Hero,gefg_cas01
 2026-12-19 20:30:09,Amon Ra (Nightmare),moc_prydn2
-2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:59,Moonlight Flower,gefg_cas01
+2026-12-19 20:29:59,Drake,treasure02
 2026-12-19 20:29:24,Phreeoni,gefg_cas01
 2026-12-19 20:27:52,Lord of the Dead,niflheim
 2026-12-19 20:25:12,Gopinich,mosk_dun03
@@ -1404,6 +1412,3 @@ timestamp,mvp,map
 2026-12-19 20:23:31,Dracula,gef_dun01
 2026-12-19 20:18:31,Dracula of Rage,gef_d01_i
 2026-12-19 20:17:51,Deep Sea Kraken,iz_d04_i
-2026-12-19 20:13:54,Lady Tanee,ayo_dun02
-2026-12-19 20:04:55,Falling Bishop,abbey02
-2026-12-19 20:04:22,Deep Sea Witch,iz_d05_i
