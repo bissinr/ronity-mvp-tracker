@@ -1,4 +1,9 @@
 timestamp,mvp,map
+2026-12-26 10:38:05,Drake,treasure02
+2026-12-26 10:37:09,Amon Ra,moc_pryd06
+2026-12-26 10:36:44,Amon Ra (Nightmare),moc_prydn2
+2026-12-26 10:33:20,Rigid Muspellskoll,mag_dun03
+2026-12-26 10:31:01,Corrupted Spider Queen,gl_cas01_
 2026-12-26 09:54:47,Moonlight Flower,pay_dun04
 2026-12-26 09:54:32,Turtle General,tur_dun04
 2026-12-26 09:54:00,Dracula,gef_dun01
@@ -212,12 +217,12 @@ timestamp,mvp,map
 2026-12-25 03:58:34,Egnigem Cenia,lhz_dun02
 2026-12-25 03:51:55,Unknown,jor_root3
 2026-12-25 03:51:04,Unknown,moc_akhet
-2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:46,Stormy Knight,prtg_cas04
+2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
-2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:27,Hatii,prtg_cas03
+2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
 2026-12-25 03:46:22,Stormy Knight,prtg_cas02
@@ -1422,7 +1427,3 @@ timestamp,mvp,map
 2026-12-19 09:45:43,Osiris,moc_pryd04
 2026-12-19 09:44:58,Amon Ra,moc_pryd06
 2026-12-19 09:43:58,Tao Gunka,beach_dun
-2026-12-19 09:39:53,Falling Bishop,abbey02
-2026-12-19 09:39:24,Moonlight Flower,pay_dun04
-2026-12-19 09:37:58,Dracula,gef_dun01
-2026-12-19 09:34:28,Deep Sea Kraken,iz_d04_i
