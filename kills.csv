@@ -174,8 +174,8 @@ timestamp,mvp,map
 2026-12-26 22:58:41,Phreeoni,gefg_cas01
 2026-12-26 22:58:16,Moonlight Flower,gefg_cas01
 2026-12-26 22:56:14,Eddga,payg_cas05
-2026-12-26 22:55:56,Moonlight Flower,payg_cas05
 2026-12-26 22:55:56,Eddga,payg_cas05
+2026-12-26 22:55:56,Moonlight Flower,payg_cas05
 2026-12-26 22:55:54,Moonlight Flower,payg_cas05
 2026-12-26 22:54:14,Moonlight Flower,payg_cas04
 2026-12-26 22:54:12,Eddga,payg_cas04
@@ -527,8 +527,8 @@ timestamp,mvp,map
 2026-12-25 03:58:34,Egnigem Cenia,lhz_dun02
 2026-12-25 03:51:55,Unknown,jor_root3
 2026-12-25 03:51:04,Unknown,moc_akhet
-2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:46,Stormy Knight,prtg_cas04
+2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
 2026-12-25 03:48:27,Hatii,prtg_cas03
@@ -1407,7 +1407,3 @@ timestamp,mvp,map
 2026-12-20 17:11:52,Pharaoh,in_sphinx5
 2026-12-20 17:11:33,Unknown,moc_akhet
 2026-12-20 17:04:47,Amon Ra (Nightmare),moc_prydn2
-2026-12-20 16:58:10,Moonlight Flower,pay_dun04
-2026-12-20 16:57:38,Kiel D-01,kh_dun02
-2026-12-20 16:56:54,Time Holder,c_tower3_
-2026-12-20 16:53:55,Silent Maya,ant_d02_i
