@@ -1,4 +1,7 @@
 timestamp,mvp,map
+2026-12-27 14:51:53,Turtle General,tur_dun04
+2026-12-27 14:51:31,Dracula,gef_dun01
+2026-12-27 14:45:31,Rigid Muspellskoll,mag_dun03
 2026-12-27 14:33:59,Moonlight Flower,pay_dun04
 2026-12-27 14:33:24,Amon Ra,moc_pryd06
 2026-12-27 14:32:55,Amon Ra (Nightmare),moc_prydn2
@@ -156,8 +159,8 @@ timestamp,mvp,map
 2026-12-26 22:53:42,Moonlight Flower,payg_cas04
 2026-12-26 22:52:55,Maya,anthell02
 2026-12-26 22:52:40,Eddga,payg_cas04
-2026-12-26 22:50:58,Moonlight Flower,payg_cas03
 2026-12-26 22:50:58,Eddga,payg_cas03
+2026-12-26 22:50:58,Moonlight Flower,payg_cas03
 2026-12-26 22:45:35,Moonlight Flower,payg_cas01
 2026-12-26 22:45:30,Eddga,payg_cas01
 2026-12-26 22:45:26,Dracula,gef_dun01
@@ -501,12 +504,12 @@ timestamp,mvp,map
 2026-12-25 03:58:34,Egnigem Cenia,lhz_dun02
 2026-12-25 03:51:55,Unknown,jor_root3
 2026-12-25 03:51:04,Unknown,moc_akhet
-2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:46,Stormy Knight,prtg_cas04
+2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
-2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:27,Hatii,prtg_cas03
+2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
 2026-12-25 03:46:22,Stormy Knight,prtg_cas02
@@ -651,8 +654,8 @@ timestamp,mvp,map
 2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:33,Eddga,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
-2026-12-24 14:52:41,Moonlight Flower,payg_cas01
 2026-12-24 14:52:41,Eddga,payg_cas01
+2026-12-24 14:52:41,Moonlight Flower,payg_cas01
 2026-12-24 14:52:34,Eddga,payg_cas01
 2026-12-24 14:51:41,Moonlight Flower,payg_cas01
 2026-12-24 14:44:37,Kiel D-01,kh_dun02
@@ -1423,9 +1426,3 @@ timestamp,mvp,map
 2026-12-20 14:07:48,Golden Thief Bug,prt_sewb4
 2026-12-20 14:04:27,Deep Sea Kraken,iz_d04_i
 2026-12-20 14:02:29,Boitata,bra_dun02
-2026-12-20 13:59:40,Lady Tanee,ayo_dun02
-2026-12-20 13:50:36,Silent Maya,ant_d02_i
-2026-12-20 13:49:37,Maya,anthell02
-2026-12-20 13:47:15,Amon Ra,moc_pryd06
-2026-12-20 13:46:56,White Lady,lou_dun03
-2026-12-20 13:46:41,Unknown,moc_akhet
