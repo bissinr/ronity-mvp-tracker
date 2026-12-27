@@ -1,4 +1,12 @@
 timestamp,mvp,map
+2026-12-27 18:15:25,Moonlight Flower,pay_dun04
+2026-12-27 18:14:10,Amon Ra,moc_pryd06
+2026-12-27 18:13:42,Amon Ra (Nightmare),moc_prydn2
+2026-12-27 18:12:34,Kiel D-01,kh_dun02
+2026-12-27 18:12:30,White Lady,lou_dun03
+2026-12-27 18:11:55,Rigid Muspellskoll,mag_dun03
+2026-12-27 18:10:59,Turtle General,tur_dun04
+2026-12-27 18:10:43,Dracula,gef_dun01
 2026-12-27 17:42:18,Death Witch,nif_dun02
 2026-12-27 17:36:42,Corrupted Spider Queen,gl_cas01_
 2026-12-27 17:35:52,Corrupted Dark Lord,gl_cas01_
@@ -527,16 +535,16 @@ timestamp,mvp,map
 2026-12-25 03:58:34,Egnigem Cenia,lhz_dun02
 2026-12-25 03:51:55,Unknown,jor_root3
 2026-12-25 03:51:04,Unknown,moc_akhet
-2026-12-25 03:49:46,Stormy Knight,prtg_cas04
 2026-12-25 03:49:46,Hatii,prtg_cas04
+2026-12-25 03:49:46,Stormy Knight,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
 2026-12-25 03:48:27,Hatii,prtg_cas03
 2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
-2026-12-25 03:46:22,Stormy Knight,prtg_cas02
 2026-12-25 03:46:22,Hatii,prtg_cas02
+2026-12-25 03:46:22,Stormy Knight,prtg_cas02
 2026-12-25 03:46:00,Stormy Knight,prtg_cas02
 2026-12-25 03:45:30,Hatii,prtg_cas02
 2026-12-25 03:44:38,Moonlight Flower,pay_dun04
@@ -674,8 +682,8 @@ timestamp,mvp,map
 2026-12-24 14:55:57,Moonlight Flower,payg_cas03
 2026-12-24 14:55:40,Moonlight Flower,payg_cas03
 2026-12-24 14:55:07,Eddga,payg_cas03
-2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:33,Eddga,payg_cas02
+2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
 2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:41,Moonlight Flower,payg_cas01
@@ -1402,8 +1410,3 @@ timestamp,mvp,map
 2026-12-20 17:49:15,Drake,treasure02
 2026-12-20 17:35:49,Ancient Wootan Defender,com_d02_i
 2026-12-20 17:25:36,Unknown,prt_mz03_i
-2026-12-20 17:12:55,Amon Ra,moc_pryd06
-2026-12-20 17:12:37,Deep Sea Kraken,iz_d04_i
-2026-12-20 17:11:52,Pharaoh,in_sphinx5
-2026-12-20 17:11:33,Unknown,moc_akhet
-2026-12-20 17:04:47,Amon Ra (Nightmare),moc_prydn2
