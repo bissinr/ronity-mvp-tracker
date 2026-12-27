@@ -1,4 +1,21 @@
 timestamp,mvp,map
+2026-12-27 02:30:29,Jewel Ungoliant,ein_dun03
+2026-12-27 02:29:21,RSX-0806,ein_dun02
+2026-12-27 02:26:48,Corrupted Spider Queen,gl_cas01_
+2026-12-27 02:25:19,Corrupted Dark Lord,gl_cas01_
+2026-12-27 02:20:56,Valkyrie Randgris,ein_fild09
+2026-12-27 02:20:43,Maya,ein_fild09
+2026-12-27 02:20:37,Gloom Under Night,ein_fild09
+2026-12-27 02:20:06,Phreeoni,ein_fild09
+2026-12-27 02:14:21,Unknown,prt_mz03_i
+2026-12-27 02:10:41,Ancient Tao Gunka,com_d02_i
+2026-12-27 02:07:55,Silent Maya,ant_d02_i
+2026-12-27 02:07:07,Dracula of Rage,gef_d01_i
+2026-12-27 02:06:07,Dracula,gef_dun01
+2026-12-27 02:05:06,Turtle General,tur_dun04
+2026-12-27 02:03:35,Tao Gunka,beach_dun
+2026-12-27 02:02:39,Amon Ra (Nightmare),moc_prydn2
+2026-12-27 02:01:17,Pharaoh,in_sphinx5
 2026-12-27 01:58:23,Beelzebub,abbey03
 2026-12-27 01:57:39,Falling Bishop,abbey02
 2026-12-27 01:55:38,Eddga,pay_fild10
@@ -37,16 +54,16 @@ timestamp,mvp,map
 2026-12-26 22:58:41,Phreeoni,gefg_cas01
 2026-12-26 22:58:16,Moonlight Flower,gefg_cas01
 2026-12-26 22:56:14,Eddga,payg_cas05
-2026-12-26 22:55:56,Moonlight Flower,payg_cas05
 2026-12-26 22:55:56,Eddga,payg_cas05
+2026-12-26 22:55:56,Moonlight Flower,payg_cas05
 2026-12-26 22:55:54,Moonlight Flower,payg_cas05
 2026-12-26 22:54:14,Moonlight Flower,payg_cas04
 2026-12-26 22:54:12,Eddga,payg_cas04
 2026-12-26 22:53:42,Moonlight Flower,payg_cas04
 2026-12-26 22:52:55,Maya,anthell02
 2026-12-26 22:52:40,Eddga,payg_cas04
-2026-12-26 22:50:58,Moonlight Flower,payg_cas03
 2026-12-26 22:50:58,Eddga,payg_cas03
+2026-12-26 22:50:58,Moonlight Flower,payg_cas03
 2026-12-26 22:45:35,Moonlight Flower,payg_cas01
 2026-12-26 22:45:30,Eddga,payg_cas01
 2026-12-26 22:45:26,Dracula,gef_dun01
@@ -537,11 +554,11 @@ timestamp,mvp,map
 2026-12-24 14:55:57,Moonlight Flower,payg_cas03
 2026-12-24 14:55:40,Moonlight Flower,payg_cas03
 2026-12-24 14:55:07,Eddga,payg_cas03
-2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:33,Eddga,payg_cas02
+2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
-2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:41,Moonlight Flower,payg_cas01
+2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:34,Eddga,payg_cas01
 2026-12-24 14:51:41,Moonlight Flower,payg_cas01
 2026-12-24 14:44:37,Kiel D-01,kh_dun02
@@ -1425,12 +1442,3 @@ timestamp,mvp,map
 2026-12-20 02:02:46,High Priest Margaretha,lhz_dun03
 2026-12-20 02:00:36,Egnigem Cenia,lhz_dun02
 2026-12-20 01:31:28,Pharaoh,in_sphinx5
-2026-12-20 01:23:37,Angry Student Pyuriel,gld2_prt
-2026-12-20 01:21:07,Amon Ra,moc_pryd06
-2026-12-20 01:20:39,Amon Ra (Nightmare),moc_prydn2
-2026-12-20 01:17:46,General Daehyun,gld2_pay
-2026-12-20 01:12:06,Burning Fang,oz_dun02
-2026-12-20 01:08:43,Moonlight Flower,pay_dun04
-2026-12-20 01:07:11,Dracula,gef_dun01
-2026-12-20 01:05:50,Kiel D-01,kh_dun02
-2026-12-20 01:02:52,Dracula of Rage,gef_d01_i
