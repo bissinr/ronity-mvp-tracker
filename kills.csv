@@ -842,8 +842,8 @@ timestamp,mvp,map
 2026-12-25 03:49:46,Stormy Knight,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
-2026-12-25 03:48:27,Hatii,prtg_cas03
 2026-12-25 03:48:27,Stormy Knight,prtg_cas03
+2026-12-25 03:48:27,Hatii,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
 2026-12-25 03:46:22,Stormy Knight,prtg_cas02
@@ -1477,6 +1477,3 @@ timestamp,mvp,map
 2026-12-21 22:37:49,Deep Sea Witch,iz_d05_i
 2026-12-21 22:32:13,Pharaoh,in_sphinx5
 2026-12-21 22:31:06,Corrupted Spider Queen,gl_cas01_
-2026-12-21 22:29:37,Corrupted Dark Lord,gl_cas01_
-2026-12-21 22:19:32,Moonlight Flower,pay_dun04
-2026-12-21 22:19:14,Osiris,moc_pryd04
