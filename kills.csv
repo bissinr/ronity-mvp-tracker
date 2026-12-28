@@ -1,4 +1,5 @@
 timestamp,mvp,map
+2026-12-28 15:07:02,Maya,anthell02
 2026-12-28 14:54:17,Moonlight Flower,payg_cas03
 2026-12-28 14:54:14,Eddga,payg_cas03
 2026-12-28 14:52:40,Moonlight Flower,payg_cas03
@@ -6,8 +7,8 @@ timestamp,mvp,map
 2026-12-28 14:52:16,Eddga,payg_cas02
 2026-12-28 14:51:34,Eddga,payg_cas02
 2026-12-28 14:51:17,Moonlight Flower,payg_cas02
-2026-12-28 14:50:38,Eddga,payg_cas01
 2026-12-28 14:50:38,Moonlight Flower,payg_cas01
+2026-12-28 14:50:38,Eddga,payg_cas01
 2026-12-28 14:50:30,Moonlight Flower,payg_cas01
 2026-12-28 14:49:54,Eddga,payg_cas01
 2026-12-28 14:17:29,Pharaoh,in_sphinx5
@@ -424,8 +425,8 @@ timestamp,mvp,map
 2026-12-26 15:31:45,Stormy Knight,xmas_dun02
 2026-12-26 15:04:16,Time Holder,c_tower3_
 2026-12-26 15:01:26,Dark Lord,arug_cas02
-2026-12-26 14:58:28,Hatii,prtg_cas05
 2026-12-26 14:58:28,Stormy Knight,prtg_cas05
+2026-12-26 14:58:28,Hatii,prtg_cas05
 2026-12-26 14:58:07,Stormy Knight,prtg_cas05
 2026-12-26 14:57:45,Hatii,prtg_cas05
 2026-12-26 14:56:11,White Lady,lou_dun03
@@ -698,8 +699,8 @@ timestamp,mvp,map
 2026-12-25 03:49:46,Stormy Knight,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
-2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:27,Hatii,prtg_cas03
+2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
 2026-12-25 03:46:22,Hatii,prtg_cas02
@@ -844,8 +845,8 @@ timestamp,mvp,map
 2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:33,Eddga,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
-2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:41,Moonlight Flower,payg_cas01
+2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:34,Eddga,payg_cas01
 2026-12-24 14:51:41,Moonlight Flower,payg_cas01
 2026-12-24 14:44:37,Kiel D-01,kh_dun02
@@ -1404,8 +1405,8 @@ timestamp,mvp,map
 2026-12-21 15:02:49,Doppelganger,gef_dun02
 2026-12-21 15:02:20,Dracula,gef_dun01
 2026-12-21 15:00:52,Orc Hero,gefg_cas04
-2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
 2026-12-21 14:59:58,Phreeoni,gefg_cas04
+2026-12-21 14:59:58,Moonlight Flower,gefg_cas04
 2026-12-21 14:59:09,Orc Hero,gefg_cas03
 2026-12-21 14:58:34,Moonlight Flower,gefg_cas03
 2026-12-21 14:56:49,Orc Hero,gefg_cas02
@@ -1413,17 +1414,3 @@ timestamp,mvp,map
 2026-12-21 14:56:31,Phreeoni,gefg_cas02
 2026-12-21 14:55:16,Orc Hero,gefg_cas01
 2026-12-21 14:54:50,Phreeoni,gefg_cas01
-2026-12-21 14:29:33,Jewel Ungoliant,ein_dun03
-2026-12-21 14:29:25,Evil Snake Lord,gon_dun03
-2026-12-21 14:26:22,RSX-0806,ein_dun02
-2026-12-21 14:23:53,Tao Gunka,beach_dun
-2026-12-21 14:21:39,Assassin Cross Eremes,lhz_dun03
-2026-12-21 14:20:59,Silent Maya,ant_d02_i
-2026-12-21 14:19:42,Maya,anthell02
-2026-12-21 14:18:36,Dark Guardian Kades,gld2_gef
-2026-12-21 14:17:17,Moonlight Flower,pay_dun04
-2026-12-21 14:15:53,Gioia,gld2_ald
-2026-12-21 14:11:50,Ancient Tao Gunka,com_d02_i
-2026-12-21 14:10:21,Unknown,prt_mz03_i
-2026-12-21 14:09:46,Deep Sea Witch,iz_d05_i
-2026-12-21 14:09:25,Rigid Muspellskoll,mag_dun03
