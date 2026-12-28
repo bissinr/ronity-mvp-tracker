@@ -1,4 +1,15 @@
 timestamp,mvp,map
+2026-12-28 18:26:42,White Lady,lou_dun03
+2026-12-28 18:26:11,Amon Ra,moc_pryd06
+2026-12-28 18:25:21,Moonlight Flower,pay_dun04
+2026-12-28 18:25:16,Amon Ra (Nightmare),moc_prydn2
+2026-12-28 18:24:54,Unknown,prt_mz03_i
+2026-12-28 18:24:12,Turtle General,tur_dun04
+2026-12-28 18:24:11,Awakened Ktullanux,ice_d03_i
+2026-12-28 18:23:56,Dracula,gef_dun01
+2026-12-28 18:22:28,Gioia,gld2_ald
+2026-12-28 18:22:22,Deep Sea Witch,iz_d04_i
+2026-12-28 18:22:10,Kiel D-01,kh_dun02
 2026-12-28 18:11:26,Moonlight Flower,pay_dun04
 2026-12-28 18:11:12,Turtle General,tur_dun04
 2026-12-28 18:10:37,Dracula,gef_dun01
@@ -19,8 +30,8 @@ timestamp,mvp,map
 2026-12-28 16:54:55,Dark Lord,aldeg_cas02
 2026-12-28 16:53:36,Dark Lord,aldeg_cas05
 2026-12-28 16:53:28,Dark Lord,aldeg_cas05
-2026-12-28 16:52:01,Stormy Knight,prtg_cas05
 2026-12-28 16:52:01,Hatii,prtg_cas05
+2026-12-28 16:52:01,Stormy Knight,prtg_cas05
 2026-12-28 16:51:44,Hatii,prtg_cas05
 2026-12-28 16:51:23,Stormy Knight,prtg_cas05
 2026-12-28 16:50:24,Hatii,prtg_cas03
@@ -404,8 +415,8 @@ timestamp,mvp,map
 2026-12-26 22:53:42,Moonlight Flower,payg_cas04
 2026-12-26 22:52:55,Maya,anthell02
 2026-12-26 22:52:40,Eddga,payg_cas04
-2026-12-26 22:50:58,Eddga,payg_cas03
 2026-12-26 22:50:58,Moonlight Flower,payg_cas03
+2026-12-26 22:50:58,Eddga,payg_cas03
 2026-12-26 22:45:35,Moonlight Flower,payg_cas01
 2026-12-26 22:45:30,Eddga,payg_cas01
 2026-12-26 22:45:26,Dracula,gef_dun01
@@ -479,8 +490,8 @@ timestamp,mvp,map
 2026-12-26 15:31:45,Stormy Knight,xmas_dun02
 2026-12-26 15:04:16,Time Holder,c_tower3_
 2026-12-26 15:01:26,Dark Lord,arug_cas02
-2026-12-26 14:58:28,Hatii,prtg_cas05
 2026-12-26 14:58:28,Stormy Knight,prtg_cas05
+2026-12-26 14:58:28,Hatii,prtg_cas05
 2026-12-26 14:58:07,Stormy Knight,prtg_cas05
 2026-12-26 14:57:45,Hatii,prtg_cas05
 2026-12-26 14:56:11,White Lady,lou_dun03
@@ -753,8 +764,8 @@ timestamp,mvp,map
 2026-12-25 03:49:46,Stormy Knight,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
-2026-12-25 03:48:27,Hatii,prtg_cas03
 2026-12-25 03:48:27,Stormy Knight,prtg_cas03
+2026-12-25 03:48:27,Hatii,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
 2026-12-25 03:46:22,Hatii,prtg_cas02
@@ -896,8 +907,8 @@ timestamp,mvp,map
 2026-12-24 14:55:57,Moonlight Flower,payg_cas03
 2026-12-24 14:55:40,Moonlight Flower,payg_cas03
 2026-12-24 14:55:07,Eddga,payg_cas03
-2026-12-24 14:54:33,Eddga,payg_cas02
 2026-12-24 14:54:33,Moonlight Flower,payg_cas02
+2026-12-24 14:54:33,Eddga,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
 2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:41,Moonlight Flower,payg_cas01
@@ -1041,8 +1052,8 @@ timestamp,mvp,map
 2026-12-23 19:49:21,Moonlight Flower,pay_dun04
 2026-12-23 19:49:07,Osiris,moc_pryd04
 2026-12-23 19:47:29,Dracula,gef_dun01
-2026-12-23 19:43:52,Lord of the Dead,niflheim
 2026-12-23 19:43:52,Phreeoni,moc_fild17
+2026-12-23 19:43:52,Lord of the Dead,niflheim
 2026-12-23 19:42:21,Drake,treasure02
 2026-12-23 19:40:09,Corrupted Spider Queen,gl_cas01_
 2026-12-23 19:21:15,Amon Ra,moc_pryd06
@@ -1438,5 +1449,3 @@ timestamp,mvp,map
 2026-12-21 17:50:59,Pharaoh,in_sphinx5
 2026-12-21 17:40:25,Moonlight Flower,pay_dun04
 2026-12-21 17:39:59,Osiris,moc_pryd04
-2026-12-21 17:24:12,Falling Bishop,abbey02
-2026-12-21 17:17:29,Dracula,gef_dun01
