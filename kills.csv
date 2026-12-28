@@ -1,4 +1,22 @@
 timestamp,mvp,map
+2026-12-28 17:00:03,Amon Ra,moc_pryd06
+2026-12-28 16:59:35,Amon Ra (Nightmare),moc_prydn2
+2026-12-28 16:58:44,Kiel D-01,kh_dun02
+2026-12-28 16:57:50,White Lady,lou_dun03
+2026-12-28 16:57:20,Moonlight Flower,pay_dun04
+2026-12-28 16:57:03,Turtle General,tur_dun04
+2026-12-28 16:56:47,Dracula,gef_dun01
+2026-12-28 16:55:24,Dark Lord,aldeg_cas02
+2026-12-28 16:54:55,Dark Lord,aldeg_cas02
+2026-12-28 16:53:36,Dark Lord,aldeg_cas05
+2026-12-28 16:53:28,Dark Lord,aldeg_cas05
+2026-12-28 16:52:01,Stormy Knight,prtg_cas05
+2026-12-28 16:52:01,Hatii,prtg_cas05
+2026-12-28 16:51:44,Hatii,prtg_cas05
+2026-12-28 16:51:23,Stormy Knight,prtg_cas05
+2026-12-28 16:50:24,Hatii,prtg_cas03
+2026-12-28 16:50:23,Stormy Knight,prtg_cas03
+2026-12-28 16:50:02,Hatii,prtg_cas03
 2026-12-28 16:38:23,R001-Bestia,sp_rudus4
 2026-12-28 16:23:59,Stalker Gertie,lhz_dun04
 2026-12-28 16:23:31,High Priest Margaretha,lhz_dun03
@@ -369,8 +387,8 @@ timestamp,mvp,map
 2026-12-26 22:58:41,Phreeoni,gefg_cas01
 2026-12-26 22:58:16,Moonlight Flower,gefg_cas01
 2026-12-26 22:56:14,Eddga,payg_cas05
-2026-12-26 22:55:56,Moonlight Flower,payg_cas05
 2026-12-26 22:55:56,Eddga,payg_cas05
+2026-12-26 22:55:56,Moonlight Flower,payg_cas05
 2026-12-26 22:55:54,Moonlight Flower,payg_cas05
 2026-12-26 22:54:14,Moonlight Flower,payg_cas04
 2026-12-26 22:54:12,Eddga,payg_cas04
@@ -726,8 +744,8 @@ timestamp,mvp,map
 2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
-2026-12-25 03:48:27,Hatii,prtg_cas03
 2026-12-25 03:48:27,Stormy Knight,prtg_cas03
+2026-12-25 03:48:27,Hatii,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
 2026-12-25 03:46:22,Stormy Knight,prtg_cas02
@@ -1014,8 +1032,8 @@ timestamp,mvp,map
 2026-12-23 19:49:21,Moonlight Flower,pay_dun04
 2026-12-23 19:49:07,Osiris,moc_pryd04
 2026-12-23 19:47:29,Dracula,gef_dun01
-2026-12-23 19:43:52,Lord of the Dead,niflheim
 2026-12-23 19:43:52,Phreeoni,moc_fild17
+2026-12-23 19:43:52,Lord of the Dead,niflheim
 2026-12-23 19:42:21,Drake,treasure02
 2026-12-23 19:40:09,Corrupted Spider Queen,gl_cas01_
 2026-12-23 19:21:15,Amon Ra,moc_pryd06
@@ -1419,6 +1437,3 @@ timestamp,mvp,map
 2026-12-21 16:11:20,Dracula,gef_dun01
 2026-12-21 16:02:52,Phreeoni,moc_fild17
 2026-12-21 16:02:10,Drake,treasure02
-2026-12-21 15:50:20,Unknown,clock_01
-2026-12-21 15:46:43,The One,amicitia2
-2026-12-21 15:45:53,Unknown,jor_root3
