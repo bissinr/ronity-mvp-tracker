@@ -1,4 +1,8 @@
 timestamp,mvp,map
+2026-12-30 01:40:28,Professor Celia,lhz_dun04
+2026-12-30 01:39:29,High Priest Margaretha,lhz_dun03
+2026-12-30 01:35:41,Phreeoni,moc_fild17
+2026-12-30 01:33:31,Drake,treasure02
 2026-12-30 00:58:17,Amon Ra,moc_pryd06
 2026-12-30 00:57:51,Amon Ra (Nightmare),moc_prydn2
 2026-12-30 00:39:53,Kiel D-01,kh_dun02
@@ -274,8 +278,8 @@ timestamp,mvp,map
 2026-12-28 18:59:05,Moonlight Flower,payg_cas02
 2026-12-28 18:57:53,Eddga,payg_cas02
 2026-12-28 18:57:45,Moonlight Flower,payg_cas02
-2026-12-28 18:57:15,Moonlight Flower,payg_cas01
 2026-12-28 18:57:15,Eddga,payg_cas01
+2026-12-28 18:57:15,Moonlight Flower,payg_cas01
 2026-12-28 18:56:48,Eddga,payg_cas01
 2026-12-28 18:56:23,Moonlight Flower,payg_cas01
 2026-12-28 18:54:49,Awakened Ktullanux,ice_d03_i
@@ -707,8 +711,8 @@ timestamp,mvp,map
 2026-12-26 22:53:42,Moonlight Flower,payg_cas04
 2026-12-26 22:52:55,Maya,anthell02
 2026-12-26 22:52:40,Eddga,payg_cas04
-2026-12-26 22:50:58,Eddga,payg_cas03
 2026-12-26 22:50:58,Moonlight Flower,payg_cas03
+2026-12-26 22:50:58,Eddga,payg_cas03
 2026-12-26 22:45:35,Moonlight Flower,payg_cas01
 2026-12-26 22:45:30,Eddga,payg_cas01
 2026-12-26 22:45:26,Dracula,gef_dun01
@@ -1052,16 +1056,16 @@ timestamp,mvp,map
 2026-12-25 03:58:34,Egnigem Cenia,lhz_dun02
 2026-12-25 03:51:55,Unknown,jor_root3
 2026-12-25 03:51:04,Unknown,moc_akhet
-2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:46,Stormy Knight,prtg_cas04
+2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
-2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:27,Hatii,prtg_cas03
+2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
-2026-12-25 03:46:22,Hatii,prtg_cas02
 2026-12-25 03:46:22,Stormy Knight,prtg_cas02
+2026-12-25 03:46:22,Hatii,prtg_cas02
 2026-12-25 03:46:00,Stormy Knight,prtg_cas02
 2026-12-25 03:45:30,Hatii,prtg_cas02
 2026-12-25 03:44:38,Moonlight Flower,pay_dun04
@@ -1471,17 +1475,3 @@ timestamp,mvp,map
 2026-12-23 02:17:47,Time Holder,c_tower3_
 2026-12-23 01:57:05,Hatii,xmas_fild01
 2026-12-23 01:21:47,Orc Lord,gef_fild10
-2026-12-23 00:57:02,Phreeoni,moc_fild17
-2026-12-23 00:49:38,Drake,treasure02
-2026-12-23 00:46:25,Death Witch,nif_dun02
-2026-12-23 00:42:41,Angry Student Pyuriel,gld2_prt
-2026-12-23 00:41:45,General Daehyun,gld2_pay
-2026-12-23 00:40:25,Osiris,moc_pryd04
-2026-12-23 00:39:42,Dark Lord,gld_dun04_2
-2026-12-23 00:39:27,Doppelganger,gld_dun04
-2026-12-23 00:38:44,Atroce,gld_dun03_2
-2026-12-23 00:36:34,Baphomet,gld_dun03
-2026-12-23 00:35:25,Maya,gld_dun02_2
-2026-12-23 00:34:36,Eddga,gld_dun01_2
-2026-12-23 00:33:28,Moonlight Flower,gld_dun01
-2026-12-23 00:32:32,Golden Thief Bug,prt_sewb4
