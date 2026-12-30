@@ -1,4 +1,12 @@
 timestamp,mvp,map
+2026-12-30 22:14:04,Unknown,abyss_04
+2026-12-30 22:12:05,Professor Celia,lhz_dun04
+2026-12-30 22:11:21,Detardeurus,abyss_03
+2026-12-30 22:10:12,Assassin Cross Eremes,lhz_dun03
+2026-12-30 22:09:57,Boss Meow,ba_lost
+2026-12-30 22:07:43,Corrupted Spider Queen,gl_cas01_
+2026-12-30 22:05:34,Corrupted Dark Lord,gl_cas01_
+2026-12-30 22:02:12,Deep Sea Witch,iz_d04_i
 2026-12-30 21:52:49,Unknown,moc_akhet
 2026-12-30 21:52:33,Kiel D-01,kh_dun02
 2026-12-30 21:42:17,Phreeoni,moc_fild17
@@ -401,8 +409,8 @@ timestamp,mvp,map
 2026-12-28 18:59:05,Moonlight Flower,payg_cas02
 2026-12-28 18:57:53,Eddga,payg_cas02
 2026-12-28 18:57:45,Moonlight Flower,payg_cas02
-2026-12-28 18:57:15,Moonlight Flower,payg_cas01
 2026-12-28 18:57:15,Eddga,payg_cas01
+2026-12-28 18:57:15,Moonlight Flower,payg_cas01
 2026-12-28 18:56:48,Eddga,payg_cas01
 2026-12-28 18:56:23,Moonlight Flower,payg_cas01
 2026-12-28 18:54:49,Awakened Ktullanux,ice_d03_i
@@ -491,8 +499,8 @@ timestamp,mvp,map
 2026-12-28 14:52:16,Eddga,payg_cas02
 2026-12-28 14:51:34,Eddga,payg_cas02
 2026-12-28 14:51:17,Moonlight Flower,payg_cas02
-2026-12-28 14:50:38,Moonlight Flower,payg_cas01
 2026-12-28 14:50:38,Eddga,payg_cas01
+2026-12-28 14:50:38,Moonlight Flower,payg_cas01
 2026-12-28 14:50:30,Moonlight Flower,payg_cas01
 2026-12-28 14:49:54,Eddga,payg_cas01
 2026-12-28 14:17:29,Pharaoh,in_sphinx5
@@ -1329,8 +1337,8 @@ timestamp,mvp,map
 2026-12-24 14:54:33,Eddga,payg_cas02
 2026-12-24 14:54:33,Moonlight Flower,payg_cas02
 2026-12-24 14:54:08,Moonlight Flower,payg_cas02
-2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:41,Moonlight Flower,payg_cas01
+2026-12-24 14:52:41,Eddga,payg_cas01
 2026-12-24 14:52:34,Eddga,payg_cas01
 2026-12-24 14:51:41,Moonlight Flower,payg_cas01
 2026-12-24 14:44:37,Kiel D-01,kh_dun02
@@ -1458,8 +1466,3 @@ timestamp,mvp,map
 2026-12-23 21:54:48,Drake,treasure02
 2026-12-23 21:52:40,R48-85-Bestia,sp_rudus2
 2026-12-23 21:32:25,Falling Bishop,abbey02
-2026-12-23 21:10:51,Pharaoh,in_sphinx5
-2026-12-23 21:08:09,Kiel D-01,kh_dun02
-2026-12-23 21:06:28,Moonlight Flower,pay_dun04
-2026-12-23 21:06:07,Osiris,moc_pryd04
-2026-12-23 21:04:21,Dracula,gef_dun01
