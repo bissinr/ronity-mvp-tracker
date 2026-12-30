@@ -1,4 +1,6 @@
 timestamp,mvp,map
+2026-12-30 16:29:34,Kiel D-01,kh_dun02
+2026-12-30 16:24:34,Golden Thief Bug,prt_sewb4
 2026-12-30 16:15:11,Gopinich,mosk_dun03
 2026-12-30 16:13:23,Time Holder,c_tower3_
 2026-12-30 16:03:31,Amon Ra,moc_pryd06
@@ -349,8 +351,8 @@ timestamp,mvp,map
 2026-12-28 18:59:05,Moonlight Flower,payg_cas02
 2026-12-28 18:57:53,Eddga,payg_cas02
 2026-12-28 18:57:45,Moonlight Flower,payg_cas02
-2026-12-28 18:57:15,Moonlight Flower,payg_cas01
 2026-12-28 18:57:15,Eddga,payg_cas01
+2026-12-28 18:57:15,Moonlight Flower,payg_cas01
 2026-12-28 18:56:48,Eddga,payg_cas01
 2026-12-28 18:56:23,Moonlight Flower,payg_cas01
 2026-12-28 18:54:49,Awakened Ktullanux,ice_d03_i
@@ -1467,7 +1469,3 @@ timestamp,mvp,map
 2026-12-23 15:49:24,Unknown,prt_mz03_i
 2026-12-23 15:45:36,Angry Moonlight Flower,pay_d03_i
 2026-12-23 15:33:32,Jewel Ungoliant,ein_dun03
-2026-12-23 15:25:19,Golden Thief Bug,prt_sewb4
-2026-12-23 15:20:56,Pharaoh,in_sphinx5
-2026-12-23 15:20:11,Unknown,moc_akhet
-2026-12-23 15:16:46,Time Holder,c_tower3_
