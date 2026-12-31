@@ -1,4 +1,5 @@
 timestamp,mvp,map
+2027-01-01 00:08:13,Ancient Tao Gunka,com_d02_i
 2026-12-31 23:56:48,Gopinich,mosk_dun03
 2026-12-31 23:56:26,Moonlight Flower,pay_dun04
 2026-12-31 23:56:06,Turtle General,tur_dun04
@@ -89,8 +90,8 @@ timestamp,mvp,map
 2026-12-31 16:24:11,Deep Sea Witch,iz_d04_i
 2026-12-31 16:22:57,Corrupted Spider Queen,gl_cas01_
 2026-12-31 16:22:06,Corrupted Dark Lord,gl_cas01_
-2026-12-31 16:21:38,Eddga,payg_cas05
 2026-12-31 16:21:38,Moonlight Flower,payg_cas05
+2026-12-31 16:21:38,Eddga,payg_cas05
 2026-12-31 16:21:20,Beelzebub,abbey03
 2026-12-31 16:21:08,Moonlight Flower,payg_cas05
 2026-12-31 16:21:06,Eddga,payg_cas05
@@ -99,8 +100,8 @@ timestamp,mvp,map
 2026-12-31 16:20:02,Eddga,payg_cas04
 2026-12-31 16:19:51,Moonlight Flower,payg_cas04
 2026-12-31 16:19:49,Unknown,jor_root3
-2026-12-31 16:15:02,Eddga,payg_cas01
 2026-12-31 16:15:02,Moonlight Flower,payg_cas01
+2026-12-31 16:15:02,Eddga,payg_cas01
 2026-12-31 16:14:39,Eddga,payg_cas01
 2026-12-31 16:14:22,Moonlight Flower,payg_cas01
 2026-12-31 16:13:54,Awakened Ktullanux,ice_d03_i
@@ -1090,8 +1091,8 @@ timestamp,mvp,map
 2026-12-26 22:53:42,Moonlight Flower,payg_cas04
 2026-12-26 22:52:55,Maya,anthell02
 2026-12-26 22:52:40,Eddga,payg_cas04
-2026-12-26 22:50:58,Moonlight Flower,payg_cas03
 2026-12-26 22:50:58,Eddga,payg_cas03
+2026-12-26 22:50:58,Moonlight Flower,payg_cas03
 2026-12-26 22:45:35,Moonlight Flower,payg_cas01
 2026-12-26 22:45:30,Eddga,payg_cas01
 2026-12-26 22:45:26,Dracula,gef_dun01
@@ -1443,8 +1444,8 @@ timestamp,mvp,map
 2026-12-25 03:48:27,Hatii,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
-2026-12-25 03:46:22,Stormy Knight,prtg_cas02
 2026-12-25 03:46:22,Hatii,prtg_cas02
+2026-12-25 03:46:22,Stormy Knight,prtg_cas02
 2026-12-25 03:46:00,Stormy Knight,prtg_cas02
 2026-12-25 03:45:30,Hatii,prtg_cas02
 2026-12-25 03:44:38,Moonlight Flower,pay_dun04
@@ -1507,6 +1508,3 @@ timestamp,mvp,map
 2026-12-24 23:17:41,Deep Sea Kraken,iz_d04_i
 2026-12-24 23:16:38,Gioia,gld2_ald
 2026-12-24 23:16:27,Moonlight Flower,pay_dun04
-2026-12-24 23:15:03,Turtle General,tur_dun04
-2026-12-24 23:06:59,Osiris,moc_pryd04
-2026-12-24 23:03:42,Pharaoh,in_sphinx5
