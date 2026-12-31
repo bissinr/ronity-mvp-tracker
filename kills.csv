@@ -1,4 +1,6 @@
 timestamp,mvp,map
+2026-12-31 20:41:26,Angry Moonlight Flower,pay_d03_i
+2026-12-31 20:41:19,Unknown,prt_mz03_i
 2026-12-31 20:26:21,Kiel D-01,kh_dun02
 2026-12-31 20:20:31,Unknown,moc_akhet
 2026-12-31 20:17:22,Amon Ra (Nightmare),moc_prydn2
@@ -57,8 +59,8 @@ timestamp,mvp,map
 2026-12-31 16:20:02,Eddga,payg_cas04
 2026-12-31 16:19:51,Moonlight Flower,payg_cas04
 2026-12-31 16:19:49,Unknown,jor_root3
-2026-12-31 16:15:02,Eddga,payg_cas01
 2026-12-31 16:15:02,Moonlight Flower,payg_cas01
+2026-12-31 16:15:02,Eddga,payg_cas01
 2026-12-31 16:14:39,Eddga,payg_cas01
 2026-12-31 16:14:22,Moonlight Flower,payg_cas01
 2026-12-31 16:13:54,Awakened Ktullanux,ice_d03_i
@@ -615,8 +617,8 @@ timestamp,mvp,map
 2026-12-28 18:59:05,Moonlight Flower,payg_cas02
 2026-12-28 18:57:53,Eddga,payg_cas02
 2026-12-28 18:57:45,Moonlight Flower,payg_cas02
-2026-12-28 18:57:15,Eddga,payg_cas01
 2026-12-28 18:57:15,Moonlight Flower,payg_cas01
+2026-12-28 18:57:15,Eddga,payg_cas01
 2026-12-28 18:56:48,Eddga,payg_cas01
 2026-12-28 18:56:23,Moonlight Flower,payg_cas01
 2026-12-28 18:54:49,Awakened Ktullanux,ice_d03_i
@@ -1040,8 +1042,8 @@ timestamp,mvp,map
 2026-12-26 22:58:41,Phreeoni,gefg_cas01
 2026-12-26 22:58:16,Moonlight Flower,gefg_cas01
 2026-12-26 22:56:14,Eddga,payg_cas05
-2026-12-26 22:55:56,Moonlight Flower,payg_cas05
 2026-12-26 22:55:56,Eddga,payg_cas05
+2026-12-26 22:55:56,Moonlight Flower,payg_cas05
 2026-12-26 22:55:54,Moonlight Flower,payg_cas05
 2026-12-26 22:54:14,Moonlight Flower,payg_cas04
 2026-12-26 22:54:12,Eddga,payg_cas04
@@ -1123,8 +1125,8 @@ timestamp,mvp,map
 2026-12-26 15:31:45,Stormy Knight,xmas_dun02
 2026-12-26 15:04:16,Time Holder,c_tower3_
 2026-12-26 15:01:26,Dark Lord,arug_cas02
-2026-12-26 14:58:28,Hatii,prtg_cas05
 2026-12-26 14:58:28,Stormy Knight,prtg_cas05
+2026-12-26 14:58:28,Hatii,prtg_cas05
 2026-12-26 14:58:07,Stormy Knight,prtg_cas05
 2026-12-26 14:57:45,Hatii,prtg_cas05
 2026-12-26 14:56:11,White Lady,lou_dun03
@@ -1393,8 +1395,8 @@ timestamp,mvp,map
 2026-12-25 03:58:34,Egnigem Cenia,lhz_dun02
 2026-12-25 03:51:55,Unknown,jor_root3
 2026-12-25 03:51:04,Unknown,moc_akhet
-2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:46,Stormy Knight,prtg_cas04
+2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
 2026-12-25 03:48:27,Hatii,prtg_cas03
@@ -1489,5 +1491,3 @@ timestamp,mvp,map
 2026-12-24 19:59:07,Ifrit,thor_v03
 2026-12-24 19:52:14,Kiel D-01,kh_dun02
 2026-12-24 19:47:53,Beelzebub,abbey03
-2026-12-24 19:40:07,Falling Bishop,abbey02
-2026-12-24 19:39:29,Unknown,clock_01
