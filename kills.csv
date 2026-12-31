@@ -1,4 +1,11 @@
 timestamp,mvp,map
+2026-12-31 16:38:41,Orc Lord,gef_fild10
+2026-12-31 16:36:04,Doppelganger,gld_dun04
+2026-12-31 16:34:51,Moonlight Flower,gld_dun01
+2026-12-31 16:34:38,Unknown,prt_mz03_i
+2026-12-31 16:34:08,Ancient Tao Gunka,com_d02_i
+2026-12-31 16:31:06,Silent Maya,ant_d02_i
+2026-12-31 16:30:41,Death Witch,nif_dun02
 2026-12-31 16:29:55,Ominous Turtle General,tur_d04_i
 2026-12-31 16:26:03,Creator Flamel,lhz_dun04
 2026-12-31 16:25:23,High Wizard Kathryne,lhz_dun03
@@ -1356,8 +1363,8 @@ timestamp,mvp,map
 2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
-2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:27,Hatii,prtg_cas03
+2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
 2026-12-25 03:46:22,Stormy Knight,prtg_cas02
@@ -1482,4 +1489,3 @@ timestamp,mvp,map
 2026-12-24 16:48:20,Moonlight Flower,pay_dun04
 2026-12-24 16:39:23,Rigid Muspellskoll,mag_dun03
 2026-12-24 16:37:47,Angry Moonlight Flower,pay_d03_i
-2026-12-24 15:31:41,The One,amicitia2
