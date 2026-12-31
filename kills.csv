@@ -1,4 +1,13 @@
 timestamp,mvp,map
+2026-12-31 16:15:02,Moonlight Flower,payg_cas01
+2026-12-31 16:15:02,Eddga,payg_cas01
+2026-12-31 16:14:39,Eddga,payg_cas01
+2026-12-31 16:14:22,Moonlight Flower,payg_cas01
+2026-12-31 16:13:54,Awakened Ktullanux,ice_d03_i
+2026-12-31 16:12:51,Gioia,gld2_ald
+2026-12-31 16:11:32,Kiel D-01,kh_dun02
+2026-12-31 16:10:54,Amon Ra,moc_pryd06
+2026-12-31 16:10:32,Amon Ra (Nightmare),moc_prydn2
 2026-12-31 15:28:38,Unknown,jor_root3
 2026-12-31 15:13:37,Gioia,gld2_ald
 2026-12-31 15:12:50,Amon Ra,moc_pryd06
@@ -548,8 +557,8 @@ timestamp,mvp,map
 2026-12-28 18:59:05,Moonlight Flower,payg_cas02
 2026-12-28 18:57:53,Eddga,payg_cas02
 2026-12-28 18:57:45,Moonlight Flower,payg_cas02
-2026-12-28 18:57:15,Eddga,payg_cas01
 2026-12-28 18:57:15,Moonlight Flower,payg_cas01
+2026-12-28 18:57:15,Eddga,payg_cas01
 2026-12-28 18:56:48,Eddga,payg_cas01
 2026-12-28 18:56:23,Moonlight Flower,payg_cas01
 2026-12-28 18:54:49,Awakened Ktullanux,ice_d03_i
@@ -596,8 +605,8 @@ timestamp,mvp,map
 2026-12-28 16:54:55,Dark Lord,aldeg_cas02
 2026-12-28 16:53:36,Dark Lord,aldeg_cas05
 2026-12-28 16:53:28,Dark Lord,aldeg_cas05
-2026-12-28 16:52:01,Hatii,prtg_cas05
 2026-12-28 16:52:01,Stormy Knight,prtg_cas05
+2026-12-28 16:52:01,Hatii,prtg_cas05
 2026-12-28 16:51:44,Hatii,prtg_cas05
 2026-12-28 16:51:23,Stormy Knight,prtg_cas05
 2026-12-28 16:50:24,Hatii,prtg_cas03
@@ -981,8 +990,8 @@ timestamp,mvp,map
 2026-12-26 22:53:42,Moonlight Flower,payg_cas04
 2026-12-26 22:52:55,Maya,anthell02
 2026-12-26 22:52:40,Eddga,payg_cas04
-2026-12-26 22:50:58,Eddga,payg_cas03
 2026-12-26 22:50:58,Moonlight Flower,payg_cas03
+2026-12-26 22:50:58,Eddga,payg_cas03
 2026-12-26 22:45:35,Moonlight Flower,payg_cas01
 2026-12-26 22:45:30,Eddga,payg_cas01
 2026-12-26 22:45:26,Dracula,gef_dun01
@@ -1326,16 +1335,16 @@ timestamp,mvp,map
 2026-12-25 03:58:34,Egnigem Cenia,lhz_dun02
 2026-12-25 03:51:55,Unknown,jor_root3
 2026-12-25 03:51:04,Unknown,moc_akhet
-2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:46,Stormy Knight,prtg_cas04
+2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
 2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:27,Hatii,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
-2026-12-25 03:46:22,Hatii,prtg_cas02
 2026-12-25 03:46:22,Stormy Knight,prtg_cas02
+2026-12-25 03:46:22,Hatii,prtg_cas02
 2026-12-25 03:46:00,Stormy Knight,prtg_cas02
 2026-12-25 03:45:30,Hatii,prtg_cas02
 2026-12-25 03:44:38,Moonlight Flower,pay_dun04
@@ -1460,4 +1469,3 @@ timestamp,mvp,map
 2026-12-24 15:24:29,Ancient Tao Gunka,com_d02_i
 2026-12-24 15:17:19,Unknown,prt_mz03_i
 2026-12-24 15:15:44,Deep Sea Kraken,iz_d04_i
-2026-12-24 15:02:43,Gioia,gld2_ald
