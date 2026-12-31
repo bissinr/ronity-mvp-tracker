@@ -685,8 +685,8 @@ timestamp,mvp,map
 2026-12-28 14:52:16,Eddga,payg_cas02
 2026-12-28 14:51:34,Eddga,payg_cas02
 2026-12-28 14:51:17,Moonlight Flower,payg_cas02
-2026-12-28 14:50:38,Eddga,payg_cas01
 2026-12-28 14:50:38,Moonlight Flower,payg_cas01
+2026-12-28 14:50:38,Eddga,payg_cas01
 2026-12-28 14:50:30,Moonlight Flower,payg_cas01
 2026-12-28 14:49:54,Eddga,payg_cas01
 2026-12-28 14:17:29,Pharaoh,in_sphinx5
@@ -1488,9 +1488,3 @@ timestamp,mvp,map
 2026-12-24 18:02:54,Deep Sea Kraken,iz_d04_i
 2026-12-24 17:53:05,Ancient Wootan Defender,com_d02_i
 2026-12-24 17:46:16,Silent Maya,ant_d02_i
-2026-12-24 17:38:05,Deep Sea Witch,iz_d05_i
-2026-12-24 17:36:50,Unknown,clock_01
-2026-12-24 17:34:53,Corrupted Spider Queen,gl_cas01_
-2026-12-24 17:32:48,Corrupted Dark Lord,gl_cas01_
-2026-12-24 17:32:44,Death Witch,nif_dun02
-2026-12-24 17:31:14,Ominous Turtle General,tur_d04_i
