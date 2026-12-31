@@ -1,4 +1,5 @@
 timestamp,mvp,map
+2026-12-31 19:50:38,Unknown,jor_tmple2
 2026-12-31 19:39:52,Valkyrie Randgris,odin_tem03
 2026-12-31 19:37:03,Unknown,clock_01
 2026-12-31 19:34:08,Corrupted Spider Queen,gl_cas01_
@@ -655,8 +656,8 @@ timestamp,mvp,map
 2026-12-28 16:54:55,Dark Lord,aldeg_cas02
 2026-12-28 16:53:36,Dark Lord,aldeg_cas05
 2026-12-28 16:53:28,Dark Lord,aldeg_cas05
-2026-12-28 16:52:01,Hatii,prtg_cas05
 2026-12-28 16:52:01,Stormy Knight,prtg_cas05
+2026-12-28 16:52:01,Hatii,prtg_cas05
 2026-12-28 16:51:44,Hatii,prtg_cas05
 2026-12-28 16:51:23,Stormy Knight,prtg_cas05
 2026-12-28 16:50:24,Hatii,prtg_cas03
@@ -1032,8 +1033,8 @@ timestamp,mvp,map
 2026-12-26 22:58:41,Phreeoni,gefg_cas01
 2026-12-26 22:58:16,Moonlight Flower,gefg_cas01
 2026-12-26 22:56:14,Eddga,payg_cas05
-2026-12-26 22:55:56,Eddga,payg_cas05
 2026-12-26 22:55:56,Moonlight Flower,payg_cas05
+2026-12-26 22:55:56,Eddga,payg_cas05
 2026-12-26 22:55:54,Moonlight Flower,payg_cas05
 2026-12-26 22:54:14,Moonlight Flower,payg_cas04
 2026-12-26 22:54:12,Eddga,payg_cas04
@@ -1393,8 +1394,8 @@ timestamp,mvp,map
 2026-12-25 03:48:27,Hatii,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
-2026-12-25 03:46:22,Hatii,prtg_cas02
 2026-12-25 03:46:22,Stormy Knight,prtg_cas02
+2026-12-25 03:46:22,Hatii,prtg_cas02
 2026-12-25 03:46:00,Stormy Knight,prtg_cas02
 2026-12-25 03:45:30,Hatii,prtg_cas02
 2026-12-25 03:44:38,Moonlight Flower,pay_dun04
@@ -1492,5 +1493,3 @@ timestamp,mvp,map
 2026-12-24 19:02:15,Moonlight Flower,gefg_cas01
 2026-12-24 19:01:44,Phreeoni,gefg_cas01
 2026-12-24 19:00:59,Dark Lord,aldeg_cas01
-2026-12-24 18:59:59,Dark Lord,aldeg_cas01
-2026-12-24 18:59:12,Moonlight Flower,pay_dun04
