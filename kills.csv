@@ -1,4 +1,6 @@
 timestamp,mvp,map
+2026-12-31 18:56:06,Rigid Muspellskoll,mag_dun03
+2026-12-31 18:46:43,Gopinich,mosk_dun03
 2026-12-31 18:24:51,Unknown,abyss_04
 2026-12-31 18:23:13,Detardeurus,abyss_03
 2026-12-31 18:22:38,White Lady,lou_dun03
@@ -1028,8 +1030,8 @@ timestamp,mvp,map
 2026-12-26 22:53:42,Moonlight Flower,payg_cas04
 2026-12-26 22:52:55,Maya,anthell02
 2026-12-26 22:52:40,Eddga,payg_cas04
-2026-12-26 22:50:58,Moonlight Flower,payg_cas03
 2026-12-26 22:50:58,Eddga,payg_cas03
+2026-12-26 22:50:58,Moonlight Flower,payg_cas03
 2026-12-26 22:45:35,Moonlight Flower,payg_cas01
 2026-12-26 22:45:30,Eddga,payg_cas01
 2026-12-26 22:45:26,Dracula,gef_dun01
@@ -1103,8 +1105,8 @@ timestamp,mvp,map
 2026-12-26 15:31:45,Stormy Knight,xmas_dun02
 2026-12-26 15:04:16,Time Holder,c_tower3_
 2026-12-26 15:01:26,Dark Lord,arug_cas02
-2026-12-26 14:58:28,Hatii,prtg_cas05
 2026-12-26 14:58:28,Stormy Knight,prtg_cas05
+2026-12-26 14:58:28,Hatii,prtg_cas05
 2026-12-26 14:58:07,Stormy Knight,prtg_cas05
 2026-12-26 14:57:45,Hatii,prtg_cas05
 2026-12-26 14:56:11,White Lady,lou_dun03
@@ -1377,8 +1379,8 @@ timestamp,mvp,map
 2026-12-25 03:49:46,Hatii,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
-2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:27,Hatii,prtg_cas03
+2026-12-25 03:48:27,Stormy Knight,prtg_cas03
 2026-12-25 03:48:08,Stormy Knight,prtg_cas03
 2026-12-25 03:48:01,Hatii,prtg_cas03
 2026-12-25 03:46:22,Hatii,prtg_cas02
@@ -1486,5 +1488,3 @@ timestamp,mvp,map
 2026-12-24 18:15:55,Creator Flamel,lhz_dun04
 2026-12-24 18:13:36,Lord Knight Seyren,lhz_dun03
 2026-12-24 18:02:54,Deep Sea Kraken,iz_d04_i
-2026-12-24 17:53:05,Ancient Wootan Defender,com_d02_i
-2026-12-24 17:46:16,Silent Maya,ant_d02_i
