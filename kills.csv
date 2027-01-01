@@ -1,4 +1,6 @@
 timestamp,mvp,map
+2027-01-01 04:30:21,Corrupted Dark Lord,gl_cas01_
+2027-01-01 04:13:59,Gopinich,mosk_dun03
 2027-01-01 02:39:28,Deep Sea Kraken,iz_d05_i
 2027-01-01 02:37:39,Deep Sea Witch,iz_d04_i
 2027-01-01 02:35:25,Gloom Under Night,ra_san05
@@ -126,8 +128,8 @@ timestamp,mvp,map
 2026-12-31 16:24:11,Deep Sea Witch,iz_d04_i
 2026-12-31 16:22:57,Corrupted Spider Queen,gl_cas01_
 2026-12-31 16:22:06,Corrupted Dark Lord,gl_cas01_
-2026-12-31 16:21:38,Moonlight Flower,payg_cas05
 2026-12-31 16:21:38,Eddga,payg_cas05
+2026-12-31 16:21:38,Moonlight Flower,payg_cas05
 2026-12-31 16:21:20,Beelzebub,abbey03
 2026-12-31 16:21:08,Moonlight Flower,payg_cas05
 2026-12-31 16:21:06,Eddga,payg_cas05
@@ -742,8 +744,8 @@ timestamp,mvp,map
 2026-12-28 16:54:55,Dark Lord,aldeg_cas02
 2026-12-28 16:53:36,Dark Lord,aldeg_cas05
 2026-12-28 16:53:28,Dark Lord,aldeg_cas05
-2026-12-28 16:52:01,Hatii,prtg_cas05
 2026-12-28 16:52:01,Stormy Knight,prtg_cas05
+2026-12-28 16:52:01,Hatii,prtg_cas05
 2026-12-28 16:51:44,Hatii,prtg_cas05
 2026-12-28 16:51:23,Stormy Knight,prtg_cas05
 2026-12-28 16:50:24,Hatii,prtg_cas03
@@ -1119,8 +1121,8 @@ timestamp,mvp,map
 2026-12-26 22:58:41,Phreeoni,gefg_cas01
 2026-12-26 22:58:16,Moonlight Flower,gefg_cas01
 2026-12-26 22:56:14,Eddga,payg_cas05
-2026-12-26 22:55:56,Eddga,payg_cas05
 2026-12-26 22:55:56,Moonlight Flower,payg_cas05
+2026-12-26 22:55:56,Eddga,payg_cas05
 2026-12-26 22:55:54,Moonlight Flower,payg_cas05
 2026-12-26 22:54:14,Moonlight Flower,payg_cas04
 2026-12-26 22:54:12,Eddga,payg_cas04
@@ -1472,8 +1474,8 @@ timestamp,mvp,map
 2026-12-25 03:58:34,Egnigem Cenia,lhz_dun02
 2026-12-25 03:51:55,Unknown,jor_root3
 2026-12-25 03:51:04,Unknown,moc_akhet
-2026-12-25 03:49:46,Stormy Knight,prtg_cas04
 2026-12-25 03:49:46,Hatii,prtg_cas04
+2026-12-25 03:49:46,Stormy Knight,prtg_cas04
 2026-12-25 03:49:27,Stormy Knight,prtg_cas04
 2026-12-25 03:48:59,Hatii,prtg_cas04
 2026-12-25 03:48:27,Hatii,prtg_cas03
@@ -1486,12 +1488,3 @@ timestamp,mvp,map
 2026-12-25 03:45:30,Hatii,prtg_cas02
 2026-12-25 03:44:38,Moonlight Flower,pay_dun04
 2026-12-25 03:43:45,Dracula,gef_dun01
-2026-12-25 03:30:28,The One,amicitia2
-2026-12-25 03:25:49,Deep Sea Witch,iz_d05_i
-2026-12-25 03:25:33,Unknown,prt_mz03_i
-2026-12-25 03:22:40,Deep Sea Kraken,iz_d04_i
-2026-12-25 03:18:58,Evil Snake Lord,gon_dun03
-2026-12-25 03:15:51,Time Holder,c_tower3_
-2026-12-25 03:12:15,Kiel D-01,kh_dun02
-2026-12-25 03:09:39,Dracula of Rage,gef_d01_i
-2026-12-25 03:08:08,White Lady,lou_dun03
