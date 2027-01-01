@@ -1,4 +1,11 @@
 timestamp,mvp,map
+2027-01-01 13:54:07,Death Witch,nif_dun02
+2027-01-01 13:50:49,Tao Gunka,beach_dun
+2027-01-01 13:49:34,Ancient Wootan Defender,com_d02_i
+2027-01-01 13:47:58,Silent Maya,ant_d02_i
+2027-01-01 13:43:37,Ominous Turtle General,tur_d04_i
+2027-01-01 13:39:57,Golden Thief Bug,prt_sewb4
+2027-01-01 13:38:59,Falling Bishop,abbey02
 2027-01-01 13:30:16,Phreeoni,moc_fild17
 2027-01-01 13:23:56,Moonlight Flower,pay_dun04
 2027-01-01 13:14:58,Detardeurus,abyss_03
@@ -212,8 +219,8 @@ timestamp,mvp,map
 2026-12-31 16:24:11,Deep Sea Witch,iz_d04_i
 2026-12-31 16:22:57,Corrupted Spider Queen,gl_cas01_
 2026-12-31 16:22:06,Corrupted Dark Lord,gl_cas01_
-2026-12-31 16:21:38,Eddga,payg_cas05
 2026-12-31 16:21:38,Moonlight Flower,payg_cas05
+2026-12-31 16:21:38,Eddga,payg_cas05
 2026-12-31 16:21:20,Beelzebub,abbey03
 2026-12-31 16:21:08,Moonlight Flower,payg_cas05
 2026-12-31 16:21:06,Eddga,payg_cas05
@@ -222,8 +229,8 @@ timestamp,mvp,map
 2026-12-31 16:20:02,Eddga,payg_cas04
 2026-12-31 16:19:51,Moonlight Flower,payg_cas04
 2026-12-31 16:19:49,Unknown,jor_root3
-2026-12-31 16:15:02,Eddga,payg_cas01
 2026-12-31 16:15:02,Moonlight Flower,payg_cas01
+2026-12-31 16:15:02,Eddga,payg_cas01
 2026-12-31 16:14:39,Eddga,payg_cas01
 2026-12-31 16:14:22,Moonlight Flower,payg_cas01
 2026-12-31 16:13:54,Awakened Ktullanux,ice_d03_i
@@ -1288,8 +1295,8 @@ timestamp,mvp,map
 2026-12-26 15:31:45,Stormy Knight,xmas_dun02
 2026-12-26 15:04:16,Time Holder,c_tower3_
 2026-12-26 15:01:26,Dark Lord,arug_cas02
-2026-12-26 14:58:28,Stormy Knight,prtg_cas05
 2026-12-26 14:58:28,Hatii,prtg_cas05
+2026-12-26 14:58:28,Stormy Knight,prtg_cas05
 2026-12-26 14:58:07,Stormy Knight,prtg_cas05
 2026-12-26 14:57:45,Hatii,prtg_cas05
 2026-12-26 14:56:11,White Lady,lou_dun03
@@ -1508,11 +1515,3 @@ timestamp,mvp,map
 2026-12-25 13:43:17,Dracula,gef_dun01
 2026-12-25 13:27:55,Osiris,moc_pryd04
 2026-12-25 13:12:33,Deep Sea Kraken,iz_d04_i
-2026-12-25 12:57:53,Phreeoni,moc_fild17
-2026-12-25 12:55:21,Drake,treasure02
-2026-12-25 12:52:27,Venomous Chimera,slabw01
-2026-12-25 12:52:08,Unknown,moc_akhet
-2026-12-25 12:50:18,Pharaoh,in_sphinx5
-2026-12-25 12:34:35,Moonlight Flower,pay_dun04
-2026-12-25 12:34:19,Turtle General,tur_dun04
-2026-12-25 12:33:59,Dracula,gef_dun01
