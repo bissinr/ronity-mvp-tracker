@@ -1,4 +1,8 @@
 timestamp,mvp,map
+2027-01-01 20:43:22,Lord of the Dead,niflheim
+2027-01-01 20:34:31,Venomous Chimera,slabw01
+2027-01-01 20:33:24,Kiel D-01,kh_dun02
+2027-01-01 20:31:06,Unknown,prt_mz03_i
 2027-01-01 20:28:34,Silent Maya,ant_d02_i
 2027-01-01 20:26:15,Amon Ra,moc_pryd06
 2027-01-01 20:25:14,Amon Ra (Nightmare),moc_prydn2
@@ -295,8 +299,8 @@ timestamp,mvp,map
 2026-12-31 16:20:02,Eddga,payg_cas04
 2026-12-31 16:19:51,Moonlight Flower,payg_cas04
 2026-12-31 16:19:49,Unknown,jor_root3
-2026-12-31 16:15:02,Eddga,payg_cas01
 2026-12-31 16:15:02,Moonlight Flower,payg_cas01
+2026-12-31 16:15:02,Eddga,payg_cas01
 2026-12-31 16:14:39,Eddga,payg_cas01
 2026-12-31 16:14:22,Moonlight Flower,payg_cas01
 2026-12-31 16:13:54,Awakened Ktullanux,ice_d03_i
@@ -853,8 +857,8 @@ timestamp,mvp,map
 2026-12-28 18:59:05,Moonlight Flower,payg_cas02
 2026-12-28 18:57:53,Eddga,payg_cas02
 2026-12-28 18:57:45,Moonlight Flower,payg_cas02
-2026-12-28 18:57:15,Moonlight Flower,payg_cas01
 2026-12-28 18:57:15,Eddga,payg_cas01
+2026-12-28 18:57:15,Moonlight Flower,payg_cas01
 2026-12-28 18:56:48,Eddga,payg_cas01
 2026-12-28 18:56:23,Moonlight Flower,payg_cas01
 2026-12-28 18:54:49,Awakened Ktullanux,ice_d03_i
@@ -901,8 +905,8 @@ timestamp,mvp,map
 2026-12-28 16:54:55,Dark Lord,aldeg_cas02
 2026-12-28 16:53:36,Dark Lord,aldeg_cas05
 2026-12-28 16:53:28,Dark Lord,aldeg_cas05
-2026-12-28 16:52:01,Stormy Knight,prtg_cas05
 2026-12-28 16:52:01,Hatii,prtg_cas05
+2026-12-28 16:52:01,Stormy Knight,prtg_cas05
 2026-12-28 16:51:44,Hatii,prtg_cas05
 2026-12-28 16:51:23,Stormy Knight,prtg_cas05
 2026-12-28 16:50:24,Hatii,prtg_cas03
@@ -1522,8 +1526,3 @@ timestamp,mvp,map
 2026-12-25 20:10:14,Whitesmith Howard,lhz_dun03
 2026-12-25 20:09:36,Phreeoni,moc_fild17
 2026-12-25 20:08:38,Drake,treasure02
-2026-12-25 19:34:54,Osiris,moc_pryd04
-2026-12-25 19:33:36,Moonlight Flower,pay_dun04
-2026-12-25 19:33:16,Turtle General,tur_dun04
-2026-12-25 19:32:57,Dracula,gef_dun01
-2026-12-25 19:32:18,Pharaoh,in_sphinx5
