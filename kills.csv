@@ -1,4 +1,5 @@
 timestamp,mvp,map
+2027-01-01 22:32:59,Drake,treasure02
 2027-01-01 22:26:05,Falling Bishop,abbey02
 2027-01-01 22:22:09,Unknown,jor_back4
 2027-01-01 22:21:22,Ancient Wootan Defender,com_d02_i
@@ -53,8 +54,8 @@ timestamp,mvp,map
 2027-01-01 17:54:20,Ancient Tao Gunka,com_d02_i
 2027-01-01 17:49:27,Corrupted Spider Queen,gl_cas01_
 2027-01-01 17:49:03,Corrupted Dark Lord,gl_cas01_
-2027-01-01 17:47:41,Drake,treasure02
 2027-01-01 17:47:41,Moonlight Flower,gld_dun01
+2027-01-01 17:47:41,Drake,treasure02
 2027-01-01 17:46:15,Deep Sea Kraken,iz_d05_i
 2027-01-01 17:43:50,Deep Sea Witch,iz_d04_i
 2027-01-01 17:43:02,Gopinich,mosk_dun03
@@ -878,8 +879,8 @@ timestamp,mvp,map
 2026-12-28 18:59:05,Moonlight Flower,payg_cas02
 2026-12-28 18:57:53,Eddga,payg_cas02
 2026-12-28 18:57:45,Moonlight Flower,payg_cas02
-2026-12-28 18:57:15,Moonlight Flower,payg_cas01
 2026-12-28 18:57:15,Eddga,payg_cas01
+2026-12-28 18:57:15,Moonlight Flower,payg_cas01
 2026-12-28 18:56:48,Eddga,payg_cas01
 2026-12-28 18:56:23,Moonlight Flower,payg_cas01
 2026-12-28 18:54:49,Awakened Ktullanux,ice_d03_i
@@ -926,8 +927,8 @@ timestamp,mvp,map
 2026-12-28 16:54:55,Dark Lord,aldeg_cas02
 2026-12-28 16:53:36,Dark Lord,aldeg_cas05
 2026-12-28 16:53:28,Dark Lord,aldeg_cas05
-2026-12-28 16:52:01,Hatii,prtg_cas05
 2026-12-28 16:52:01,Stormy Knight,prtg_cas05
+2026-12-28 16:52:01,Hatii,prtg_cas05
 2026-12-28 16:51:44,Hatii,prtg_cas05
 2026-12-28 16:51:23,Stormy Knight,prtg_cas05
 2026-12-28 16:50:24,Hatii,prtg_cas03
@@ -1527,6 +1528,3 @@ timestamp,mvp,map
 2026-12-25 22:05:56,Moonlight Flower,gld_dun01
 2026-12-25 22:03:40,Dracula,gef_dun01
 2026-12-25 22:02:45,Time Holder,c_tower3_
-2026-12-25 21:38:51,Death Witch,nif_dun02
-2026-12-25 21:31:35,Unknown,moc_akhet
-2026-12-25 21:31:15,Maya,anthell02
