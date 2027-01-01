@@ -1,4 +1,6 @@
 timestamp,mvp,map
+2027-01-01 21:40:08,Unknown,ra_pol01
+2027-01-01 21:39:30,Unknown,moc_akhet
 2027-01-01 21:12:31,Unknown,jor_root3
 2027-01-01 20:48:03,Corrupted Dark Lord,gl_cas01_
 2027-01-01 20:43:22,Lord of the Dead,niflheim
@@ -301,8 +303,8 @@ timestamp,mvp,map
 2026-12-31 16:20:02,Eddga,payg_cas04
 2026-12-31 16:19:51,Moonlight Flower,payg_cas04
 2026-12-31 16:19:49,Unknown,jor_root3
-2026-12-31 16:15:02,Moonlight Flower,payg_cas01
 2026-12-31 16:15:02,Eddga,payg_cas01
+2026-12-31 16:15:02,Moonlight Flower,payg_cas01
 2026-12-31 16:14:39,Eddga,payg_cas01
 2026-12-31 16:14:22,Moonlight Flower,payg_cas01
 2026-12-31 16:13:54,Awakened Ktullanux,ice_d03_i
@@ -1292,8 +1294,8 @@ timestamp,mvp,map
 2026-12-26 22:53:42,Moonlight Flower,payg_cas04
 2026-12-26 22:52:55,Maya,anthell02
 2026-12-26 22:52:40,Eddga,payg_cas04
-2026-12-26 22:50:58,Moonlight Flower,payg_cas03
 2026-12-26 22:50:58,Eddga,payg_cas03
+2026-12-26 22:50:58,Moonlight Flower,payg_cas03
 2026-12-26 22:45:35,Moonlight Flower,payg_cas01
 2026-12-26 22:45:30,Eddga,payg_cas01
 2026-12-26 22:45:26,Dracula,gef_dun01
@@ -1518,7 +1520,3 @@ timestamp,mvp,map
 2026-12-25 20:54:28,Dracula of Rage,gef_d01_i
 2026-12-25 20:53:35,Ominous Turtle General,tur_d04_i
 2026-12-25 20:52:57,Unknown,ra_pol01
-2026-12-25 20:43:25,Deep Sea Witch,iz_d05_i
-2026-12-25 20:42:47,Moonlight Flower,pay_dun04
-2026-12-25 20:42:32,Turtle General,tur_dun04
-2026-12-25 20:42:16,Dracula,gef_dun01
