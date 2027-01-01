@@ -1,4 +1,17 @@
 timestamp,mvp,map
+2027-01-01 07:30:41,Baphomet,prt_maze03
+2027-01-01 07:29:50,Corrupted Spider Queen,gl_cas01_
+2027-01-01 07:24:07,Corrupted Dark Lord,gl_cas01_
+2027-01-01 07:23:20,Dark Lord,gl_chyard
+2027-01-01 07:21:36,Doppelganger,gef_dun02
+2027-01-01 07:21:00,Dracula,gef_dun01
+2027-01-01 07:18:10,Jewel Ungoliant,ein_dun03
+2027-01-01 07:14:52,RSX-0806,ein_dun02
+2027-01-01 07:13:38,Beelzebub,abbey03
+2027-01-01 07:12:02,Falling Bishop,abbey02
+2027-01-01 07:06:58,Golden Thief Bug,prt_sewb4
+2027-01-01 07:05:51,Unknown,clock_01
+2027-01-01 07:01:42,Sniper Cecil,lhz_dun03
 2027-01-01 06:59:00,Egnigem Cenia,lhz_dun02
 2027-01-01 06:58:11,Phreeoni,moc_fild17
 2027-01-01 06:56:59,Silent Maya,ant_d02_i
@@ -148,8 +161,8 @@ timestamp,mvp,map
 2026-12-31 16:20:02,Eddga,payg_cas04
 2026-12-31 16:19:51,Moonlight Flower,payg_cas04
 2026-12-31 16:19:49,Unknown,jor_root3
-2026-12-31 16:15:02,Moonlight Flower,payg_cas01
 2026-12-31 16:15:02,Eddga,payg_cas01
+2026-12-31 16:15:02,Moonlight Flower,payg_cas01
 2026-12-31 16:14:39,Eddga,payg_cas01
 2026-12-31 16:14:22,Moonlight Flower,payg_cas01
 2026-12-31 16:13:54,Awakened Ktullanux,ice_d03_i
@@ -706,8 +719,8 @@ timestamp,mvp,map
 2026-12-28 18:59:05,Moonlight Flower,payg_cas02
 2026-12-28 18:57:53,Eddga,payg_cas02
 2026-12-28 18:57:45,Moonlight Flower,payg_cas02
-2026-12-28 18:57:15,Eddga,payg_cas01
 2026-12-28 18:57:15,Moonlight Flower,payg_cas01
+2026-12-28 18:57:15,Eddga,payg_cas01
 2026-12-28 18:56:48,Eddga,payg_cas01
 2026-12-28 18:56:23,Moonlight Flower,payg_cas01
 2026-12-28 18:54:49,Awakened Ktullanux,ice_d03_i
@@ -754,8 +767,8 @@ timestamp,mvp,map
 2026-12-28 16:54:55,Dark Lord,aldeg_cas02
 2026-12-28 16:53:36,Dark Lord,aldeg_cas05
 2026-12-28 16:53:28,Dark Lord,aldeg_cas05
-2026-12-28 16:52:01,Stormy Knight,prtg_cas05
 2026-12-28 16:52:01,Hatii,prtg_cas05
+2026-12-28 16:52:01,Stormy Knight,prtg_cas05
 2026-12-28 16:51:44,Hatii,prtg_cas05
 2026-12-28 16:51:23,Stormy Knight,prtg_cas05
 2026-12-28 16:50:24,Hatii,prtg_cas03
@@ -1139,8 +1152,8 @@ timestamp,mvp,map
 2026-12-26 22:53:42,Moonlight Flower,payg_cas04
 2026-12-26 22:52:55,Maya,anthell02
 2026-12-26 22:52:40,Eddga,payg_cas04
-2026-12-26 22:50:58,Moonlight Flower,payg_cas03
 2026-12-26 22:50:58,Eddga,payg_cas03
+2026-12-26 22:50:58,Moonlight Flower,payg_cas03
 2026-12-26 22:45:35,Moonlight Flower,payg_cas01
 2026-12-26 22:45:30,Eddga,payg_cas01
 2026-12-26 22:45:26,Dracula,gef_dun01
@@ -1472,4 +1485,3 @@ timestamp,mvp,map
 2026-12-25 07:17:22,Osiris,moc_pryd04
 2026-12-25 07:15:29,Amon Ra,moc_pryd06
 2026-12-25 07:14:15,Amon Ra (Nightmare),moc_prydn2
-2026-12-25 06:05:07,R001-Bestia,sp_rudus4
