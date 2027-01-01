@@ -1,4 +1,11 @@
 timestamp,mvp,map
+2027-01-01 14:26:01,Angry Moonlight Flower,pay_d03_i
+2027-01-01 14:17:51,Turtle General,tur_dun04
+2027-01-01 14:17:35,Dracula,gef_dun01
+2027-01-01 14:03:02,Amon Ra,moc_pryd06
+2027-01-01 14:02:38,Amon Ra (Nightmare),moc_prydn2
+2027-01-01 14:02:29,White Lady,lou_dun03
+2027-01-01 14:01:49,Rigid Muspellskoll,mag_dun03
 2027-01-01 13:54:07,Death Witch,nif_dun02
 2027-01-01 13:50:49,Tao Gunka,beach_dun
 2027-01-01 13:49:34,Ancient Wootan Defender,com_d02_i
@@ -787,8 +794,8 @@ timestamp,mvp,map
 2026-12-28 18:59:05,Moonlight Flower,payg_cas02
 2026-12-28 18:57:53,Eddga,payg_cas02
 2026-12-28 18:57:45,Moonlight Flower,payg_cas02
-2026-12-28 18:57:15,Moonlight Flower,payg_cas01
 2026-12-28 18:57:15,Eddga,payg_cas01
+2026-12-28 18:57:15,Moonlight Flower,payg_cas01
 2026-12-28 18:56:48,Eddga,payg_cas01
 2026-12-28 18:56:23,Moonlight Flower,payg_cas01
 2026-12-28 18:54:49,Awakened Ktullanux,ice_d03_i
@@ -1220,8 +1227,8 @@ timestamp,mvp,map
 2026-12-26 22:53:42,Moonlight Flower,payg_cas04
 2026-12-26 22:52:55,Maya,anthell02
 2026-12-26 22:52:40,Eddga,payg_cas04
-2026-12-26 22:50:58,Eddga,payg_cas03
 2026-12-26 22:50:58,Moonlight Flower,payg_cas03
+2026-12-26 22:50:58,Eddga,payg_cas03
 2026-12-26 22:45:35,Moonlight Flower,payg_cas01
 2026-12-26 22:45:30,Eddga,payg_cas01
 2026-12-26 22:45:26,Dracula,gef_dun01
@@ -1513,5 +1520,3 @@ timestamp,mvp,map
 2026-12-25 13:44:26,Moonlight Flower,pay_dun04
 2026-12-25 13:44:09,Turtle General,tur_dun04
 2026-12-25 13:43:17,Dracula,gef_dun01
-2026-12-25 13:27:55,Osiris,moc_pryd04
-2026-12-25 13:12:33,Deep Sea Kraken,iz_d04_i
