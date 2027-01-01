@@ -1,4 +1,5 @@
 timestamp,mvp,map
+2027-01-01 04:32:48,Corrupted Spider Queen,gl_cas01_
 2027-01-01 04:30:21,Corrupted Dark Lord,gl_cas01_
 2027-01-01 04:13:59,Gopinich,mosk_dun03
 2027-01-01 02:39:28,Deep Sea Kraken,iz_d05_i
@@ -696,8 +697,8 @@ timestamp,mvp,map
 2026-12-28 18:59:05,Moonlight Flower,payg_cas02
 2026-12-28 18:57:53,Eddga,payg_cas02
 2026-12-28 18:57:45,Moonlight Flower,payg_cas02
-2026-12-28 18:57:15,Moonlight Flower,payg_cas01
 2026-12-28 18:57:15,Eddga,payg_cas01
+2026-12-28 18:57:15,Moonlight Flower,payg_cas01
 2026-12-28 18:56:48,Eddga,payg_cas01
 2026-12-28 18:56:23,Moonlight Flower,payg_cas01
 2026-12-28 18:54:49,Awakened Ktullanux,ice_d03_i
@@ -744,8 +745,8 @@ timestamp,mvp,map
 2026-12-28 16:54:55,Dark Lord,aldeg_cas02
 2026-12-28 16:53:36,Dark Lord,aldeg_cas05
 2026-12-28 16:53:28,Dark Lord,aldeg_cas05
-2026-12-28 16:52:01,Stormy Knight,prtg_cas05
 2026-12-28 16:52:01,Hatii,prtg_cas05
+2026-12-28 16:52:01,Stormy Knight,prtg_cas05
 2026-12-28 16:51:44,Hatii,prtg_cas05
 2026-12-28 16:51:23,Stormy Knight,prtg_cas05
 2026-12-28 16:50:24,Hatii,prtg_cas03
@@ -1204,8 +1205,8 @@ timestamp,mvp,map
 2026-12-26 15:31:45,Stormy Knight,xmas_dun02
 2026-12-26 15:04:16,Time Holder,c_tower3_
 2026-12-26 15:01:26,Dark Lord,arug_cas02
-2026-12-26 14:58:28,Hatii,prtg_cas05
 2026-12-26 14:58:28,Stormy Knight,prtg_cas05
+2026-12-26 14:58:28,Hatii,prtg_cas05
 2026-12-26 14:58:07,Stormy Knight,prtg_cas05
 2026-12-26 14:57:45,Hatii,prtg_cas05
 2026-12-26 14:56:11,White Lady,lou_dun03
@@ -1470,21 +1471,3 @@ timestamp,mvp,map
 2026-12-25 04:55:00,Moonlight Flower,pay_dun04
 2026-12-25 04:54:37,Turtle General,tur_dun04
 2026-12-25 04:54:18,Dracula,gef_dun01
-2026-12-25 04:00:24,High Priest Margaretha,lhz_dun03
-2026-12-25 03:58:34,Egnigem Cenia,lhz_dun02
-2026-12-25 03:51:55,Unknown,jor_root3
-2026-12-25 03:51:04,Unknown,moc_akhet
-2026-12-25 03:49:46,Hatii,prtg_cas04
-2026-12-25 03:49:46,Stormy Knight,prtg_cas04
-2026-12-25 03:49:27,Stormy Knight,prtg_cas04
-2026-12-25 03:48:59,Hatii,prtg_cas04
-2026-12-25 03:48:27,Hatii,prtg_cas03
-2026-12-25 03:48:27,Stormy Knight,prtg_cas03
-2026-12-25 03:48:08,Stormy Knight,prtg_cas03
-2026-12-25 03:48:01,Hatii,prtg_cas03
-2026-12-25 03:46:22,Hatii,prtg_cas02
-2026-12-25 03:46:22,Stormy Knight,prtg_cas02
-2026-12-25 03:46:00,Stormy Knight,prtg_cas02
-2026-12-25 03:45:30,Hatii,prtg_cas02
-2026-12-25 03:44:38,Moonlight Flower,pay_dun04
-2026-12-25 03:43:45,Dracula,gef_dun01
