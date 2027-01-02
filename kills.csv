@@ -330,8 +330,8 @@ timestamp,mvp,map
 2026-12-31 16:20:02,Eddga,payg_cas04
 2026-12-31 16:19:51,Moonlight Flower,payg_cas04
 2026-12-31 16:19:49,Unknown,jor_root3
-2026-12-31 16:15:02,Moonlight Flower,payg_cas01
 2026-12-31 16:15:02,Eddga,payg_cas01
+2026-12-31 16:15:02,Moonlight Flower,payg_cas01
 2026-12-31 16:14:39,Eddga,payg_cas01
 2026-12-31 16:14:22,Moonlight Flower,payg_cas01
 2026-12-31 16:13:54,Awakened Ktullanux,ice_d03_i
@@ -888,8 +888,8 @@ timestamp,mvp,map
 2026-12-28 18:59:05,Moonlight Flower,payg_cas02
 2026-12-28 18:57:53,Eddga,payg_cas02
 2026-12-28 18:57:45,Moonlight Flower,payg_cas02
-2026-12-28 18:57:15,Moonlight Flower,payg_cas01
 2026-12-28 18:57:15,Eddga,payg_cas01
+2026-12-28 18:57:15,Moonlight Flower,payg_cas01
 2026-12-28 18:56:48,Eddga,payg_cas01
 2026-12-28 18:56:23,Moonlight Flower,payg_cas01
 2026-12-28 18:54:49,Awakened Ktullanux,ice_d03_i
@@ -936,8 +936,8 @@ timestamp,mvp,map
 2026-12-28 16:54:55,Dark Lord,aldeg_cas02
 2026-12-28 16:53:36,Dark Lord,aldeg_cas05
 2026-12-28 16:53:28,Dark Lord,aldeg_cas05
-2026-12-28 16:52:01,Hatii,prtg_cas05
 2026-12-28 16:52:01,Stormy Knight,prtg_cas05
+2026-12-28 16:52:01,Hatii,prtg_cas05
 2026-12-28 16:51:44,Hatii,prtg_cas05
 2026-12-28 16:51:23,Stormy Knight,prtg_cas05
 2026-12-28 16:50:24,Hatii,prtg_cas03
@@ -1516,6 +1516,3 @@ timestamp,mvp,map
 2026-12-26 00:34:30,Atroce,ra_fild03
 2026-12-26 00:33:12,Atroce,ve_fild02
 2026-12-26 00:31:47,Atroce,ve_fild01
-2026-12-26 00:14:23,The One,amicitia2
-2026-12-26 00:03:49,Osiris,moc_pryd04
-2026-12-26 00:01:00,Kiel D-01,kh_dun02
